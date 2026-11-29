@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-11-28T12:52:39.490730+00:00",
-  "fetched": 3914,
-  "unique": 3881,
-  "analysis_candidates": 161,
+  "generated_at": "2026-11-29T11:48:16.945137+00:00",
+  "fetched": 3593,
+  "unique": 3550,
+  "analysis_candidates": 167,
   "by_profile": {
-    "tech-news": 416,
-    "finance-news": 802,
-    "world-news": 196,
-    "culture-news": 1026,
-    "life-news": 817,
-    "research-news": 657
+    "tech-news": 354,
+    "finance-news": 741,
+    "world-news": 175,
+    "culture-news": 1013,
+    "life-news": 745,
+    "research-news": 565
   },
   "collection_window_hours": 24,
   "sources_attempted": 94,
