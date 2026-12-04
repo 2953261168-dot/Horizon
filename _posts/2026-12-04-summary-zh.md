@@ -5,113 +5,114 @@ date: 2026-12-04
 lang: zh
 ---
 
-> 从 4747 条内容中筛选出 20 条重要资讯。
+> 从 4650 条内容中筛选出 18 条重要资讯。
 
 ---
 
 **生活与社会**
-1. [科学家发现地球上最古老的巨型山脉](#item-life-news-1) ⭐️ 8.0/10
-2. [英国时尚设计师保罗·史密斯宣布将全部遗产捐给慈善基金会](#item-life-news-2) ⭐️ 8.0/10
-3. [与孙子孙女更愉快的视频通话方式](#item-life-news-3) ⭐️ 7.0/10
-4. [探索新生活目标：一个帮助你规划人生新篇章的工具](#item-life-news-4) ⭐️ 7.0/10
+1. [原子弹幸存者回忆录： Hiroshima 8:15](#item-life-news-1) ⭐️ 8.0/10
+2. [城市孩子养牛了解食物来源](#item-life-news-2) ⭐️ 7.0/10
+3. [与孙子辈更好的 FaceTime 方式](#item-life-news-3) ⭐️ 7.0/10
 
 **文化与热议**
-1. [英国国王查尔斯三世与伊德里斯·艾尔巴共同出演慈善电影](#item-culture-news-1) ⭐️ 8.0/10
-2. [39 位那加祖先遗骸从牛津博物馆归还印度安葬](#item-culture-news-2) ⭐️ 8.0/10
+1. [39 位那加祖先遗骸从牛津博物馆归还印度安葬](#item-culture-news-1) ⭐️ 8.0/10
+2. [巴西释放 3200 万只实验室培育的蚊子，儿童疾病病例减少](#item-culture-news-2) ⭐️ 8.0/10
 3. [2026 年五本最佳青少年读物](#item-culture-news-3) ⭐️ 8.0/10
-4. [女性能否成为国王？](#item-culture-news-4) ⭐️ 8.0/10
-5. [《傲慢与偏见》导演谈新系列：责任重大](#item-culture-news-5) ⭐️ 8.0/10
+4. [乔治·桑德斯《守夜》有声书书评：石油大亨的道德审判](#item-culture-news-4) ⭐️ 8.0/10
 
 **财经新闻**
-1. [巴塞尔委员会审查银行加密资产风险敞口审慎标准](#item-finance-news-1) ⭐️ 7.0/10
+1. [欧洲央行副行长探讨欧元区 AI 机遇](#item-finance-news-1) ⭐️ 8.0/10
 
 **AI 与有趣工具**
-1. [MedGemma 2：谷歌推出最强大的开放健康 AI 模型](#item-tech-news-1) ⭐️ 8.0/10
-2. [重新思考大规模 AI 的治理](#item-tech-news-2) ⭐️ 8.0/10
-3. [NVIDIA 在量子计算领域的突破：AI 加速量子计算机的发展](#item-tech-news-3) ⭐️ 8.0/10
-4. [Intuit 与 OpenAI 联手打造 NightFalcon，保障复杂工作流程安全](#item-tech-news-4) ⭐️ 8.0/10
-5. [Prelude 9B：首个开源的欧洲文本基础模型](#item-tech-news-5) ⭐️ 8.0/10
-6. [Tailscale 更新至 v1.106，引入后量子密钥交换](#item-tech-news-6) ⭐️ 8.0/10
-7. [MiniMax-M4：高效的多模态混合专家模型](#item-tech-news-7) ⭐️ 7.0/10
+1. [Cloudflare 2027 年全面实现后量子安全](#item-tech-news-1) ⭐️ 8.0/10
+2. [MedGemma 2：谷歌推出最强大的开放健康 AI 模型](#item-tech-news-2) ⭐️ 8.0/10
+3. [AI 预测妊娠并发症：改善美国孕产妇健康的新希望](#item-tech-news-3) ⭐️ 8.0/10
+4. [AI 如何从内部颠覆制药行业](#item-tech-news-4) ⭐️ 8.0/10
+5. [Prelude 9B：首个全面开放的欧洲语言模型](#item-tech-news-5) ⭐️ 8.0/10
+6. [Tailscale 更新：量子计算时代的网络安全新步伐](#item-tech-news-6) ⭐️ 8.0/10
+7. [Chrome 将停止信任 ECDSA P-256 密钥，网站需更新证书](#item-tech-news-7) ⭐️ 7.0/10
+8. [从大科技公司辞职投身 AI 开发：一位产品设计师的转型之路](#item-tech-news-8) ⭐️ 7.0/10
 
 **研究与新知**
-1. [利用 Landsat 卫星数据管理新墨西哥州的水资源](#item-research-news-1) ⭐️ 8.0/10
-2. [通过银河潮汐扰动形成的巨大木星：新发现](#item-research-news-2) ⭐️ 8.0/10
-
-**全球动态**
-1. [中国拟规范人机关系](#item-world-news-1) ⭐️ 8.0/10
+1. [捕捉遥远木星的反射光线](#item-research-news-1) ⭐️ 8.0/10
+2. [新型极化过程为抗铁电性提供替代方案](#item-research-news-2) ⭐️ 8.0/10
 
 ---
 
 ## 生活与社会
 
 <a id="item-life-news-1"></a>
-### [科学家发现地球上最古老的巨型山脉](https://theconversation.com/scientists-find-hidden-traces-of-an-ancient-mountain-range-bigger-than-anything-on-earth-today-297510) ⭐️ 8.0/10
+### [原子弹幸存者回忆录： Hiroshima 8:15](https://theconversation.com/a-sharp-flash-of-light-the-lost-memoir-of-a-hiroshima-survivor-vividly-recalls-the-blast-296512) ⭐️ 8.0/10
 
-科学家们发现，东非造山带是过去十亿年中最长、最宽、最高的山脉，这一发现为理解地球的地质历史和气候变化提供了新的视角。
+一本关于广岛原子弹幸存者 Kiyoshi Tanimoto 的回忆录被重新发现，详细描述了原子弹爆炸的恐怖场景，强调了和平与理解的重要性。
 
-rss · The Conversation · 12月2日 22:40
+rss · The Conversation · 12月3日 22:19
 
-**「背景」** 东非造山运动（East African Orogeny）是东、西冈瓦纳（East and West Gondwana）在晚元古代（Neoproterozoic）的主要阶段，涉及澳大利亚-印度-南极洲（Australia–India–Antarctica）和非洲-南美洲（Africa –South America）。这一造山运动与莫桑比克地带的组装、罗迪尼亚的解体、莫桑比克洋的闭合以及盾牌的生长（约 8.7 亿年前）相吻合。东非造山运动是泛非造山运动的一部分，它向南延伸至莫桑比克地带。冈瓦纳的组装与莫桑比克洋的开启和裂谷盆地的形成有关，这些盆地在赞比亚、马拉维、莫桑比克和西南马达加斯加形成，并伴随着辉长岩熔岩的侵入和地壳的扩展。东非造山运动的早期阶段是洋闭合和地体拼贴，定义了这一造山运动。
+**「背景」** 1945 年 8 月 6 日，人类历史上第一颗原子弹在广岛投下，随后三天，第二颗原子弹在长崎爆炸。这次原子弹爆炸造成了约 15 万至 24.6 万人死亡，成千上万的原子弹幸存者继续遭受辐射相关疾病和社会歧视。广岛和长崎原子弹爆炸事件对人类历史产生了深远的影响，成为警示战争残酷和倡导和平的重要历史事件。
 
-**「影响」** 这一发现对理解地球的气候和生态系统具有重要意义。它揭示了山脉如何影响地球的气候，例如，这些古代山脉的侵蚀可能导致了大气中氧气水平的提高，这对复杂生命的存在至关重要。对于年轻人来说，这一发现可以激发他们对环境科学和自然世界的兴趣，并促使他们思考人类活动如何影响地球的气候和生态系统。
+**「影响」** 阅读这段关于广岛原子弹幸存者回忆录的故事，我们不禁思考：和平与理解的重要性。这段历史告诉我们，战争的残酷和核武器的破坏力。对于年轻人来说，了解这段历史，不仅是对过去的尊重，更是对未来的警示。我们应该珍惜和平，努力避免战争，为构建一个更加和谐的世界贡献自己的力量。
 
 <details><summary>参考链接</summary>
 <ul>
-<li><a href="https://en.wikipedia.org/wiki/East_African_Orogeny">East African Orogeny - Wikipedia</a></li>
-<li><a href="https://en.wikipedia.org/wiki/Arabian-Nubian_Shield">Arabian-Nubian Shield - Wikipedia</a></li>
-<li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC4802517/">Orogen styles in the East African Orogen: A review of the ...</a></li>
-<li><a href="https://academic.oup.com/edited-volume/61663/chapter/553453640">Climate Change in Eastern Africa - Oxford Academic</a></li>
-<li><a href="https://wires.onlinelibrary.wiley.com/doi/10.1002/wcc.70089">State of Climate Attribution Science in East Africa: A ...</a></li>
-<li><a href="https://link.springer.com/article/10.1007/s00531-010-0538-x">Impacts of tectonic and orbital forcing on East African ...</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Atomic_bombings_of_Hiroshima_and_Nagasaki">Atomic bombings of Hiroshima and Nagasaki - Wikipedia</a></li>
+<li><a href="https://www.atomicarchive.com/resources/documents/bombing-survey/section_I.html">The Effects of Atomic Bombs on Hiroshima and Nagasaki</a></li>
+<li><a href="https://www.history.com/articles/bombing-of-hiroshima-and-nagasaki">Bombing of Hiroshima and Nagasaki - Causes, Impact &amp; Deaths ...</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Atomic_bombings_of_Hiroshima_and_Nagasaki">Atomic bombings of Hiroshima and Nagasaki - Wikipedia</a></li>
+<li><a href="https://asprtracie.hhs.gov/technical-resources/resource/1531/long-term-radiation-related-health-effects-in-a-unique-human-population-lessons-learned-from-the-atomic-bomb-survivors-of-hiroshima-and-nagasaki">Long-term Radiation-Related Health Effects in... | ASPR TRACIE</a></li>
+<li><a href="https://www.voanews.com/a/hiroshima-atomic-bomb-survivors-want-obama-to-feel-their-pain/3323181.html">Hiroshima Atomic Bomb Survivors Want Obama to Feel Their Pain</a></li>
 
 </ul>
 </details>
 
-**标签**: `#Geological Discovery`, `#Climate Change`, `#Earth Sciences`, `#Mountain Range`, `#Environmental Science`
+**标签**: `#Hiroshima`, `#Atomic Bomb`, `#Survivor Memoir`, `#World Peace`, `#Historical Insight`
 
 ---
 
 <a id="item-life-news-2"></a>
-### [英国时尚设计师保罗·史密斯宣布将全部遗产捐给慈善基金会](https://www.theguardian.com/fashion/2026/dec/03/paul-smith-leave-entire-estate-charitable-foundation) ⭐️ 8.0/10
+### [城市孩子养牛了解食物来源](https://www.bbc.co.uk/news/articles/ck0j0llv83nno?at_medium=RSS&amp;at_campaign=rss) ⭐️ 7.0/10
 
-英国著名时尚设计师保罗·史密斯宣布，将价值 2.42 亿英镑的遗产全部捐给其慈善基金会，旨在帮助未来的保罗·史密斯们。
+北爱尔兰贝尔法斯特的一所中学的学生通过养牛项目，了解了食物生产的全过程，激发了他们对农业职业的兴趣。
 
-rss · The Guardian 生活 · 12月3日 11:56
+rss · BBC 教育 · 12月4日 00:00
 
-**「背景」** 保罗·史密斯是一位英国时尚设计师，以其条纹、剪裁和对迷你车的喜爱而闻名。他在 1970 年创立了自己的同名奢侈品牌，该品牌已在全球 60 多个国家的 130 多家门店中销售服装和配饰。史密斯的设计生涯不仅商业上成功，而且在时尚界享有极高的声誉。2000 年，他被伊丽莎白二世女王封为爵士，以表彰他在男装领域的贡献。他的资产包括房地产投资组合和由大卫·霍克尼、格雷森·佩里等艺术家创作的艺术品。
+**「背景信息」** ABP Angus Youth Challenge 是一个面向北爱尔兰青少年的农业食品行业挑战，旨在为中学生提供在农业食品行业获得实践经验的机会。该挑战由 ABP 公司赞助，参与者有机会饲养并最终出售他们的牛，同时获得免费的学习之旅。这个挑战不仅让学生们了解了食物生产的全过程，还激发了他们对农业行业的兴趣。
 
-**「影响」** 英国时尚设计师保罗·史密斯宣布将他的全部 2.42 亿英镑遗产捐赠给慈善基金会，这一行为不仅体现了他对慈善事业的承诺，也为年轻读者树立了一个榜样。这引发了一个问题：我们如何通过自己的工作为社会留下积极的影响？
+**「影响」** 城市学生通过饲养牛只了解食物生产，这一经历可能激发他们对农业职业的兴趣。这种教育方式不仅让学生对食物来源有了更深的认识，还可能改变他们对农业的看法，甚至影响他们未来的职业选择。
 
 <details><summary>参考链接</summary>
 <ul>
-<li><a href="https://en.wikipedia.org/wiki/Paul_Smith_%28fashion_designer%29">Paul Smith (fashion designer) - Wikipedia</a></li>
-<li><a href="https://www.biographies.net/people/en/paul_smith">Biography of Paul Smith</a></li>
-<li><a href="https://www.vogue.co.uk/article/paul-smith">Paul Smith Biography, Facts &amp; Quotes - British Vogue Celebrating 50 years of Sir Paul Smith - Gentleman&#x27;s Journal ‘Work hard – nobody cares how good you used to be’: Paul ... Paul Smith (fashion designer) - Notable People The Career of Sir Paul Smith — Google Arts &amp; Culture</a></li>
-<li><a href="https://www.poetryfoundation.org/poems/46473/if---">If— | The Poetry Foundation</a></li>
-<li><a href="https://phys.org/news/2026-11-tuesday-charitable-communities-greatest.html">Ahead of Giving Tuesday, study finds charitable giving often misses...</a></li>
+<li><a href="https://abpangusyouthchallenge.com/">Abp angus youth challenge</a></li>
+<li><a href="https://www.youtube.com/channel/UC59WI9bbSf86EDVkkV-jH3w">ABP ANGUS YOUTH CHALLENGE - YouTube</a></li>
+<li><a href="https://www.youthemployment.org.uk/how-abp-turned-an-obstacle-into-an-opportunity-to-inspire-and-develop-young-people/">How ABP turned an obstacle into an opportunity to inspire and develop...</a></li>
+<li><a href="https://www.frontiersin.org/journals/sustainable-food-systems/articles/10.3389/fsufs.2021.707896/full">Frontiers | Urban Agriculture Education and Youth Civic...</a></li>
+<li><a href="https://www.researchgate.net/publication/362722410_Pull_factor_for_agriculturally_educated_rural_youth_A_study_of_migration_intentions_in_Ruminahui_Ecuador">(PDF) Pull factor for agriculturally educated rural youth .</a></li>
+<li><a href="https://donate-ng.com/blog/youth-agriculture-education-initiative-2/">The Impact of Youth Agricultural Education Programs</a></li>
 
 </ul>
 </details>
 
-**标签**: `#Philanthropy`, `#Fashion`, `#Legacy`, `#Charity`, `#British Designer`
+**标签**: `#Education`, `#Agriculture`, `#Food Production`, `#Career Exploration`, `#Youth Engagement`
 
 ---
 
 <a id="item-life-news-3"></a>
-### [与孙子孙女更愉快的视频通话方式](https://www.npr.org/2026/12/03/g-s1-156611/theres-a-better-way-to-facetime-with-your-grandkids) ⭐️ 7.0/10
+### [与孙子辈更好的 FaceTime 方式](https://www.npr.org/2026/12/03/g-s1-156611/theres-a-better-way-to-facetime-with-your-grandkids) ⭐️ 7.0/10
 
-父母和祖父母现在有了更多方法来与孙子孙女进行更有意义和有趣的视频通话。通过参与互动和有组织的活动，可以改善视频通话体验。
+父母和祖父母现在有了改善与孙子辈视频通话体验的新方法，通过积极参与和有组织的活动来增强互动。
 
 rss · NPR 健康 · 12月3日 15:28
 
-**「背景信息」** 随着科技的发展，视频通话已成为人们保持联系的重要方式。特别是对于父母和祖父母来说，他们常常通过视频通话与远在他乡的孩子们保持联系。然而，如何使这些视频通话更加有意义和有趣，是一个值得探讨的问题。本文基于 Life Kit 的每周通讯，提供了一些建议，帮助父母和祖父母在视频通话中与孩子进行更有意义的互动。这些建议来自发展心理学家 Lauren Myers 的研究，她专门研究了儿童通过视频通话与成人沟通的方式。
+**「背景信息」** 随着科技的发展，视频通话已成为人们保持联系的重要方式。特别是对于祖父母和孙辈之间的沟通，视频通话提供了跨越距离的便利。然而，如何有效地利用视频通话增进亲子关系，尤其是对于年幼的孩子，成为一个值得关注的话题。本文基于 Life Kit 的每周通讯，由发展心理学家 Lauren Myers 提供专业建议，旨在帮助父母和祖父母改善与孩子的视频通话体验。
+
+**「影响」** 这项研究表明，通过视频聊天与祖父母或其他亲人互动，可以增强家庭关系。对于忙碌的父母来说，这意味着他们可以在忙碌的日程中找到与孩子互动的方法，同时也能让祖父母感到参与其中。对于祖父母来说，这提供了一个与远在他乡的孙辈保持联系的新方式，有助于减少因距离而产生的孤独感。
 
 <details><summary>参考链接</summary>
 <ul>
-<li><a href="https://onlinelibrary.wiley.com/doi/abs/10.1111/desc.12430">Baby FaceTime: can toddlers learn from online video chat?</a></li>
-<li><a href="https://www.npr.org/2026/11/23/nx-s1-6049552/video-chatting-with-kids-is-chaos-it-can-be-so-much-better">Video chatting with kids is chaos. It can be so much better - NPR</a></li>
-<li><a href="https://www.researchgate.net/publication/305341871_Baby_FaceTime_Can_toddlers_learn_from_online_video_chat">Baby FaceTime: Can toddlers learn from online video chat?</a></li>
+<li><a href="https://colab.ws/articles/10.1111/desc.12430">Baby FaceTime: can toddlers learn from online video chat ? | CoLab</a></li>
+<li><a href="https://pure.psu.edu/en/publications/look-at-grandma-joint-visual-attention-over-video-chat-during-the">Look at Grandma! Joint visual attention over video chat during the...</a></li>
+<li><a href="https://gizmodo.com/when-video-chat-is-the-only-thing-holding-your-family-t-1844216372">When Video Chat Is the Only Thing Holding Your Family Together</a></li>
+<li><a href="https://www.npr.org/sections/13.7/2016/10/03/496362094/could-video-chats-be-good-for-your-infant">New Research Shows Screen Time Like Video Chats May Have... : NPR</a></li>
+<li><a href="https://findtrial.co/trial/NCT06071832">Using Structured Video Chat to Improve Relationships... - FindTrial</a></li>
 
 </ul>
 </details>
@@ -120,83 +121,27 @@ rss · NPR 健康 · 12月3日 15:28
 
 ---
 
-<a id="item-life-news-4"></a>
-### [探索新生活目标：一个帮助你规划人生新篇章的工具](https://www.npr.org/2026/12/03/nx-s1-5996690/life-purpose-find-goals-midlife) ⭐️ 7.0/10
-
-寻找新的生活目标不再是一件令人畏惧的事情。NPR 提供了一种名为 Odyssey 的工作表，帮助人们规划他们未来五年的生活路径，包括当前路径、替代路径和一种大胆的、不受限制的路径。这个工具鼓励人们探索自己的潜力，寻找真正有意义的生活方式。
-
-rss · NPR 健康 · 12月3日 12:01
-
-**「背景信息」** 本文介绍了由 Dave Evans 和 Bill Burnett 共同开发的奥德赛工具，这是一种生活设计练习，帮助人们规划未来的生活路径。该工具通过绘制三种不同的五年生活轨迹，帮助人们探索和规划自己的未来。此外，文章还提到了 VIA 性格优势测试，这是一种基于积极心理学的测试，旨在帮助人们了解自己的优势，从而找到生活的意义。
-
-**「影响」** 寻找新的生活目标对于个人发展至关重要，尤其是在中年时期。这项研究表明，拥有明确的生活目标不仅有助于提高个人的幸福感，还能在职业和个人生活中提升表现。例如，通过重新评估个人优势和使用像奥德赛工作表这样的工具，人们可以探索不同的生活路径，从而发现新的激情和目标。这种探索不仅有助于个人成长，也可能对他们的健康产生积极影响，例如改善睡眠质量、延长寿命和降低认知退化的风险。
-
-<details><summary>参考链接</summary>
-<ul>
-<li><a href="https://onelifestrategy.com/journal/articles/odyssey-planning-is-one-of-the-best-life-design-tools-out-there-heres-how-to-get-even-more-from-it/">Odyssey Planning Is One of the Best Life Design Tools Out There.</a></li>
-<li><a href="https://designingyour.life/wp-content/uploads/2025/03/Odysseys-Worksheet-1.pdf">Odysseys- Worksheet</a></li>
-<li><a href="https://www.pinterest.com/ideas/odyssey-worksheet/895890498269/">Find and save ideas about odyssey worksheet on Pinterest.</a></li>
-<li><a href="https://www.viacharacter.org/">VIA Character Strengths Survey &amp; Character Reports</a></li>
-<li><a href="https://positivepsychology.com/via-survey/">VIA Character Strengths Survey: 31 Ways to Spot Strengths</a></li>
-<li><a href="https://ppc.sas.upenn.edu/resources/questionnaires-researchers/survey-character-strengths">VIA Survey of Character Strengths | Positive Psychology Center</a></li>
-<li><a href="https://greatergood.berkeley.edu/article/item/how_to_find_your_purpose_in_midlife">How to Find Your Purpose in Midlife | Greater Good</a></li>
-<li><a href="https://www.linkedin.com/pulse/purpose-boosts-performancein-boardroom-bedroom-jill-donahue--zhrlc">Purpose Boosts Performance—in the Boardroom AND the Bedroom!</a></li>
-<li><a href="https://midus.wisc.edu/findings/pdfs/2313.pdf">Maintaining sense of purpose in midlife predicts better physical health</a></li>
-
-</ul>
-</details>
-
-**标签**: `#Life Purpose`, `#Personal Development`, `#Midlife`, `#Positive Psychology`, `#Life Design`
-
----
-
 ## 文化与热议
 
 <a id="item-culture-news-1"></a>
-### [英国国王查尔斯三世与伊德里斯·艾尔巴共同出演慈善电影](https://www.bbc.co.uk/news/articles/cmx20wg75gw0o?at_medium=RSS&amp;at_campaign=rss) ⭐️ 8.0/10
-
-英国国王查尔斯三世与著名演员伊德里斯·艾尔巴共同出演 Netflix 的慈善电影，旨在强调支持边缘化青年的重要性。
-
-rss · BBC 文化娱乐 · 12月3日 19:57
-
-**「背景信息」** 英国国王查尔斯三世和演员伊德里斯·艾尔巴将共同出演一部 Netflix 的慈善电影，旨在强调支持边缘化青年的重要性。这部电影是为了庆祝查尔斯国王信托基金（原名查尔斯王子信托基金）成立 50 周年，该基金旨在为边缘化的年轻人提供机会。伊德里斯·艾尔巴在 16 岁时曾从该信托基金获得 1500 英镑的资助，用于支付他家庭无法负担的戏剧课程。查尔斯国王和艾尔巴在电影中分享了自己的故事，强调了投资年轻人潜能的重要性。该信托基金自 1976 年成立以来，已帮助了 150 万名年轻人。
-
-**「影响」** 这场慈善电影的推出，不仅展示了王室成员和知名演员对弱势青年群体的关注，也为普通观众提供了一个思考的机会：如何通过自己的力量帮助那些处于困境中的年轻人。这种关注和行动，或许能够激发更多人参与到社会公益活动中，共同为社会的和谐与进步贡献力量。
-
-<details><summary>参考链接</summary>
-<ul>
-<li><a href="https://en.wikipedia.org/wiki/King&#x27;s_Trust">King&#x27; s Trust - Wikipedia</a></li>
-<li><a href="https://www.capgemini.com/gb-en/insights/research-library/the-princes-trust-partnership/">The Prince ’ s trust partnership - Capgemini UK</a></li>
-<li><a href="https://business.amazon.co.uk/en/customer-stories/the-princes-trust">The Prince &#x27; s Trust | Amazon Business</a></li>
-<li><a href="https://business.amazon.co.uk/en/customer-stories/the-princes-trust">The Prince &#x27; s Trust | Amazon Business</a></li>
-<li><a href="https://web.archive.org/web/20220722164705/https://www.princes-trust.org.uk/about-the-trust/history">Our history | The Prince &#x27; s Trust</a></li>
-<li><a href="https://jenny-oag.co.uk/the-princes-trust-success-stories/">The Princes Trust Success Stories – The Music of Jenny Oag</a></li>
-
-</ul>
-</details>
-
-**标签**: `#Royals`, `#Charity`, `#Netflix`, `#Youth Empowerment`, `#Social Impact`
-
----
-
-<a id="item-culture-news-2"></a>
 ### [39 位那加祖先遗骸从牛津博物馆归还印度安葬](https://www.smithsonianmag.com/smart-news/the-remains-of-39-indigenous-naga-ancestors-were-once-on-display-in-an-oxford-museum-after-80-years-they-have-returned-to-india-to-be-laid-to-rest-180989979/) ⭐️ 8.0/10
 
-39 位那加祖先的遗骸，曾在 20 世纪初被英国官员带走，并在牛津大学皮特里博物馆展出 80 年后，终于被归还至印度安葬，为那加社区带来慰藉与疗愈。
+39 位那加祖先的遗骸，曾在 20 世纪初被英国官员带走，并在牛津大学皮特里博物馆展出 80 年后，终于归还印度，安葬在那加人的祖先之地，为那加社区带来慰藉与和解。
 
 rss · Smithsonian 历史与文化 · 12月3日 21:01
 
-**「关于那加人的背景信息」** 那加人是一个主要居住在印度东北部和缅甸的土著民族。他们以其丰富多彩的文化和传统而闻名，这些传统体现在他们的服饰、舞蹈和艺术中。那加人有着悠久的历史，长期以来一直对外部文化保持独立和抵抗。他们的社会结构以村庄为基础，每个村庄都是一个独立的共和国。那加人的历史中包括了一些独特的习俗，如头颅收集，这是为了在部落间解决争端和展示村庄的权力。这些习俗在现代社会中仍然具有重要意义，尽管它们也受到了外部文化的影响。
+**「关于那加人的背景信息」** 那加人是一个居住在印度东北部和缅甸的土著民族，由多个部落组成，每个部落都有自己独特的语言和文化。他们的历史可以追溯到几个世纪以前，那加人以其独特的传统和习俗而闻名，包括历史上的头颅收集习俗。在殖民时期，那加人遭受了严重的压迫和剥削，这段历史对他们的文化身份和民族认同产生了深远的影响。近年来，那加人一直在努力争取文化认同和尊重，以及从世界各地博物馆中追回祖先遗骸的斗争。
 
-**「影响」** 这个事件揭示了殖民主义对当代社会的影响，特别是对原住民社群的文化认同和尊严的影响。它提醒我们，尊重和保护原住民的文化遗产是维护全球文化多样性的重要部分。对于年轻一代来说，了解这段历史有助于他们认识到文化尊重和民族自决的重要性。
+**「影响」** 这个事件揭示了殖民主义对土著文化的影响，以及土著人民对文化认同和尊重的持续斗争。对于年轻读者来说，这不仅仅是一个历史事件，更是一个关于尊重和归属感的深刻教训。它提醒我们，每个人都有权在自己的土地上安息，并得到应有的尊重。
 
 <details><summary>参考链接</summary>
 <ul>
 <li><a href="https://en.wikipedia.org/wiki/Naga_people">Naga people - Wikipedia</a></li>
 <li><a href="https://en.wikipedia.org/wiki/History_of_the_Nagas">History of the Nagas - Wikipedia</a></li>
-<li><a href="https://www.morungexpress.com/endangering-naga-culture-outer-influence">Endangering Naga Culture : Outer Influence | morungexpress.com</a></li>
-<li><a href="https://www-them-us.nproxy.org/story/colonialism-black-and-indigenous-people-gender-identity">Colonialism Still Affects How Black and Indigenous People See Gender</a></li>
-<li><a href="https://www.nationalgeographic.com/culture/article/colonialism">Colonialism facts and information | National Geographic</a></li>
+<li><a href="https://www.britannica.com/topic/Naga-people">Nāga | Tribes, India, Myanmar | Britannica Naga People in Myanmar: Culture &amp; Traditions Guide Naga Tribes: History,Cultural Traditions and the Struggles NAGA 101: A Study of Naga History and Cultural Struggles Naga Tribes: History, Culture, Indigenous Identity and Literature</a></li>
+<li><a href="https://link.springer.com/chapter/10.1007/978-3-031-89771-9_199">The Impact of Colonialism on Indigenous Cultures: A ...</a></li>
+<li><a href="https://globalindiannetwork.com/impact-on-indigenous-worlds-and-knowledge/">Erasing Roots: Colonialism&#x27;s Impact on Indigenous Worlds and ...</a></li>
+<li><a href="https://www.shodhpatra.org/papers/volume-1/issue-9/spijsh45310/">Colonialism and Its Impact on Indigenous Knowledge Systems in ...</a></li>
 
 </ul>
 </details>
@@ -205,25 +150,48 @@ rss · Smithsonian 历史与文化 · 12月3日 21:01
 
 ---
 
+<a id="item-culture-news-2"></a>
+### [巴西释放 3200 万只实验室培育的蚊子，儿童疾病病例减少](https://www.smithsonianmag.com/smart-news/researchers-released-32-million-lab-bred-mosquitoes-in-brazil-which-helped-reduce-cases-of-dengue-and-other-diseases-among-kids-180989975/) ⭐️ 8.0/10
+
+巴西研究人员释放了 3200 万只感染了病毒抵抗细菌的实验室培育蚊子，这有助于减少儿童中登革热和其他疾病的病例。
+
+rss · Smithsonian 历史与文化 · 12月3日 20:21
+
+**「背景信息」** 巴西研究人员在巴西城市贝洛奥里藏特的不同社区释放了 3200 万只经过实验室培育的蚊子。这些蚊子被感染了一种名为沃尔巴西亚的细菌，这种细菌可以降低疾病传播。研究表明，在沃尔巴西亚感染蚊子存在的地区，学龄儿童感染登革热、基孔肯雅热和寨卡病毒等蚊媒传染病的可能性比没有这些蚊子的地区要低。这种创新的疾病控制方法展示了公共卫生领域的一个重要进展。
+
+**「影响」** 这项研究对普通人的生活有着重要的启示。它表明，通过创新的生物技术手段，我们可以有效地控制疾病的传播。对于中国年轻读者来说，这不仅仅是一个科学研究的成果，更是一个关于如何利用科技改善公共健康的实例。它引发了一个问题：我们是否可以利用类似的技术来预防其他疾病的传播？
+
+<details><summary>参考链接</summary>
+<ul>
+<li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC5325245/">The potential role of Wolbachia in controlling the ...</a></li>
+<li><a href="https://news.yale.edu/2026/11/23/wolbachia-mosquito-bug-could-change-everything">‘Wolbachia’ mosquito: The bug that could change everything</a></li>
+<li><a href="https://www.the-scientist.com/how-wolbachia-emerged-as-an-ally-in-the-fight-against-disease-vectors-74909">How Wolbachia Emerged as an Ally in the Fight Against Disease ...</a></li>
+<li><a href="https://blog.pacr.co/blog/wolbachia-mosquitoes-and-dengue-a-success-story">Wolbachia Mosquitoes and Dengue Control: A Success Story</a></li>
+<li><a href="https://www.cdc.gov/mosquitoes/mosquito-control/mosquitoes-with-wolbachia.html">Mosquitoes with Wolbachia | Mosquitoes | CDC</a></li>
+<li><a href="https://www.nature.com/articles/s41591-026-04764-1">Long-term dengue control in a hyperendemic setting following ...</a></li>
+
+</ul>
+</details>
+
+**标签**: `#Public Health`, `#Innovation`, `#Disease Control`, `#Brazil`, `#Mosquitoes`, `#Wolbachia`, `#Dengue`
+
+---
+
 <a id="item-culture-news-3"></a>
 ### [2026 年五本最佳青少年读物](https://www.theguardian.com/books/2026/dec/03/five-of-the-best-young-adult-books-of-2026) ⭐️ 8.0/10
 
-2026 年，五本引人深思且文化相关的青少年读物脱颖而出，聚焦女性主义幻想和多元文化背景。
+2026 年，五本引人入胜的青少年读物脱颖而出，聚焦女性主义奇幻和文化多样性，为年轻读者提供了深刻的阅读体验。
 
 rss · The Guardian 图书 · 12月3日 16:00
 
-**「背景信息」** 2026 年，《卫报》发布了一份关于青少年文学的精选列表，其中包括了五本备受推崇的作品。这些书籍不仅具有深刻的思考性和文化相关性，而且聚焦于女权主义幻想和多元文化背景。例如，《讲述长故事的讲述者》由 Liz Hyder 撰写，插画由 Tom de Freston 完成，讲述了一个关于家庭、秘密和希望的故事。另一本《神与少女之血》由 Katja Kaine 创作，描绘了一个关于反抗和女权主义的奇幻故事。这些书籍不仅为青少年读者提供了丰富的想象空间，还融入了社会评论，反映了当代社会的多样性和复杂性。
+**「背景信息」** 《五本 2026 年最佳青少年读物》这篇文章由《卫报》的 Imogen Russell Williams 撰写，列出了 2026 年五本值得关注的青少年文学作品。这些书籍不仅具有女性主义幻想元素，还涵盖了多元文化背景，旨在吸引对中国年轻读者具有启发性的内容。文章中提到的书籍包括《讲述长篇故事的讲述者》、《血神与少女》等，这些作品通过丰富的想象力和深刻的主题，展现了青少年文学的新趋势。
 
-**「影响」** 这些书籍不仅为年轻读者提供了丰富的想象空间，还通过多元文化背景和女性主义主题，促进了社会意识的提升。它们有助于培养年轻一代对不同文化的理解和尊重，同时也鼓励他们思考性别平等和社会正义等现实问题。
+**「影响」** 这些书籍不仅为年轻读者提供了丰富的想象空间，还通过展现多元文化背景和女性主义主题，激发了对社会问题的思考。例如，《Blood of Gods and Girls》通过描绘一个亚洲背景下的女性反抗故事，强调了女性在社会中的地位和权力，这对于培养年轻读者的性别意识和社会责任感具有重要意义。
 
 <details><summary>参考链接</summary>
 <ul>
 <li><a href="https://www.theguardian.com/books/2026/dec/03/five-of-the-best-young-adult-books-of-2026">Five of the best young adult books of 2026 - The Guardian</a></li>
-<li><a href="https://www.euppublishing.com/doi/full/10.3366/ircl.2026.0677">Understanding (Post) Feminist Girlhood Through Young Adult ...</a></li>
-<li><a href="https://msmagazine.com/2026/01/12/anticipated-new-feminist-books-2026-reads-for-the-rest-of-us-women-feminist-lgbtq-writers/">Reads for the Rest of Us: The Most Anticipated Feminist Books ...</a></li>
-<li><a href="https://jcrelc.com/blog/children-s-and-young-adult-literature-what-are-the-diversity-trends-in-2026">Children’s and Young Adult Literature: What are the Diversity ...</a></li>
-<li><a href="https://en.gmw.cn/2026-10/14/content_39046889.htm">Young Chinese writers share views on bringing Chinese ...</a></li>
-<li><a href="https://www.chinadaily.com.cn/a/202609/11/WS6aa3ca36e4b06d4aa055d9f0.html">Chinese literature reaches global youth through library ...</a></li>
+<li><a href="https://www.theguardian.com/books/2026/dec/03/five-of-the-best-young-adult-books-of-2026">Five of the best young adult books of 2026 | The Guardian</a></li>
 
 </ul>
 </details>
@@ -233,349 +201,322 @@ rss · The Guardian 图书 · 12月3日 16:00
 ---
 
 <a id="item-culture-news-4"></a>
-### [女性能否成为国王？](https://aeon.co/essays/why-dont-voters-elect-women-women-do-lead-and-lead-well) ⭐️ 8.0/10
+### [乔治·桑德斯《守夜》有声书书评：石油大亨的道德审判](https://www.theguardian.com/books/2026/dec/03/vigil-by-george-saunders-audiobook-review-darkly-comic-tale-of-an-oil-tycoons-reckoning) ⭐️ 8.0/10
 
-本文探讨了女性在领导职位上面临的历史和社会障碍，质疑了传统关于领导和性别角色的观点。
+乔治·桑德斯的《守夜》有声书讲述了一位石油大亨在气候变化问题上的道德审判，通过黑色幽默的方式引人深思。
 
-rss · Aeon 观念与文化 · 12月3日 11:00
+rss · The Guardian 图书 · 12月3日 15:00
 
-**「女性领导力的历史与社会障碍」** 本文探讨了女性在领导职位上所面临的历史和社会障碍，质疑了传统的领导力和性别角色观念。文章以埃及女王哈特谢普苏特为例，说明了女性在历史上领导地位的不易。哈特谢普苏特在 15 世纪 BCE 登上埃及王位，但她必须以男性形象出现才能被接受。文章指出，女性在领导职位上的缺席往往被归咎于能力问题，但这种观点忽略了领导力本身被定义为有利于男性特质的方式。作者通过跨文化比较，展示了领导力的多样性，并指出女性在领导中往往通过社会地位和专业知识来维持权威，而不是通过强制力。
+**「关于乔治·桑德斯」** 乔治·桑德斯是一位美国作家，以其短篇小说和小说《林肯在巴尔多》（2017 年）而闻名，该作品赢得了布克奖。他的作品通常以独特的幽默和深刻的主题著称，其中《守夜》是一部关于石油大亨与气候变化道德审判的黑暗喜剧故事。
 
-**「影响」** 这篇关于女性领导力的文章引发了一个引人深思的问题：在当今社会，女性在领导岗位上的代表性仍然不足。这不仅是一个性别平等的问题，更关乎领导力的多样性和社会进步。文章指出，女性领导者在历史上往往通过社会地位和专业知识来维持权威，而不是通过强制力。这种领导风格在解决复杂问题时可能具有独特优势。因此，提高女性在领导岗位上的代表性，不仅有助于打破性别偏见，还能为社会带来更多元化的领导视角和解决方案。
+**「影响」** 《守夜》这本有声书通过一个石油大亨与气候变化之间的道德对决，为普通人的生活带来了一个启示：我们每个人都有责任思考自己的行为对环境的影响。这本书不仅提供了对气候变化的深刻反思，还通过其独特的黑暗喜剧风格，使严肃的主题变得易于接近和理解，这对于年轻读者来说尤其有意义。
 
 <details><summary>参考链接</summary>
 <ul>
-<li><a href="https://www.stkate.edu/academics/women-in-leadership-degrees/barriers-to-female-leadership">Overcome Barriers to Female Leadership | St. Catherine University</a></li>
-<li><a href="https://www.intangiblecapital.org/index.php/ic/article/view/3238">Barriers to female leadership : A review of the... | Intangible Capital</a></li>
-<li><a href="https://research.cbs.dk/en/publications/women-gender-stereotypes-amp-leadership-overcoming-the-negatives-/">Women , Gender Stereotypes, &amp; Leadership : Overcoming the...</a></li>
-<li><a href="https://egc.yale.edu/news/250306/towards-gender-equality-newsletter-issue-7-women-leadership">Towards Gender Equality Newsletter Issue #7: Women in Leadership</a></li>
-<li><a href="https://blogs.vorecol.com/blog-analyzing-gender-differences-in-360degree-feedback-responses-implications-for-leadership-development-strategies-193726">Analyzing Gender Differences in 360Degree Feedback Responses...</a></li>
-<li><a href="https://www.monitor.co.ug/uganda/oped/letters/current-impact-of-women-in-leadership-positions--4550382">Current impact of women in leadership positions | Monitor</a></li>
+<li><a href="https://en.wikipedia.org/wiki/George_Saunders">George Saunders - Wikipedia</a></li>
+<li><a href="https://www.enotes.com/topics/george-saunders">George Saunders Biography - eNotes.com</a></li>
+<li><a href="https://medium.com/@frat1309/book-summary-vigil-by-george-saunders-2e9b2c9fc66f">George Saunders&#x27; &quot;Vigil&quot; Audiobook: Can Compassion Survive ...</a></li>
+<li><a href="https://www.nybooks.com/articles/2026/07/23/climate-and-punishment-vigil-george-saunders/">George Saunders Takes On the Climate Change Novel | Gabriel ...</a></li>
+<li><a href="https://www.bloomberg.com/news/articles/2026-01-29/george-saunders-on-climate-guilt-ai-and-critical-thinking">George Saunders on Climate Guilt, AI and Critical Thinking</a></li>
 
 </ul>
 </details>
 
-**标签**: `#Gender Roles`, `#Leadership`, `#Social Debate`, `#Cultural Shifts`, `#History`
-
----
-
-<a id="item-culture-news-5"></a>
-### [《傲慢与偏见》导演谈新系列：责任重大](https://www.bbc.co.uk/news/articles/cv8e05d414l9o?at_medium=RSS&amp;at_campaign=rss) ⭐️ 8.0/10
-
-Netflix 新系列《傲慢与偏见》导演 Euros Lyn 表示，他感到有重大责任来公正地呈现这部经典小说，希望每个时代都能有与之共鸣的版本。
-
-rss · BBC 文化娱乐 · 12月3日 19:01
-
-**「背景信息」** 《傲慢与偏见》是简·奥斯汀的经典小说，自 1813 年首次出版以来，这部作品已经跨越了两个多世纪。Netflix 的新系列由导演 Euros Lyn 执导，他之前曾执导过《心跳》、《梦想之马》、《放荡不羁》、《黑镜》、《神探夏洛克》和《幸福谷》等知名剧集。Lyn 表示，他感到有巨大的责任来公正地呈现这部作品，并希望每一代人都能有一个与之产生共鸣的版本。他强调，奥斯汀是一位杰出的讽刺家，她对人类条件的理解无人能及。她的情感洞察力揭示了关于爱情和生活的真理，这些真理在 iPhone 和 Tinder 的时代与摄政时代一样相关。
-
-**「影响」** Netflix 的新系列《傲慢与偏见》的导演 Euros Lyn 表示，他感到有巨大的责任来公正地呈现这部作品。这不仅是对原著的尊重，也是对每一代观众的尊重。这一态度提醒我们，经典文学作品的价值在于其跨越时代的普遍性，而每一次的改编都应努力保持这种价值。
-
-<details><summary>参考链接</summary>
-<ul>
-<li><a href="https://en.wikipedia.org/wiki/Jane_Austen">Jane Austen - Wikipedia</a></li>
-<li><a href="https://www.britannica.com/biography/Jane-Austen">Jane Austen | Biography, Books, Timeline, Cause of Death ...</a></li>
-<li><a href="https://www.bbc.com/news/articles/cmx20wg75gw0o">King Charles and Idris Elba to appear as double act for charity film</a></li>
-
-</ul>
-</details>
-
-**标签**: `#Jane Austen`, `#Pride and Prejudice`, `#Netflix`, `#Adaptation`, `#Literary Discussion`, `#Cultural Adaptation`
+**标签**: `#Audiobook`, `#Climate Change`, `#Moral Reckoning`, `#Dark Comedy`, `#George Saunders`, `#Book Review`
 
 ---
 
 ## 财经新闻
 
 <a id="item-finance-news-1"></a>
-### [巴塞尔委员会审查银行加密资产风险敞口审慎标准](https://www.bis.org/media-releases/20261203-basel-committee-review-prudential-standard-banks-cryptoasset-exposures) ⭐️ 7.0/10
+### [欧洲央行副行长探讨欧元区 AI 机遇](https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261204~b7cc128979.en.html) ⭐️ 8.0/10
 
-巴塞尔委员会正在审查银行对加密资产的风险敞口审慎标准，预计 2027 年第一季度将提供更新。
+欧洲央行副行长 Boris Vujčić在巴黎举行的 AI 国际峰会上发表演讲，讨论了 AI 在欧元区和欧洲央行（ECB）的经济效益和战略意义，强调战略自主性和快速整合 AI 技术的必要性。
 
-rss · BIS 监管与政策公告 · 12月3日 00:00
+rss · 欧洲央行 — 新闻发布 · 12月4日 08:15
 
-**「背景信息」** 巴塞尔委员会是银行监管的主要全球标准制定机构，负责制定银行审慎监管和监督的全球标准。它为银行监管事项的合作提供了一个论坛，旨在加强全球银行的监管、监督和实践，以增强金融稳定性。巴塞尔委员会向中央银行行长和监管机构负责人小组报告，并寻求其对重大决策的认可。该委员会没有正式的超国家权力，其决定没有法律约束力。相反，委员会依靠成员国的承诺来实现其使命。
+**「背景信息」** 欧洲央行副行长 Boris Vujčić在巴黎举行的 Adopt AI 国际峰会上发表演讲，讨论了人工智能（AI）在欧元区和欧洲央行（ECB）的经济效益和战略影响。他强调了战略自主性和快速整合 AI 技术的必要性。Vujčić指出，欧洲在技术上严重依赖外部发展，特别是在 AI 模型和计算基础设施方面。他强调，欧洲需要建立自己的基础设施来开发、培训和部署 AI 系统，以减少对外部供应商的依赖。此外，Vujčić提到，ECB 正在推进数字欧元，以保持对支付手段的控制权。他还提到，AI 的快速和广泛采用可能每年为欧元区生产率增长增加 0.3 至 0.4 个百分点，这对于长期生产率增长较弱且适龄人口即将减少的经济体来说至关重要。
 
-**「影响」** 巴塞尔委员会对银行加密资产敞口审慎标准的审查，对学习会计和金融的中国大学生具有重要意义。这反映了新兴金融法规和加密资产相关的风险。审查结果预计将在 2027 年第一季度公布，这将有助于学生了解银行在处理加密资产风险时的资本要求和监管框架，从而在未来的职业生涯中更好地应对相关挑战。
+**「影响」** 欧洲央行副行长 Boris Vujčić在演讲中提到，快速采用人工智能（AI）技术可以每年为欧元区增加 0.3 至 0.4 个百分点的生产力增长。这对会计和金融专业的学生来说是一个重要的启示，因为它表明 AI 技术不仅能够提高效率，还能够对整个经济产生深远的影响。学生们应该关注 AI 在财务报告、审计和风险管理中的应用，以及它如何改变企业估值和决策过程。
 
 <details><summary>参考链接</summary>
 <ul>
-<li><a href="https://en.wikipedia.org/wiki/Basel_Committee_on_Banking_Supervision">Basel Committee on Banking Supervision - Wikipedia</a></li>
-<li><a href="https://www.bis.org/committees/bcbs/overview">Basel Committee on Banking Supervision | Bank for International...</a></li>
-<li><a href="https://corporatefinanceinstitute.com/resources/career-map/sell-side/risk-management/basel-iii/">Basel III - Overview , History, Key Principles, Impact</a></li>
-<li><a href="https://en.wikipedia.org/wiki/Basel_II">Basel II - Wikipedia</a></li>
-<li><a href="https://www.bis.org/publications/202407-standards-disclosure-cryptoasset-exposures.pdf">Disclosure of cryptoasset exposures</a></li>
-<li><a href="https://www.fsb.org/">Financial Stability Board - Promoting global financial stability ...</a></li>
+<li><a href="https://www.ecb.europa.eu/press/financial-stability-publications/fsr/special/html/ecb.fsrart202611_01~dd6e15a84a.en.html">Financial stability implications of AI adoption in the financial industry...</a></li>
+<li><a href="https://www.anthropic.com/institute/econ-scenarios">Scenarios for our Economic Future \ Anthropic</a></li>
+<li><a href="https://link.springer.com/article/10.1007/s13132-026-03503-8">The Industrial Readiness for Adoption of Artificial Intelligence in Small...</a></li>
+<li><a href="https://www.ecb.europa.eu/press/key/date/2026/html/ecb.sp261204~b7cc128979.en.html">The AI opportunity for the euro area and the ECB</a></li>
 
 </ul>
 </details>
 
-**标签**: `#Basel Committee`, `#banking regulation`, `#cryptoassets`, `#financial stability`, `#accounting`, `#finance`
+**标签**: `#AI in Finance`, `#European Central Bank`, `#Economic Strategy`, `#Technology Adoption`, `#Productivity Growth`
 
 ---
 
 ## AI 与有趣工具
 
 <a id="item-tech-news-1"></a>
-### [MedGemma 2：谷歌推出最强大的开放健康 AI 模型](https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/) ⭐️ 8.0/10
+### [Cloudflare 2027 年全面实现后量子安全](https://blog.cloudflare.com/project-quantum-leap/) ⭐️ 8.0/10
 
-谷歌推出了 MedGemma 2，这是其最强大的开放健康 AI 模型，旨在帮助开发者构建更复杂的医疗工具和工作流程。
+Cloudflare 宣布将在 2027 年实现全面后量子安全，展示了其对网络安全的持续承诺和对技术创新的投入。
 
-rss · Google Research · 12月3日 17:11
+hackernews · Cloudflare 官方博客 · 12月3日 12:26 · [社区讨论](https://news.ycombinator.com/item?id=50744609)
 
-**「背景信息」** MedGemma 2 是由谷歌研究团队开发的一个强大的开放健康人工智能模型。它基于 Gemma 4 架构，增加了原生医疗工具调用和定位能力，并提供了两种尺寸，适用于服务器和边缘设备。MedGemma 2 的目标是帮助开发者构建更复杂的工具化工作流程，从而在医疗保健领域产生实际影响。该模型已在 Hugging Face Transformers 和 vLLM 等生态系统中得到支持，并可在 Google Cloud 的 Gemini 平台上找到。MedGemma 2 的推出标志着谷歌在健康人工智能领域的一个重要进展，它为全球开发者提供了一个强大的工具，以促进医疗保健领域的创新。
+**「背景」** Cloudflare 是一家全球知名的云计算公司，致力于提供快速、安全、可靠的互联网服务。该公司在网络安全和加密技术方面有着深厚的积累和丰富的经验。在量子计算技术迅速发展的背景下，Cloudflare 认识到传统加密技术在未来可能面临被量子计算机破解的风险，因此早在 2016 年就开始了后量子加密技术的研发工作。Cloudflare 通过多年的努力，已经在多个方面取得了重要进展，包括推动后量子加密技术的标准化、为用户提供后量子加密服务等。2027 年，Cloudflare 计划实现所有产品和服务全面采用后量子加密技术，以应对未来可能出现的网络安全威胁。
 
-**「影响」** MedGemma 2 的推出，为医疗 AI 开发者提供了一个强大的开放模型，这可能会在医疗保健领域产生实际影响。它不仅能够帮助开发者构建更复杂的工具，还能在电子健康记录和医学图像分析等方面提供支持，从而改善全球医疗保健提供者的服务质量。
+**「影响」** Cloudflare 的这项计划意味着，到 2027 年，所有使用 Cloudflare 服务的网站都将享受到更高级别的网络安全保障。这对于普通用户来说，意味着在浏览和使用网站时，个人信息和交易数据将得到更有效的保护，尤其是在面对未来可能出现的量子计算机威胁时。这也提醒我们，网络安全是一个持续的过程，需要不断更新和改进技术，以应对不断变化的威胁。
 
 <details><summary>参考链接</summary>
 <ul>
-<li><a href="https://huggingface.co/google/medgemma-2-E4B-it">google/medgemma-2-E 4 B-it · Hugging Face</a></li>
-<li><a href="https://deepmind.google/models/gemma/">Gemma — Google DeepMind</a></li>
-<li><a href="https://ollama.com/library/medgemma2">Google&#x27;s most advanced open model for health AI , built for real-world...</a></li>
-<li><a href="https://blog.google/innovation-and-ai/technology/health/medgemma-2/">Introducing MedGemma 2: our most advanced open model for ...</a></li>
-<li><a href="https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/">Introducing MedGemma 2: Our most capable open model for ...</a></li>
-<li><a href="https://ollama.com/library/medgemma2">Google&#x27;s most advanced open model for health AI, built for real - world ...</a></li>
+<li><a href="https://blog.cloudflare.com/project-quantum-leap/">Cloudflare will be fully post-quantum in 2027 | Cloudflare Blog</a></li>
+<li><a href="https://developers.cloudflare.com/ssl/post-quantum-cryptography/">Post-quantum cryptography (PQC) · Cloudflare SSL/TLS docs</a></li>
+<li><a href="https://www.cloudflare.com/pqc/">Post-quantum cryptography solutions | PQC compliance | Cloudflare</a></li>
+<li><a href="https://developers.cloudflare.com/ssl/post-quantum-cryptography/">Post-quantum cryptography (PQC) · Cloudflare SSL/TLS docs</a></li>
+<li><a href="https://blog.cloudflare.com/project-quantum-leap/">Cloudflare will be fully post-quantum in 2027 | Cloudflare Blog</a></li>
+<li><a href="https://blog.cloudflare.com/pq-is-still-safe/">Post-quantum cryptography is still safe | Cloudflare Blog</a></li>
 
 </ul>
 </details>
 
-**标签**: `#Health AI`, `#Open Model`, `#Google Research`, `#Developer Community`, `#Healthcare Innovation`
+**标签**: `#Cybersecurity`, `#Post-Quantum Encryption`, `#Cloudflare`, `#Technology`, `#Innovation`
 
 ---
 
 <a id="item-tech-news-2"></a>
-### [重新思考大规模 AI 的治理](https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale/) ⭐️ 8.0/10
+### [MedGemma 2：谷歌推出最强大的开放健康 AI 模型](https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/) ⭐️ 8.0/10
 
-金融服务业正成为展示如何深入嵌入负责任的 AI 实践的窗口，以跟上其日益增长规模和复杂性。
+谷歌研究团队推出了 MedGemma 2，这是他们最强大的开放健康 AI 模型。该模型基于 Gemma 4，增加了原生医疗工具调用和定位能力，适用于服务器和边缘设备。
 
-rss · MIT 科技评论 · 12月3日 14:00
+rss · Google Research · 12月3日 17:11
 
-**「背景信息」** 《麻省理工学院技术评论》是一家由麻省理工学院全资拥有的双月刊杂志，自 1899 年成立以来，它提供对技术发展的深入分析和见解。该杂志的洞察和分析解释了科技如何改变我们的世界，并预测了未来的趋势。《麻省理工学院技术评论洞察》是该杂志的定制出版部门，负责在美国和国外进行定性和定量研究，并发布各种内容。在讨论人工智能治理时，它强调了在金融服务业中嵌入负责任的 AI 实践的重要性，这反映了该行业规模和复杂性的增长。
+**「背景信息」** MedGemma 2 是由 Google Research 推出的一个开放的健康人工智能模型。它基于 Gemma 4 模型，增加了原生医疗工具调用和定位能力，并提供了两种尺寸，适用于服务器和边缘设备。MedGemma 2 的推出旨在促进研究人员、开发者、临床医生、医疗系统和政策制定者之间的合作，共同推动人工智能在医疗保健领域的应用。自 2025 年发布以来，MedGemma 已被下载超过 1000 万次，由超过 6 万名独特用户使用，并贡献了超过 1000 个衍生模型。MedGemma 2 的推出，标志着医疗人工智能领域的一个重要进展，它可以帮助开发者构建更复杂的工具化工作流程，从而为全球医疗保健提供者提供更好的医疗服务。
 
-**「影响」** 对于普通人的生活来说，这意味着金融服务业的 AI 治理不仅仅是技术问题，更是关乎信任和公平的问题。随着 AI 在金融领域的深入应用，如何确保 AI 的决策过程透明、公正，以及如何防止 AI 偏见，这些都是我们需要关注的重要议题。
+**「影响」** MedGemma 2 的推出，为医疗 AI 开发者提供了一个强大的工具，有助于改善全球医疗保健提供者的服务质量。这个模型不仅能够处理复杂的医疗工具调用，还能在电子健康记录和医学文献中寻找相关信息，从而为临床医生提供更全面的辅助。对于普通民众来说，这意味着未来可能会有更多基于 AI 的医疗工具，帮助医生更准确地诊断和治疗疾病。
 
 <details><summary>参考链接</summary>
 <ul>
-<li><a href="https://en.wikipedia.org/wiki/MIT_Technology_Review">MIT Technology Review - Wikipedia</a></li>
-<li><a href="https://www.technologyreview.com/author/mit-technology-review-insights/">MIT Technology Review Insights</a></li>
-<li><a href="https://www.technologyreview.com/supertopic/about-mit-technology-review/">About MIT Technology Review</a></li>
-<li><a href="https://www.gibsondunn.com/sameera-kimatrai-and-aliya-padhani-explore-responsible-ai-governance-in-financial-services/">Sameera Kimatrai and Aliya Padhani Explore Responsible AI ...</a></li>
-<li><a href="https://www.linkedin.com/posts/sridharpoluri_why-ai-governance-will-define-the-future-activity-7452393822887641088-eNwP">Aninda Bhattacharyya on AI responsibility in financial services</a></li>
-<li><a href="https://www.microsoft.com/en-us/ai/responsible-ai">Responsible AI : Ethical policies and practices | Microsoft AI</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Gemma_%28language_model%29">Gemma (language model) - Wikipedia</a></li>
+<li><a href="https://deepmind.google/models/gemma/gemma-4/">Gemma 4 — Google DeepMind</a></li>
+<li><a href="https://gemmai4.com/features/">Gemma 4: Features &amp; Technical Capabilities - full feature ...</a></li>
+<li><a href="https://blog.google/innovation-and-ai/technology/health/medgemma-2/">Introducing MedGemma 2: our most advanced open model for ...</a></li>
+<li><a href="https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/">Introducing MedGemma 2: Our most capable open model for ...</a></li>
+<li><a href="https://blog.google/innovation-and-ai/technology/health/medgemma-global-healthcare/">MedGemma is helping health providers deliver better care</a></li>
 
 </ul>
 </details>
 
-**标签**: `#AI Governance`, `#Financial Services`, `#Technology Ethics`, `#Innovation`
+**标签**: `#Health AI`, `#Open Model`, `#Google Research`, `#Developer Community`, `#Medical AI`
 
 ---
 
 <a id="item-tech-news-3"></a>
-### [NVIDIA 在量子计算领域的突破：AI 加速量子计算机的发展](https://blogs.nvidia.com/blog/gtc-washington-dc-2026-sam-stanwyck-quantum/) ⭐️ 8.0/10
+### [AI 预测妊娠并发症：改善美国孕产妇健康的新希望](https://news.mit.edu/2026/could-ai-be-used-predict-pregnancy-complications-1203) ⭐️ 8.0/10
 
-NVIDIA 的量子产品总监 Sam Stanwyck 在 GTC 华盛顿特区大会上宣布，通过 AI 和模拟技术的突破，量子计算机的发展速度加快，使得解决科学难题成为可能，同时降低了科学应用的资源需求。
+美国孕产妇死亡率在发达国家中最高，特别是边缘化群体。研究人员正在探索使用 AI 预测妊娠并发症，旨在改善孕产妇健康结果。
 
-rss · NVIDIA 官方博客 · 12月3日 17:43
+rss · MIT News — AI · 12月3日 22:00
 
-**「背景」** NVIDIA 的 Sam Stanwyck 在 NVIDIA GTC 华盛顿特区大会上介绍了量子计算领域的进展。他强调了 AI 在开发量子计算机以及减少科学应用所需资源方面的作用。NVIDIA 正在开发更好的量子硬件，并减少化学、材料科学和物理学应用所需的资源。Stanwyck 提到了 NVIDIA Groq 3 LPX 系统在量子纠错方面的进展，Atom Computing 的自主校准技术，以及 Infleqtion 计划将量子处理器带入 NVIDIA 加速量子研究中心。AI 将在量子计算机的每个级别——从算法到架构到硬件本身的设计、开发、实现中发挥关键作用。
+**「背景」** 美国拥有高收入国家中最高的孕产妇死亡率，特别是在边缘化群体中更为突出。为了改善孕产妇的健康状况，研究人员正在探索使用人工智能（AI）来预测妊娠并发症。例如，麻省理工学院（MIT）的阿卜杜勒·拉蒂夫·贾梅尔健康机器学习诊所（MIT Jameel Clinic）和加州北部的凯撒永久医疗集团的研究人员设计了一个 AI 模型，该模型在超过 40 万次妊娠的数据集上进行了训练，以预测妊娠并发症的风险。这些数据包括年龄、性别、种族、教育和社会脆弱性，以及妊娠期间常规收集的实验室值和生命体征。这项研究对于公众健康具有重要意义，因为它有可能直接影响年轻人的生活。
 
-**「影响」** NVIDIA 的 Sam Stanwyck 在 GTC 华盛顿特区大会上宣布的量子计算突破，对于普通人来说意味着量子计算机将更快地解决科学难题。AI 在设计和开发量子计算机的各个层面发挥着关键作用，这可能会降低科学研究和材料科学等领域的资源需求，使这些技术更加普及。
+**「影响」** 这项研究对于普通人的生活有着重要的启示。它表明，人工智能在医疗领域的应用可以帮助预测孕期并发症，从而改善孕产妇的健康状况。对于年轻人来说，这意味着未来在孕期保健方面可能会出现更加精准和个性化的服务。此外，这项研究也提出了一个引人深思的问题：如何确保这些技术能够公平地服务于所有人群，特别是那些处于边缘化的群体。
 
 <details><summary>参考链接</summary>
 <ul>
-<li><a href="https://forklog.com/en/nvidia-boosts-quantum-computer-error-correction-speed-by-nearly-14-times/">Nvidia Boosts Quantum Computer Error Correction Speed... | ForkLog</a></li>
-<li><a href="https://www.ixbt.com/news/2026/12/03/nvidia-zaiavila-cto-groq-3-lpx-uskoriaet-dekodirovanie-osibok-kvantovyx-kompiuterov-pocti-v-14-raz.html">Nvidia заявила, что Groq 3 LPX ускоряет декодирование ошибок...</a></li>
-<li><a href="https://t.me/NVIDIA/2903">NVIDIA – Telegram</a></li>
-<li><a href="https://quantumcomputingreport.com/atom-computing-deploys-autonomous-ai-agent-built-on-nvidia-ising-achieving-15x-gate-fidelity-gain/">Atom Computing Deploys Autonomous AI Agent Built on NVIDIA ...</a></li>
-<li><a href="https://thequantuminsider.com/2026/12/01/atom-computing-deploys-nvidia-ai-agent-quantum-hardware-development/">Atom Computing Deploys NVIDIA-Powered AI Agent for Quantum ...</a></li>
-<li><a href="https://developer.nvidia.com/ising">NVIDIA Ising — AI for Quantum Computing - NVIDIA Developer</a></li>
-<li><a href="https://developer.nvidia.com/cuda-downloads">CUDA Toolkit 13.5.0 Downloads | NVIDIA Developer</a></li>
-<li><a href="https://nvidia.github.io/cuda-quantum/latest/">CUDA - Q — NVIDIA CUDA - Q documentation</a></li>
-<li><a href="https://www.storagereview.com/news/nvidia-sc26-rubin-hpc-gpu-vera-cpu-hpc-rack-nemotron-for-science-quantum">NVIDIA SC26: Rubin HPC GPU With 50,000 CUDA Cores Due in 2028...</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Black_maternal_mortality_in_the_United_States">Black maternal mortality in the United States - Wikipedia</a></li>
+<li><a href="https://worldpopulationreview.com/country-rankings/maternal-mortality-rate-by-country">Maternal Mortality Rate by Country 2026</a></li>
+<li><a href="https://www.sheknows.com/parenting/articles/1235097806/america-maternal-infant-health-crisis/">America&#x27;s Maternal and Infant Health Crisis is Getting Worse</a></li>
+<li><a href="https://verticalaihealthcare.com/vertical-vs-horizontal-ai-2026-healthcare-outcomes/">Vertical vs. Horizontal AI in Healthcare : 2026 Outcomes</a></li>
+<li><a href="https://www.frontiersin.org/journals/reproductive-health/articles/10.3389/frph.2026.1787867/full">Frontiers | Advanced maternal age and assisted reproductive...</a></li>
+<li><a href="https://www.researchwithrutgers.org/en/publications/optimal-maternal-and-neonatal-outcomes-and-associated-hospital-ch/">Optimal maternal and neonatal outcomes and associated hospital...</a></li>
 
 </ul>
 </details>
 
-**标签**: `#Quantum Computing`, `#AI in Technology`, `#NVIDIA`, `#Science Advancements`, `#Quantum Error Correction`
+**标签**: `#AI in Healthcare`, `#Maternal Health`, `#Public Health`, `#Machine Learning`, `#Pregnancy Complications`
 
 ---
 
 <a id="item-tech-news-4"></a>
-### [Intuit 与 OpenAI 联手打造 NightFalcon，保障复杂工作流程安全](https://openai.com/business/customer-stories/intuit) ⭐️ 8.0/10
+### [AI 如何从内部颠覆制药行业](https://www.technologyreview.com/2026/12/04/1150713/heres-how-ai-is-hijacking-the-drug-industry-from-the-inside/) ⭐️ 8.0/10
 
-Intuit 与 OpenAI 合作开发了 NightFalcon，这是一个 AI 驱动的安全审查系统，旨在自动化调查和修复复杂工作流程中的漏洞。该系统已成功修复了 87%的确认漏洞。
+AI 正在迅速改变制药行业，可能导致更有效和更经济的治疗方法，这可能会使目前的制药行业变得过时。
 
-rss · OpenAI 官方博客 · 12月3日 14:00
+rss · MIT 科技评论 · 12月4日 10:00
 
-**「背景信息」** Intuit 和 OpenAI 合作开发了 NightFalcon，这是一个基于 AI 的安全审查系统，旨在自动化调查和修复复杂工作流程中的漏洞。NightFalcon 结合了 Intuit 的业务背景和 OpenAI 的网络安全能力，通过使用 OpenAI 的 Daybreak Red 和 Daybreak Blue 模型，自动调查并指导修复。据 Intuit 报告，NightFalcon 发现的 87% 的漏洞已被确认并修复，其余的被认为是良性的。这个系统可以帮助工程师验证和修复问题，从而提高复杂工作流程的安全性。
+**「背景」** 人工智能正在迅速改变药物行业，可能会带来更有效和更经济的治疗方法，这可能会使目前的制药行业变得过时。例如，辉瑞公司表示，人工智能已经影响了药物开发的“每个”环节，包括起草文件和筛选来自全球 140 个国家的数千份安全报告。此外，像 Anthropic 和 Isomorphic Labs 这样的 AI 实验室正在积极开发能够快速提出新药物分子的 AI 模型，声称在不到十年的时间内将阿尔茨海默病、心脏病和精神疾病变成“过去式”。尽管这些声明听起来有些夸张，但 AI 在药物发现和开发中的应用正在逐渐改变这一行业。
 
-**「影响」** NightFalcon 的出现为普通用户提供了新的视角，即 AI 在网络安全领域的实际应用。它不仅提高了安全审查的效率，还通过将漏洞与业务影响联系起来，为工程师提供了更全面的保护工作流程的方法。对于对技术感兴趣的年轻人来说，NightFalcon 展示了 AI 如何帮助解决复杂的网络安全问题，并可能激发他们对这一领域的兴趣。
+**「影响」** AI 在药物研发中的应用正逐渐改变着制药行业，虽然目前 AI 在药物发现和开发方面的应用还处于早期阶段，但它有可能加速新药的研发，降低药物成本，从而使得现有的制药行业面临变革。对于普通民众来说，这意味着未来可能会有更多更有效的药物，同时价格也更加亲民。然而，这也引发了一个问题：随着 AI 在药物研发中扮演越来越重要的角色，制药行业的就业结构是否会发生变化？
 
 <details><summary>参考链接</summary>
 <ul>
-<li><a href="https://openai.com/business/customer-stories/intuit/">Intuit and OpenAI build NightFalcon to secure complex... | OpenAI</a></li>
-<li><a href="https://www.intuit.com/blog/innovative-thinking/tech-innovation/nightfalcon-context-aware-security-review/?ref=explainx">NightFalcon: Intuit and OpenAI&#x27;s security harness - Intuit Blog</a></li>
-<li><a href="https://cryptobriefing.com/intuit-openai-nightfalcon-workflow-security/">Intuit and OpenAI open-source NightFalcon to hunt security ...</a></li>
-<li><a href="https://blockchain.news/news/intuit-openai-nightfalcon-security">Intuit and OpenAI Launch NightFalcon for Workflow Security</a></li>
-<li><a href="https://openai.com/business/customer-stories/intuit/">Intuit and OpenAI build NightFalcon to secure complex ...</a></li>
-<li><a href="https://www.startuphub.ai/ai-news/artificial-intelligence/2026/intuit-s-nightfalcon-real-flaws-87-of-the-time">Intuit&#x27;s NightFalcon: real flaws 87% of the time - startuphub.ai</a></li>
+<li><a href="https://link.springer.com/chapter/10.1007/978-3-031-98022-0_1">History of Artificial Intelligence and Drug Discovery - Springer</a></li>
+<li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC7577280/">Artificial intelligence in drug discovery and development - PMC</a></li>
+<li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC11851753/">Artificial intelligence in drug development: reshaping the ...</a></li>
+<li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10385763/">Artificial Intelligence in Pharmaceutical Technology and Drug ...</a></li>
+<li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12972552/">Artificial Intelligence Applicability in the Pharmaceutical ...</a></li>
+<li><a href="https://www.mckinsey.com/industries/life-sciences/our-insights/generative-ai-in-the-pharmaceutical-industry-moving-from-hype-to-reality">Generative AI in the pharmaceutical industry | McKinsey</a></li>
 
 </ul>
 </details>
 
-**标签**: `#AI in cybersecurity`, `#Intuit`, `#OpenAI`, `#NightFalcon`, `#complex workflow security`
+**标签**: `#AI in Healthcare`, `#Drug Development`, `#Industry Disruption`, `#Technology Trends`
 
 ---
 
 <a id="item-tech-news-5"></a>
-### [Prelude 9B：首个开源的欧洲文本基础模型](https://openeurollm.eu/blog/prelude-announcement) ⭐️ 8.0/10
+### [Prelude 9B：首个全面开放的欧洲语言模型](https://openeurollm.eu/blog/prelude-announcement) ⭐️ 8.0/10
 
-OpenEuroLLM 发布了 Prelude 9B，这是首个开源的文本基础模型，由欧洲超级计算机训练，并采用 Apache 2.0 许可发布。这一举措对年轻科技爱好者来说具有重要意义。
+OpenEuroLLM 发布 Prelude 9B，首个全面开放的欧洲语言模型，旨在促进欧洲的技术主权。该模型提供全面训练数据和代码，由欧洲超级计算机 Leonardo 训练，支持多种语言。
 
 hackernews · magru · 12月3日 17:32 · [社区讨论](https://news.ycombinator.com/item?id=50749376)
 
-**「背景信息」** OpenEuroLLM 是一个由欧盟支持的联盟，由 20 个合作伙伴组成，旨在为所有官方欧盟语言构建开源的基础模型。该项目总预算为 3740 万欧元，预计到 2026 年 12 月 31 日推出首批模型。OpenEuroLLM 的第一个模型是 Prelude，一个参数数量为 91 亿的开源基础模型，采用 Apache 2.0 许可协议。Prelude 的训练数据中约有四分之三是英语。该项目旨在通过开放和透明的模型促进欧洲的 AI 创新和数字主权。
+**「背景信息」** OpenEuroLLM 是一个由欧盟支持的项目，旨在为欧盟所有官方语言以及更多语言开发一系列开源大型语言模型。该项目始于 2025 年 2 月 1 日，将持续到 2028 年 1 月 31 日，并部分资金来自数字欧洲计划。OpenEuroLLM 的目标是通过开源和透明的大型语言模型来促进欧洲的 AI 创新和数字主权。Prelude 9B 是 OpenEuroLLM 的首个官方模型，它是一个密集的纯文本基础模型，旨在为欧洲的技术主权做出贡献。该模型基于 Qwen 3 架构，使用欧洲超级计算机 Leonardo 进行训练，支持多种语言，并在多个多语言基准测试中表现出色。
 
-**「影响」** Prelude 9B 的发布为开源语言模型的发展迈出了重要一步，尤其对年轻读者来说，它提供了了解 AI 和技术的宝贵机会。这个模型由欧洲超级计算机训练，并采用 Apache 2.0 许可发布，这表明了欧洲在 AI 领域的努力和对技术主权的需求。对于教育者和研究人员来说，Prelude 9B 的开放性意味着他们可以访问训练数据和配置，从而促进教育和研究工作。
+**「影响」** Prelude 9B 的发布为开源语言模型社区带来了重大贡献，提供了一个完全开放的模型，包括全面的训练数据和代码。这对于欧洲来说尤其重要，因为它有助于增强技术主权。对于普通用户来说，这意味着可以更深入地了解 AI 的工作原理，并可能激发对 AI 研究的兴趣。
 
 <details><summary>参考链接</summary>
 <ul>
-<li><a href="https://mrkt30.com/what-is-openeurollm/">OpenEuroLLM: What It Is, Who Builds It and Prelude (2026)</a></li>
 <li><a href="https://www.openeurollm.eu/">OpenEuroLLM</a></li>
+<li><a href="https://mrkt30.com/what-is-openeurollm/">OpenEuroLLM: What It Is, Who Builds It and Prelude (2026)</a></li>
 <li><a href="https://openeurollm.eu/launch-press-release">OpenEuroLLM</a></li>
-<li><a href="https://www.mdpi.com/3042-8130/2/1/4">Open-Source Large Language Models in Education: A ... - MDPI</a></li>
-<li><a href="https://www.researchgate.net/publication/401321674_Open-Source_Large_Language_Models_in_Education_A_Narrative_Review_of_Evidence_Pedagogical_Roles_and_Learning_Outcomes">(PDF) Open-Source Large Language Models in Education: A ...</a></li>
-<li><a href="https://www.sciencedirect.com/science/article/pii/S2666920X2600007X">Large language models for education: An open-source paradigm ...</a></li>
+<li><a href="https://www.openeurollm.eu/prelude">Prelude 9B - OpenEuroLLM</a></li>
+<li><a href="https://www.startuphub.ai/ai-news/ai-research/2026/openeurollm-opens-its-first-model-prelude-9b">OpenEuroLLM opens its first model, Prelude 9B | StartupHub.ai</a></li>
+<li><a href="https://technewsreel.com/software-and-development/openeurollm-launches-prelude-9b-as-fully-transparent-ai-foundation">OpenEuroLLM Launches Prelude 9B as Fully Transparent AI ...</a></li>
 
 </ul>
 </details>
 
-**标签**: `#AI`, `#Open Source`, `#Language Models`, `#European Technology`, `#Education`
+**标签**: `#Open Source`, `#Language Models`, `#AI Research`, `#European Technology`, `#OpenEuroLLM`, `#Prelude 9B`
 
 ---
 
 <a id="item-tech-news-6"></a>
-### [Tailscale 更新至 v1.106，引入后量子密钥交换](https://tailscale.com/blog/pqc-key-exchange) ⭐️ 8.0/10
+### [Tailscale 更新：量子计算时代的网络安全新步伐](https://tailscale.com/blog/pqc-key-exchange) ⭐️ 8.0/10
 
-Tailscale 发布 v1.106 版本，引入后量子密钥交换功能，以增强网络安全，响应美国国家安全局（NSA）的建议。
+Tailscale 在最新版本 v1.106 中引入了后量子密钥交换，以增强网络安全，响应美国国家安全局（NSA）的建议。这一更新特别适用于对科技和隐私感兴趣的年轻读者。
 
 hackernews · tatersolid · 12月3日 18:29 · [社区讨论](https://news.ycombinator.com/item?id=50750276)
 
-**「背景」** Tailscale 是一款网络安全软件，它允许用户在多个设备之间安全地传输数据。在 2026 年 12 月 2 日，美国国家安全局（NSA）建议美国国家安全系统的操作员和供应商加快向后量子密码学（PQC）的过渡。这一建议是基于前沿人工智能实验室私下披露的“最近发现，这些发现影响了目前一些加密系统的安全性”。Tailscale 在今年早些时候开始执行向 PQC 的过渡，并将其列为首要任务。Tailscale v1.106 的发布引入了这一过渡的第一步，即通过引入混合握手来保护用户流量，以防止“现在收集，以后解密”的攻击。
+**「背景」** Tailscale 是一款网络虚拟私人网络（VPN）服务，旨在为用户提供安全、可靠的远程访问和连接。在最新的版本 v1.106 中，Tailscale 引入了基于后量子密码学（PQC）的密钥交换，这是对网络安全的重大改进。这一变化是在美国国家安全局（NSA）建议所有美国国家安全系统的操作员和供应商加快向 PQC 过渡的背景下进行的。NSA 指出，前沿人工智能实验室私下披露了“影响某些当前使用的加密系统安全性的新发现”。Tailscale 此举是为了保护用户流量免受“现在收集，以后解密”攻击，并继续其 PQC 过渡计划。
+
+**「影响」** Tailscale 在最新版本中引入了后量子密钥交换，这对于普通用户来说意味着网络连接的安全性得到了增强。这种技术可以帮助抵御未来可能出现的量子计算机的攻击。对于对技术感兴趣的年轻人来说，这是一个重要的进步，因为它展示了网络安全领域的前沿发展。此外，这也提醒我们，随着技术的发展，我们需要不断更新和改进我们的安全措施，以保护我们的数据和隐私。
 
 <details><summary>参考链接</summary>
 <ul>
-<li><a href="https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/">NSA Advises Immediate Transition to Post-Quantum Cryptography ...</a></li>
-<li><a href="https://arstechnica.com/security/2026/12/nsa-advises-immediate-transition-to-quantum-safe-crypto-what-you-should-know/">NSA advises immediate transition to quantum-safe crypto. What ...</a></li>
-<li><a href="https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4615285/nsa-announces-post-quantum-cryptography-measures-to-safeguard-national-security/">NSA Announces Post-Quantum Cryptography Measures to Safeguard ...</a></li>
+<li><a href="https://www.newscientist.com/article/2602229-what-is-post-quantum-cryptography-and-why-does-it-matter/">What is post - quantum cryptography and why does it... | New Scientist</a></li>
+<li><a href="https://news.ycombinator.com/item?id=50730738">NSA advises immediate transition to post - quantum cryptography</a></li>
+<li><a href="https://cellcog.ai/blog/post-quantum-joint-statement/">Anthropic, OpenAI, Google Urge Fast Post - Quantum Move | CellCog</a></li>
+<li><a href="https://tsapps.nist.gov/publication/get_pdf.cfm?pub_id=936706">Post-quantum cryptography and the quantum future of cybersecurity</a></li>
+<li><a href="https://blog.checkpoint.com/innovation/quantum-safe-cyber-security-current-capabilities-and-the-road-ahead/">Quantum-Safe Cybersecurity with Check Point</a></li>
+<li><a href="https://arxiv.org/html/2603.28728v1">Study of Post Quantum status of Widely Used Protocols</a></li>
 
 </ul>
 </details>
 
-**标签**: `#Cybersecurity`, `#Post-Quantum Cryptography`, `#Tailscale`, `#NSA`, `#Quantum Computing`
+**标签**: `#cybersecurity`, `#post-quantum cryptography`, `#Tailscale`, `#technology`, `#privacy`
 
 ---
 
 <a id="item-tech-news-7"></a>
-### [MiniMax-M4：高效的多模态混合专家模型](https://github.com/MiniMax-AI/MiniMax-M4) ⭐️ 7.0/10
+### [Chrome 将停止信任 ECDSA P-256 密钥，网站需更新证书](https://blog.google/security/keeping-https-connections-safe-in-chrome/) ⭐️ 7.0/10
 
-MiniMax-M4 是一款开源的多模态混合专家（MoE）模型，它在华为 950DT 芯片上表现出色，计算效率高，性能优于 NVIDIA 的 GB300 芯片。
+Chrome 浏览器计划从 2027 年 3 月 15 日起停止信任使用 ECDSA P-256 密钥的认证机构（CA）证书，这意味着需要更新证书的网站将无法在 Chrome 中默认信任。
 
-hackernews · cmrdporcupine · 12月3日 15:52 · [社区讨论](https://news.ycombinator.com/item?id=50747624)
+hackernews · arwt · 12月4日 05:16 · [社区讨论](https://news.ycombinator.com/item?id=50756729)
 
-**「背景信息」** MiniMax-M4 是由 MiniMax-AI 开发的一种开放权重、原生多模态混合专家（MoE）模型。该模型具有 2.74 万亿的总参数，每个标记有 660 亿个活跃参数，以及 1000 万个标记的上下文窗口。MiniMax-M4 通过深度模型-系统协同设计，最大化计算效率，并在更广泛的加速器上扩展可用计算能力。它采用硬件感知的模型设计，将训练和推理工作负载推向硬件性能极限，实现高计算利用率。为了缓解不同硬件上的 HBM 容量限制，MiniMax-M4 引入了 MiniMax 稀疏注意力 2（MSA2）和 MFlashKV，允许运行时 KV 缓存直接卸载到 SSD，而不影响延迟。该模型采用扩展-然后缩小的策略来扩展强化学习（RL）的计算：在多个集群上扩展，与领域专家合作并行训练专用模型，然后通过多教师在线策略蒸馏（MOPD）将它们的技能整合到一个单一统一模型中。评估显示，M4 推进了开放权重模型的智能前沿，在长期编码和代理任务上表现出竞争力。同时，它提供了高推理效率——在 Ascend 950DT 加速器上，M4 的吞吐量和延迟都优于许多运行在 GB300 上的较小开放权重模型。
+**「Chrome 浏览器安全更新：HTTPS 连接的安全措施」** Chrome 浏览器计划从 2027 年 3 月 15 日起停止信任使用 ECDSA P-256 密钥的认证机构（CA）证书。这意味着，任何通过 ECDSA P-256 密钥链式连接到 CA 的网站都需要获取新的证书，才能在 Chrome 浏览器中默认获得信任。Chrome 浏览器将显示全页警告，提醒用户访问使用 TLS 证书且证书链连接到 ECDSA P-256 CA 的网站。这一变化反映了 Chrome 浏览器对用户安全的承诺，旨在通过更新安全措施来保护用户。网站管理员应检查其证书链中是否包含 ECDSA P-256 CA 密钥，并在 2027 年 3 月 15 日之前与 CA 或托管服务提供商合作更换证书。此外，Chrome 浏览器还计划支持基于 Merkle 树证书（MTC）的量子密码学认证，并与 CA 合作确保明年早期提供支持。
 
-**「影响」** MiniMax-M4 模型在华为 950DT 芯片上的表现，其吞吐量是 NVIDIA GB300 的 3 倍，即使 950DT 的 HBM 容量只有 GB300 的 50%，计算能力只有 13%。这一成就表明，该模型在成本效率方面具有显著优势，可能会推动 AI 模型在更多硬件平台上的应用。对于普通用户来说，这意味着未来可能会有更多高效、成本更低的 AI 服务可用。
+**「影响」** Chrome 计划停止信任使用 ECDSA P-256 密钥的认证机构（CA）证书，这意味着网站需要获取新的证书才能在 Chrome 中保持信任。这一变化将促使网站管理员检查并更新他们的证书，以确保用户的安全连接。对于普通用户来说，这意味着在访问网站时，如果遇到安全警告，可能需要更新证书或注意网站的安全性。
 
 <details><summary>参考链接</summary>
 <ul>
-<li><a href="https://www.minimax.io/blog/m4">MiniMax M 4 : The Intelligence Frontier Under Compute Constraints...</a></li>
-<li><a href="https://github.com/MiniMax-AI/MiniMax-M4/blob/main/docs/MiniMax_M4_Technical_Report.pdf">MiniMax - M 4 /docs/ MiniMax _ M 4 _ Technical _Report.pdf at main...</a></li>
-<li><a href="https://openrouter.ai/minimax/minimax-m4">MiniMax M 4 - API Pricing &amp; Providers | OpenRouter</a></li>
-<li><a href="https://www.minimax.io/blog/m4">MiniMax M4: The Intelligence Frontier Under Compute ...</a></li>
+<li><a href="https://www.comss.ru/page.php?id=23235">Chrome с 15 марта 2027 года перестанет доверять...</a></li>
+<li><a href="https://habr.com/ru/articles/1115778/">Let&#x27;s Encrypt в начале 2027 года планирует выдавать... / Хабр</a></li>
+<li><a href="https://mainspy.ru/generator-ssh-klyuchej">Генератор SSH-ключей онлайн — Ed25519, RSA и ECDSA</a></li>
+<li><a href="https://blog.google/security/keeping-https-connections-safe-in-chrome/">Keeping HTTPS Connections Safe in Chrome</a></li>
+<li><a href="https://news.ycombinator.com/item?id=50756729">Keeping HTTPS Connections Safe in Chrome | Hacker News</a></li>
 
 </ul>
 </details>
 
-**标签**: `#AI Model`, `#Multimodal`, `#Mixture-of-Experts`, `#Compute Efficiency`, `#Huawei 950DT`, `#NVIDIA GB300`
+**标签**: `#Chrome`, `#HTTPS`, `#Security`, `#Cybersecurity`, `#Technology`
+
+---
+
+<a id="item-tech-news-8"></a>
+### [从大科技公司辞职投身 AI 开发：一位产品设计师的转型之路](https://drawsolve.com/blog/building-with-ai) ⭐️ 7.0/10
+
+一位拥有 23 年产品设计经验的产品设计师，辞去了大科技公司的工作，投身于 AI 驱动的软件开发。他分享了在 AI 辅助下的开发经历，包括挑战和收获。
+
+hackernews · James\_Stryker\_D · 12月4日 00:55 · [社区讨论](https://news.ycombinator.com/item?id=50754860)
+
+**「背景信息」** 本文作者 James Stryker D 是一位拥有超过 23 年产品设计工程师经验的专业人士。他从大型科技公司辞职，投身于 AI 驱动的软件开发领域。在这个过程中，他经历了从 MATLAB 工具到 AI 驱动的工程计算器的转变。他的经历为我们揭示了 AI 在软件开发中的应用潜力和挑战，以及个人在 AI 时代的技术转型之路。
+
+**「影响」** AI 的发展不仅改变了工程领域，也对软件工程师的职业生涯产生了深远影响。对于普通用户来说，这意味着我们可以期待更加个性化和高效的软件产品。例如，像 DrawSolve 这样的工具，它利用 AI 来简化复杂的工程计算，使得工程师能够更专注于核心问题，而不是重复性的编程任务。这种转变可能会催生新的工作机会，同时也要求从业者不断提升自己的技能，以适应 AI 带来的变化。
+
+<details><summary>参考链接</summary>
+<ul>
+<li><a href="https://www.novelvista.com/blogs/ai-and-ml/software-developer-to-ai-engineer">From Software Developer to AI Engineer: A Practical Career ...</a></li>
+<li><a href="https://www.linkedin.com/pulse/software-engineer-ai-12-month-transition-roadmap-5yiyc/">Software Engineer to AI Engineer: 12-Month Roadmap - LinkedIn</a></li>
+<li><a href="https://medium.com/fonzi-ai/how-to-transition-from-software-developer-to-ai-engineer-in-2025-4d907667b32a">How to Transition from Software Developer to AI Engineer in ...</a></li>
+<li><a href="https://www.intuit.com/blog/innovative-thinking/ai-impact-engineering-jobs/">The Impact of AI on Engineering Jobs - Intuit Blog</a></li>
+<li><a href="https://www.cnn.com/2026/04/08/tech/ai-software-developer-jobs">The demise of software engineering jobs has been greatly ...</a></li>
+<li><a href="https://humanizeai.com/blog/ai-impact-on-software-developer-jobs-2026/">AI Impact on Software Developer Jobs in 2026 | Data &amp; Outlook</a></li>
+
+</ul>
+</details>
+
+**标签**: `#AI Development`, `#Personal Journey`, `#Technology`, `#Software Engineering`
 
 ---
 
 ## 研究与新知
 
 <a id="item-research-news-1"></a>
-### [利用 Landsat 卫星数据管理新墨西哥州的水资源](https://science.nasa.gov/earth/pixels-parcels-managing-new-mexicos-water-with-landsat/) ⭐️ 8.0/10
+### [捕捉遥远木星的反射光线](https://www.nature.com/articles/s41550-026-03043-w) ⭐️ 8.0/10
 
-新墨西哥州工程师办公室与 NASA 合作，利用 Landsat 卫星数据创建水资源 ET 报告工具，帮助监测用水情况，保护农业和降低野火风险。
+美国宇航局的 Nancy Grace Roman 太空望远镜开始观测其他星系中的木星类似行星，这是天文学的重大进步，可能有助于发现外星地球。
 
-rss · NASA 最新消息 · 12月3日 19:27
+rss · Nature Astronomy · 12月4日 00:00
 
-**「背景信息」** Landsat 卫星是由美国国家航空航天局（NASA）运营的一系列地球观测卫星。这些卫星自 1972 年以来一直在收集地球表面的高分辨率图像，为科学家、研究人员和决策者提供宝贵的数据。在新墨西哥州，州工程师办公室与 NASA 合作，利用 Landsat 卫星数据来监测水资源使用情况，这一举措对于农业和降低野火风险具有重要意义。通过创建‘水资源 ET 报告工具’，水管理人员可以轻松查看任何地块的水使用情况，并了解从 20 世纪 80 年代以来的月度用水量，从而大大提高了水资源管理的效率。
-
-**「影响」** 这项创新的水资源管理工具不仅有助于保护农业，降低野火风险，还能确保在水资源稀缺的地区，决策者能够基于最佳信息做出决策。对于普通民众来说，这意味着更可持续的农业实践和更安全的居住环境，同时也提醒我们，科技在解决环境问题上的潜力巨大。
+**「背景信息」** 美国宇航局的 Nancy Grace Roman 太空望远镜目前正在被用于观测其他星系中的木星类似行星，这是一个在天文学领域的重要进展。望远镜的 Coronagraph 仪器是一个关键的发展，它能够阻挡来自遥远恒星的眩光，直接成像围绕这些恒星运行的行星。这项技术对于观测类地外行星具有重要意义，可能为寻找外星生命带来新的希望。
 
 <details><summary>参考链接</summary>
 <ul>
-<li><a href="https://landsat.gsfc.nasa.gov/">landsat .gsfc.nasa.gov</a></li>
-<li><a href="https://en.wikipedia.org/wiki/Water_resources_management_in_Mexico">Water resources management in Mexico - Wikipedia</a></li>
-<li><a href="https://www.youtube.com/watch?v=xjvDN2mTvEc">Pixels &amp; Parcels - Managing New Mexico &#x27;s Water with... - YouTube</a></li>
-<li><a href="https://www.usatoday.com/story/news/2017/04/13/officials-roll-out-good-news-new-mexico-water-front/100446922/">Officials roll out good news on New Mexico water front</a></li>
+<li><a href="https://science.nasa.gov/mission/roman-space-telescope/coronagraph/">Coronagraph - NASA Science</a></li>
+<li><a href="https://www.jpl.nasa.gov/missions/the-roman-coronagraph-instrument/">The Roman Coronagraph Instrument - NASA Jet Propulsion ...</a></li>
+<li><a href="https://science.nasa.gov/blogs/roman/2026/09/15/nasa-activates-romans-primary-instrument-checks-out-coronagraph/">NASA Activates Roman’s Primary Instrument, Checks Out ...</a></li>
 
 </ul>
 </details>
 
-**标签**: `#Environmental Science`, `#Technology`, `#Water Management`, `#Landsat Satellite`, `#Agriculture`
+**标签**: `#Astronomy`, `#Space Exploration`, `#Exoplanets`, `#Technology`, `#Science`
 
 ---
 
 <a id="item-research-news-2"></a>
-### [通过银河潮汐扰动形成的巨大木星：新发现](https://www.nature.com/articles/s41550-026-03012-3) ⭐️ 8.0/10
+### [新型极化过程为抗铁电性提供替代方案](https://www.nature.com/articles/s41467-026-79545-y) ⭐️ 8.0/10
 
-一项新研究表明，受银河潮汐场扰动的宽双星是热木星的重要来源，有助于更好地理解它们的形成和演化。
+研究人员发现了一种新的极化过程，可以在非极性钙钛矿 CaTiO3 中实现，这为抗铁电性提供了一种替代方案，可能对技术领域产生重大影响。
 
-rss · Nature Astronomy · 12月3日 00:00
+rss · Nature Communications · 12月4日 00:00
 
-**「什么是热木星？」** 热木星是一种围绕其恒星运行周期少于 10 天的大行星。根据迁移假说，热木星最初形成在冰冻线之外，由岩石、冰和气体通过行星形成的核心凝聚方法形成。然后，这颗行星向内迁移到恒星，最终形成一个稳定的轨道。这种迁移可能是由于潮汐摩擦引起的轨道圆化。这项新研究提出，宽双星，其半长轴≥103 AU，受到银河潮汐场的扰动，是热木星的重要来源，这有助于更好地理解它们的形成和演化。
+**「背景」** 在这项研究中，科学家们关注了一种名为 CaTiO3 的非极性材料。这种材料在拉伸应变下可以被转化为铁电性。研究人员通过结合理论和实验技术，研究了在不同取向的 NdGaO3 衬底上的外延薄膜。他们发现，这种材料在特定配置下表现出类似双滞后回路的特性，这为材料科学领域提供了新的见解，并可能对技术应用产生重大影响。
 
-**「影响」** 这项研究揭示了行星系统演化的新视角，特别是对于理解行星系统的组成和演化具有重要意义。它表明，通过银河潮汐力影响的双星系统可能是形成热木星的重要途径，这为年轻的天文学家和天体物理学家提供了新的研究方向。
+**「影响」** 这项研究揭示了非极性 CaTiO3 中一种新的首次极化过程，这为材料科学提供了新的视角，并可能对技术领域产生重大影响。通过在拉伸应变下将 CaTiO3 转变为铁电材料，研究人员发现了一种具有吸引力的双滞后 P-E（极化-电场）循环，这为设计具有可控滞后和增强功能响应的材料开辟了新的机会。
 
 <details><summary>参考链接</summary>
 <ul>
-<li><a href="https://en.wikipedia.org/wiki/Hot_Jupiter">Hot Jupiter - Wikipedia</a></li>
-<li><a href="https://arxiv.org/html/2510.13527">Investigating the Formation of Planets Interior to in situ Hot Jupiters</a></li>
-<li><a href="https://www.researchgate.net/publication/389908273_Formation_of_Ultra-short-period_Planets_in_Hot_Jupiter_Systems_Application_to_WASP-47">(PDF) Formation of Ultra-short-period Planets in Hot Jupiter Systems...</a></li>
-<li><a href="https://en.wikipedia.org/wiki/Galactic_tide">Galactic tide - Wikipedia</a></li>
-<li><a href="https://www.researchgate.net/publication/271525197_Galactic_planar_tides_on_the_comets_of_Oort_Cloud_and_analogs_in_different_reference_systems_I">(PDF) Galactic planar tides on the comets of Oort Cloud and analogs...</a></li>
-<li><a href="https://arxiv.org/pdf/1212.4150">Exoplanets Beyond the Solar Neighbourhood: Galactic Tidal</a></li>
+<li><a href="https://arxiv.org/abs/2603.27590">[2603.27590] First-order polarization process as an ...</a></li>
+<li><a href="https://arxiv.org/html/2603.27590v1">First-order polarization process as an alternative to ...</a></li>
+<li><a href="https://www.nature.com/articles/s41467-026-79545-y_reference.pdf">First-order polarization process as an alternative to ...</a></li>
+<li><a href="https://arxiv.org/html/2603.27590v1">First-order polarization process as an alternative to ...</a></li>
+<li><a href="https://arxiv.org/pdf/2603.27590">First-order polarization process as an alternative to ...</a></li>
+<li><a href="https://www.researchgate.net/publication/403308491_First-order_polarization_process_as_an_alternative_to_antiferroelectricity">First-order polarization process as an alternative to ...</a></li>
 
 </ul>
 </details>
 
-**标签**: `#Astronomy`, `#Planetary Science`, `#Hot Jupiters`, `#Galactic Dynamics`, `#Exoplanets`
-
----
-
-## 全球动态
-
-<a id="item-world-news-1"></a>
-### [中国拟规范人机关系](https://www.bbc.co.uk/news/articles/ckpdwyxg0nn7o?at_medium=RSS&amp;at_campaign=rss) ⭐️ 8.0/10
-
-中国拟出台新规，防止人们与机器人陷入情感依赖。这些规定将要求类人机器人不断提醒用户它们并非人类，并在用户同意后才能进行物理接触。
-
-rss · BBC 国际新闻 · 12月3日 18:53
-
-**「背景」** 中国是全球最大的类人机器人生产国，预计今年将生产超过 10 万台。随着这些机器人越来越多地进入家庭，用于照顾老人、满足医疗需求和照看孩子，中国信息产业部（MIIT）提出了新的规定，旨在规范人类与机器人之间的关系。这些规定强调在日益增长的人形机器人行业中实施道德标准。MIIT 指出，该行业长期以来缺乏统一、严格的道德标准，这威胁到个人尊严以及身心健康。例如，中国公司 UBTech 今年早些时候推出了一款超逼真的类人机器人，它配备了硅胶皮肤、表情丰富的眼睛和超过 20 种情感状态。这些机器人甚至可以根据买家的需求定制外观。此外，中国今年 7 月实施的新规定旨在打击“情感依赖”的风险，涵盖了专门设计为 AI 朋友、男朋友或女朋友的应用程序，以及任何模仿人类互动方式的大型语言模型。
-
-**「影响」** 中国拟议的新规不仅关注防止人们与机器人产生过度的情感依恋，还强调了在 humanoid 机器人行业建立统一、严格的伦理标准的重要性。这些规定可能会影响人们对于机器人作为伴侣或护理者的看法，特别是在老年护理和日常互动方面。对于年轻人来说，这引发了一个有趣的问题：随着技术的发展，我们如何平衡人与机器人之间的关系，同时确保人类的尊严和心理健康不受威胁？
-
-<details><summary>参考链接</summary>
-<ul>
-<li><a href="https://www.theguardian.com/world/2026/feb/18/china-dancing-humanoid-robots-festival-show">China ’s dancing robots : how worried should we be? | The Guardian</a></li>
-<li><a href="https://www.globaltimes.cn/page/202612/1375548.shtml">China &#x27;s core AI industry exceeds 1.2 trillion yuan, as... - Global Times</a></li>
-<li><a href="https://www.stats.gov.cn/english/">National Bureau of Statistics of China</a></li>
-<li><a href="https://www.bbc.com/news/articles/ckpdwyxg0nn7o">China seeks to regulate relationships between humans and robots</a></li>
-
-</ul>
-</details>
-
-**标签**: `#Technology Ethics`, `#AI Relationships`, `#Humanoid Robots`, `#China`, `#Ethical Standards`
+**标签**: `#Material Science`, `#Technology`, `#Innovation`, `#First-order Polarization`, `#CaTiO3`
 
 ---

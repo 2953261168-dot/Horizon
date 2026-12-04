@@ -5,113 +5,115 @@ date: 2026-12-04
 lang: en
 ---
 
-> From 4747 items, 20 important content pieces were selected
+> From 4650 items, 18 important content pieces were selected
 
 ---
 
 **Life &amp; Society**
-1. [Ancient Mountain Range Discovered: Bigger Than the Himalayas](#item-life-news-1) ⭐️ 8.0/10
-2. [British Fashion Designer Paul Smith to Leave £242m Estate to Charity](#item-life-news-2) ⭐️ 8.0/10
-3. [Enhancing Video Chats with Grandchildren](#item-life-news-3) ⭐️ 7.0/10
-4. [Discover Your Life&\#x27;s Next Chapter](#item-life-news-4) ⭐️ 7.0/10
+1. [Rediscovered Memoir of Hiroshima Survivor Offers Insight into Atomic Bomb&\#x27;s Impact](#item-life-news-1) ⭐️ 8.0/10
+2. [City Kids Learn About Food Production Through Raising Cows](#item-life-news-2) ⭐️ 7.0/10
+3. [Enhancing Video Chat Experiences with Grandchildren](#item-life-news-3) ⭐️ 7.0/10
 
 **Culture &amp; Conversation**
-1. [Royals and Actor Team Up for Charity Film on Youth Empowerment](#item-culture-news-1) ⭐️ 8.0/10
-2. [Naga Ancestors&\#x27; Remains Return to India After 80 Years](#item-culture-news-2) ⭐️ 8.0/10
+1. [Naga Ancestors&\#x27; Remains Return to India After 80 Years](#item-culture-news-1) ⭐️ 8.0/10
+2. [Brazil&\#x27;s Innovative Mosquito Release Program Reduces Disease Cases Among Kids](#item-culture-news-2) ⭐️ 8.0/10
 3. [Emerging Young Adult Literature in 2026: A Focus on Feminist Fantasy and Cultural Diversity](#item-culture-news-3) ⭐️ 8.0/10
-4. [The Quest for Gender Equality in Leadership](#item-culture-news-4) ⭐️ 8.0/10
-5. [Pride and Prejudice Series Director Discusses Adaptation Challenges](#item-culture-news-5) ⭐️ 8.0/10
+4. [Audiobook Review: &\#x27;Vigil&\#x27; by George Saunders](#item-culture-news-4) ⭐️ 8.0/10
 
 **Financial News**
-1. [Basel Committee Reviews Prudential Standards for Banks&\#x27; Cryptoasset Exposures](#item-finance-news-1) ⭐️ 7.0/10
+1. [ECB&\#x27;s AI Strategy and Its Impact on Euro Area Productivity](#item-finance-news-1) ⭐️ 8.0/10
 
 **Technology News**
-1. [MedGemma 2: Google&\#x27;s Advanced Open Health AI Model](#item-tech-news-1) ⭐️ 8.0/10
-2. [Rethinking Governance for AI at Scale](#item-tech-news-2) ⭐️ 8.0/10
-3. [NVIDIA&\#x27;s Quantum Computing Breakthroughs and AI&\#x27;s Role](#item-tech-news-3) ⭐️ 8.0/10
-4. [Intuit and OpenAI&\#x27;s NightFalcon: Revolutionizing Workflow Security](#item-tech-news-4) ⭐️ 8.0/10
-5. [OpenEuroLLM&\#x27;s Prelude 9B: Europe&\#x27;s First Open-Source Text Model](#item-tech-news-5) ⭐️ 8.0/10
-6. [Tailscale Introduces Post-Quantum Key Exchange](#item-tech-news-6) ⭐️ 8.0/10
-7. [MiniMax-M4: A Breakthrough in Multimodal AI Models](#item-tech-news-7) ⭐️ 7.0/10
+1. [Cloudflare&\#x27;s Quantum Leap: Securing the Internet Against Future Threats](#item-tech-news-1) ⭐️ 8.0/10
+2. [MedGemma 2: Google&\#x27;s Advanced Open Health AI Model](#item-tech-news-2) ⭐️ 8.0/10
+3. [AI Predicts Pregnancy Complications](#item-tech-news-3) ⭐️ 8.0/10
+4. [AI&\#x27;s Transformation in Drug Industry](#item-tech-news-4) ⭐️ 8.0/10
+5. [OpenEuroLLM&\#x27;s Prelude 9B: A Milestone in Open Source Language Models](#item-tech-news-5) ⭐️ 8.0/10
+6. [Tailscale Enhances Cybersecurity with Post-Quantum Key Exchange](#item-tech-news-6) ⭐️ 8.0/10
+7. [Chrome&\#x27;s Security Update: HTTPS Certificates Change](#item-tech-news-7) ⭐️ 7.0/10
+8. [From Tech Giant to AI Builder: A Product Design Engineer&\#x27;s Journey](#item-tech-news-8) ⭐️ 7.0/10
 
 **Research &amp; Ideas**
-1. [Pixels &amp; Parcels – Managing New Mexico’s Water with Landsat](#item-research-news-1) ⭐️ 8.0/10
-2. [Hot Jupiters Formed by Galactic Perturbations](#item-research-news-2) ⭐️ 8.0/10
-
-**World News**
-1. [China&\#x27;s New Rules on Human-Robot Relationships](#item-world-news-1) ⭐️ 8.0/10
+1. [Nancy Grace Roman Space Telescope Observes Jupiter-like Worlds](#item-research-news-1) ⭐️ 8.0/10
+2. [First-order Polarization Process Offers New Material Science Insight](#item-research-news-2) ⭐️ 8.0/10
 
 ---
 
 ## Life &amp; Society
 
 <a id="item-life-news-1"></a>
-### [Ancient Mountain Range Discovered: Bigger Than the Himalayas](https://theconversation.com/scientists-find-hidden-traces-of-an-ancient-mountain-range-bigger-than-anything-on-earth-today-297510) ⭐️ 8.0/10
+### [Rediscovered Memoir of Hiroshima Survivor Offers Insight into Atomic Bomb&\#x27;s Impact](https://theconversation.com/a-sharp-flash-of-light-the-lost-memoir-of-a-hiroshima-survivor-vividly-recalls-the-blast-296512) ⭐️ 8.0/10
 
-Scientists have discovered the East African Orogen, a mountain range that was the longest, widest, and highest in Earth&\#x27;s last billion years, offering new insights into our planet&\#x27;s geological history and climate change.
+A rediscovered memoir by Kiyoshi Tanimoto, a Hiroshima survivor, provides a vivid account of the atomic bomb&\#x27;s devastating impact, emphasizing the importance of peace and understanding among young readers.
 
-rss · The Conversation · Dec 2, 22:40
+rss · The Conversation · Dec 3, 22:19
 
-**「Understanding the East African Orogen」** The East African Orogen, a vast mountain range that existed over a billion years ago, has been identified as the longest, widest, and highest mountain range in Earth&\#x27;s history. This ancient range, which stretched over 6,000 kilometers, left its remains scattered across East Africa, Arabia, Turkey, Madagascar, Sri Lanka, southern India, and East Antarctica. The discovery of the East African Orogen provides valuable insights into Earth&\#x27;s geological history and the planet&\#x27;s climate change. It reveals that Himalayan-scale mountains, like the ones we see today, are rare in Earth&\#x27;s history, with the East African Orogen being a prime example of such a massive mountain range. This finding is significant for understanding the Earth&\#x27;s climate and ecosystems, as mountains play a crucial role in shaping the planet&\#x27;s atmosphere and supporting life. The research involved analyzing the chemistry of minerals from rocks in various locations, which helped reconstruct the mountain range&\#x27;s height and the geological processes that shaped it.
+**「Understanding the Hiroshima Tragedy」** The atomic bombings of Hiroshima and Nagasaki during World War II were a pivotal moment in human history. On August 6, 1945, the first atomic bomb was dropped on Hiroshima, followed by a second bomb on Nagasaki three days later. These bombings resulted in the immediate deaths of tens of thousands of people and long-term suffering for many survivors, known as hibakusha. The bombings had devastating effects on the cities, causing widespread destruction and long-lasting health issues among the population. The events serve as a stark reminder of the consequences of war and the importance of peace and understanding.
 
-**「Understanding Earth&\#x27;s Climate and Ecosystems」** The discovery of the East African Orogen, the largest mountain range in Earth&\#x27;s history, offers valuable insights into the planet&\#x27;s geological past and its impact on climate and ecosystems. This finding could help us understand how mountains have shaped the Earth&\#x27;s climate, influencing the rise of oxygen levels in the atmosphere and supporting complex life forms. It raises the question of how such geological features might influence climate change and ecosystem health in the future.
+**「The Lasting Impact of Hiroshima on Personal and Global Consciousness」** The rediscovery of Kiyoshi Tanimoto&\#x27;s memoir offers a poignant reminder of the devastating effects of the atomic bomb on Hiroshima. For young readers, this story serves as a stark lesson on the importance of peace and understanding. It raises the question: How can we ensure that such a悲剧 never happens again, and what role does individual and collective responsibility play in preventing future conflicts?
 
 <details><summary>References</summary>
 <ul>
-<li><a href="https://en.wikipedia.org/wiki/East_African_Orogeny">East African Orogeny - Wikipedia</a></li>
-<li><a href="https://en.wikipedia.org/wiki/Arabian-Nubian_Shield">Arabian-Nubian Shield - Wikipedia</a></li>
-<li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC4802517/">Orogen styles in the East African Orogen: A review of the ...</a></li>
-<li><a href="https://academic.oup.com/edited-volume/61663/chapter/553453640">Climate Change in Eastern Africa - Oxford Academic</a></li>
-<li><a href="https://wires.onlinelibrary.wiley.com/doi/10.1002/wcc.70089">State of Climate Attribution Science in East Africa: A ...</a></li>
-<li><a href="https://link.springer.com/article/10.1007/s00531-010-0538-x">Impacts of tectonic and orbital forcing on East African ...</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Atomic_bombings_of_Hiroshima_and_Nagasaki">Atomic bombings of Hiroshima and Nagasaki - Wikipedia</a></li>
+<li><a href="https://www.atomicarchive.com/resources/documents/bombing-survey/section_I.html">The Effects of Atomic Bombs on Hiroshima and Nagasaki</a></li>
+<li><a href="https://www.history.com/articles/bombing-of-hiroshima-and-nagasaki">Bombing of Hiroshima and Nagasaki - Causes, Impact &amp; Deaths ...</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Atomic_bombings_of_Hiroshima_and_Nagasaki">Atomic bombings of Hiroshima and Nagasaki - Wikipedia</a></li>
+<li><a href="https://asprtracie.hhs.gov/technical-resources/resource/1531/long-term-radiation-related-health-effects-in-a-unique-human-population-lessons-learned-from-the-atomic-bomb-survivors-of-hiroshima-and-nagasaki">Long-term Radiation-Related Health Effects in... | ASPR TRACIE</a></li>
+<li><a href="https://www.voanews.com/a/hiroshima-atomic-bomb-survivors-want-obama-to-feel-their-pain/3323181.html">Hiroshima Atomic Bomb Survivors Want Obama to Feel Their Pain</a></li>
 
 </ul>
 </details>
 
-**Tags**: `#Geological Discovery`, `#Climate Change`, `#Earth Sciences`, `#Mountain Range`, `#Environmental Science`
+**Tags**: `#Hiroshima`, `#Atomic Bomb`, `#Survivor Memoir`, `#World Peace`, `#Historical Insight`
 
 ---
 
 <a id="item-life-news-2"></a>
-### [British Fashion Designer Paul Smith to Leave £242m Estate to Charity](https://www.theguardian.com/fashion/2026/dec/03/paul-smith-leave-entire-estate-charitable-foundation) ⭐️ 8.0/10
+### [City Kids Learn About Food Production Through Raising Cows](https://www.bbc.co.uk/news/articles/ck0j0llv83nno?at_medium=RSS&amp;at_campaign=rss) ⭐️ 7.0/10
 
-British fashion designer Paul Smith, known for his stripes and tailoring, plans to leave his entire £242m estate to his charitable foundation, aiming to support future generations in the fashion industry.
+City students in Belfast gained a unique understanding of food production by raising cows, leading to potential career interests in agriculture.
 
-rss · The Guardian 生活 · Dec 3, 11:56
+rss · BBC 教育 · Dec 4, 00:00
 
-**「About Paul Smith」** Sir Paul Brierley Smith, an English fashion designer, is renowned for his luxury brand that bears his name. He founded the company in 1970, which has since grown to include over 130 stores across more than 60 countries. Smith&\#x27;s brand is recognized for its stripes, tailoring, and affinity for Minis. His business and reputation are built on his expertise in menswear, and he has been a significant figure in the fashion industry for nearly three decades. In 2000, he was knighted by Queen Elizabeth II. Smith&\#x27;s brand, known for its &\#x27;classic with a twist&\#x27; ethos, combines traditional tailoring with playful irreverence, reflecting his character defined by enthusiasm and approachability. His creative influence extends beyond his brand, as he remains involved in every aspect of the company he founded in 1970.
+**「Understanding the ABP Angus Youth Challenge」** The ABP Angus Youth Challenge is an educational initiative aimed at secondary school students in Northern Ireland. It provides participants with practical experience in the agri-food industry by allowing them to rear Angus cross calves. Finalists in the challenge are awarded calves worth approximately £3,500, and they have the opportunity to sell the animals to ABP, with the proceeds going to them. Additionally, finalists are granted a free study trip with ABP, enhancing their understanding of the industry. The challenge has been running for several years and has included diverse groups of students, such as those with learning difficulties, showcasing its inclusive nature. This program not only educates young people about food production but also inspires potential career paths in agriculture.
 
-**「Impact on Ordinary Life」** Paul Smith&\#x27;s decision to leave his entire estate to a charitable foundation serves as a powerful reminder of the lasting impact one can have through acts of philanthropy. For young readers, this could inspire a deeper consideration of how their own actions and careers can contribute to the greater good. It raises the question: How can we incorporate charitable giving into our own lives, no matter the scale, to create a positive legacy beyond personal wealth?
+**「Impact on Ordinary Life」** This initiative not only educates city students about the food production process but also opens their eyes to potential career paths in agriculture. It challenges the common perception of food as simply coming from supermarkets and encourages a deeper understanding of the agricultural industry. This hands-on experience could inspire young people to consider careers in farming, veterinary science, and related fields, fostering a new generation of engaged and knowledgeable citizens in the food system.
 
 <details><summary>References</summary>
 <ul>
-<li><a href="https://en.wikipedia.org/wiki/Paul_Smith_%28fashion_designer%29">Paul Smith (fashion designer) - Wikipedia</a></li>
-<li><a href="https://www.biographies.net/people/en/paul_smith">Biography of Paul Smith</a></li>
-<li><a href="https://www.vogue.co.uk/article/paul-smith">Paul Smith Biography, Facts &amp; Quotes - British Vogue Celebrating 50 years of Sir Paul Smith - Gentleman&#x27;s Journal ‘Work hard – nobody cares how good you used to be’: Paul ... Paul Smith (fashion designer) - Notable People The Career of Sir Paul Smith — Google Arts &amp; Culture</a></li>
-<li><a href="https://www.poetryfoundation.org/poems/46473/if---">If— | The Poetry Foundation</a></li>
-<li><a href="https://phys.org/news/2026-11-tuesday-charitable-communities-greatest.html">Ahead of Giving Tuesday, study finds charitable giving often misses...</a></li>
+<li><a href="https://abpangusyouthchallenge.com/">Abp angus youth challenge</a></li>
+<li><a href="https://www.youtube.com/channel/UC59WI9bbSf86EDVkkV-jH3w">ABP ANGUS YOUTH CHALLENGE - YouTube</a></li>
+<li><a href="https://www.youthemployment.org.uk/how-abp-turned-an-obstacle-into-an-opportunity-to-inspire-and-develop-young-people/">How ABP turned an obstacle into an opportunity to inspire and develop...</a></li>
+<li><a href="https://www.frontiersin.org/journals/sustainable-food-systems/articles/10.3389/fsufs.2021.707896/full">Frontiers | Urban Agriculture Education and Youth Civic...</a></li>
+<li><a href="https://www.researchgate.net/publication/362722410_Pull_factor_for_agriculturally_educated_rural_youth_A_study_of_migration_intentions_in_Ruminahui_Ecuador">(PDF) Pull factor for agriculturally educated rural youth .</a></li>
+<li><a href="https://donate-ng.com/blog/youth-agriculture-education-initiative-2/">The Impact of Youth Agricultural Education Programs</a></li>
 
 </ul>
 </details>
 
-**Tags**: `#Philanthropy`, `#Fashion`, `#Legacy`, `#Charity`, `#British Designer`
+**Tags**: `#Education`, `#Agriculture`, `#Food Production`, `#Career Exploration`, `#Youth Engagement`
 
 ---
 
 <a id="item-life-news-3"></a>
-### [Enhancing Video Chats with Grandchildren](https://www.npr.org/2026/12/03/g-s1-156611/theres-a-better-way-to-facetime-with-your-grandkids) ⭐️ 7.0/10
+### [Enhancing Video Chat Experiences with Grandchildren](https://www.npr.org/2026/12/03/g-s1-156611/theres-a-better-way-to-facetime-with-your-grandkids) ⭐️ 7.0/10
 
-Discover how to make video calls with your grandkids more engaging and meaningful through active participation and structured activities, as suggested by developmental psychologist Lauren Myers.
+Discover practical tips for making video calls with grandkids more engaging and meaningful. Learn how active participation and structured activities can improve these interactions.
 
 rss · NPR 健康 · Dec 3, 15:28
 
-**「Understanding Video Chats with Children」** Video chats with children, especially young ones, can be a challenging yet rewarding experience. Developmental psychologist Lauren Myers has conducted research on how children communicate through video chats. Unlike traditional screen time, such as watching TV, video chats offer real-time interaction, which can help build relationships. Myers&\#x27; research suggests that children often look to the person in the room for guidance during video chats. Engaging in structured activities, such as playing pretend games or reading stories together, can make these sessions more meaningful and engaging for both children and adults. It&\#x27;s also important to remember that children may not always be interested in video chats, and this should not be taken personally.
+**「Understanding Video Chat with Children」** Video chatting with children, especially young ones, can be a unique experience. Unlike traditional screen time like watching TV, video chats allow for real-time interaction, which can help build relationships. Developmental psychologist Lauren Myers has studied how children communicate through video chats and offers insights. She emphasizes the importance of active participation from parents or caregivers during these sessions. Myers&\#x27; research suggests that children look to the person in the room for guidance on how to engage in the video chat. Structured activities, such as playing pretend games or reading stories together, can make these interactions more meaningful and engaging. It&\#x27;s also important to remember that children may not always be interested in video chats, and this should not be taken personally. The research and advice provided by Myers can help improve the quality of these interactions for both children and their loved ones.
+
+**「Impact on Daily Life」** The practical advice provided in the article can significantly enhance the quality of family interactions, particularly for grandparents and young children. By engaging in structured activities and being active participants in video chats, grandparents can create more meaningful and engaging experiences for their grandkids. This not only strengthens family bonds but also supports the child&\#x27;s development through interactive communication. The tips shared can be particularly useful in today&\#x27;s digital age, where video chats have become a common way for families to stay connected, especially during times of physical separation.
 
 <details><summary>References</summary>
 <ul>
-<li><a href="https://onlinelibrary.wiley.com/doi/abs/10.1111/desc.12430">Baby FaceTime: can toddlers learn from online video chat?</a></li>
-<li><a href="https://www.npr.org/2026/11/23/nx-s1-6049552/video-chatting-with-kids-is-chaos-it-can-be-so-much-better">Video chatting with kids is chaos. It can be so much better - NPR</a></li>
-<li><a href="https://www.researchgate.net/publication/305341871_Baby_FaceTime_Can_toddlers_learn_from_online_video_chat">Baby FaceTime: Can toddlers learn from online video chat?</a></li>
+<li><a href="https://colab.ws/articles/10.1111/desc.12430">Baby FaceTime: can toddlers learn from online video chat ? | CoLab</a></li>
+<li><a href="https://pure.psu.edu/en/publications/look-at-grandma-joint-visual-attention-over-video-chat-during-the">Look at Grandma! Joint visual attention over video chat during the...</a></li>
+<li><a href="https://gizmodo.com/when-video-chat-is-the-only-thing-holding-your-family-t-1844216372">When Video Chat Is the Only Thing Holding Your Family Together</a></li>
+<li><a href="https://www.npr.org/sections/13.7/2016/10/03/496362094/could-video-chats-be-good-for-your-infant">New Research Shows Screen Time Like Video Chats May Have... : NPR</a></li>
+<li><a href="https://findtrial.co/trial/NCT06071832">Using Structured Video Chat to Improve Relationships... - FindTrial</a></li>
+<li><a href="https://azresearchconsult.com.ng/impact-of-video-gaming-on-early-childhood-learning/">Impact of video gaming on Early Childhood Learning - AZ Research...</a></li>
 
 </ul>
 </details>
@@ -120,83 +122,27 @@ rss · NPR 健康 · Dec 3, 15:28
 
 ---
 
-<a id="item-life-news-4"></a>
-### [Discover Your Life&\#x27;s Next Chapter](https://www.npr.org/2026/12/03/nx-s1-5996690/life-purpose-find-goals-midlife) ⭐️ 7.0/10
-
-Discovering a new life purpose, especially in midlife, can be transformative. NPR introduces a tool called the Odyssey worksheet, designed to help individuals map out different life paths and find meaning in their lives.
-
-rss · NPR 健康 · Dec 3, 12:01
-
-**「Understanding Life Design Tools」** The concept of life design, as explored in articles like the one from NPR, revolves around the idea of discovering and creating a fulfilling life path. Tools such as the Odyssey worksheet and the VIA Character Strength Test are used to assist individuals in this process. The Odyssey worksheet is a life design exercise that helps people envision and plan different life paths over the next five years, including their current path, an alternative path, and a wildcard path that represents a radical departure from their current situation. The VIA Character Strength Test is a personality assessment that helps individuals identify their signature strengths, which can be valuable in finding new purposes and directions in life. These tools are part of a growing movement that encourages individuals to actively design their lives, rather than passively letting life happen to them.
-
-**「Impact on Ordinary Life」** Discovering a new life purpose, especially in midlife, can have profound effects on an individual&\#x27;s well-being and daily life. For instance, it can lead to better sleep, extended longevity, and a reduced risk of cognitive decline. By focusing on personal strengths and exploring various life paths, individuals can find meaning and connection, potentially enhancing their professional and personal satisfaction. This process encourages people to step out of their comfort zones, fostering creativity and personal growth. For young readers, understanding these concepts early on can help them navigate their personal and professional journeys with a clearer sense of direction and purpose.
-
-<details><summary>References</summary>
-<ul>
-<li><a href="https://onelifestrategy.com/journal/articles/odyssey-planning-is-one-of-the-best-life-design-tools-out-there-heres-how-to-get-even-more-from-it/">Odyssey Planning Is One of the Best Life Design Tools Out There.</a></li>
-<li><a href="https://designingyour.life/wp-content/uploads/2025/03/Odysseys-Worksheet-1.pdf">Odysseys- Worksheet</a></li>
-<li><a href="https://www.pinterest.com/ideas/odyssey-worksheet/895890498269/">Find and save ideas about odyssey worksheet on Pinterest.</a></li>
-<li><a href="https://www.viacharacter.org/">VIA Character Strengths Survey &amp; Character Reports</a></li>
-<li><a href="https://positivepsychology.com/via-survey/">VIA Character Strengths Survey: 31 Ways to Spot Strengths</a></li>
-<li><a href="https://ppc.sas.upenn.edu/resources/questionnaires-researchers/survey-character-strengths">VIA Survey of Character Strengths | Positive Psychology Center</a></li>
-<li><a href="https://greatergood.berkeley.edu/article/item/how_to_find_your_purpose_in_midlife">How to Find Your Purpose in Midlife | Greater Good</a></li>
-<li><a href="https://www.linkedin.com/pulse/purpose-boosts-performancein-boardroom-bedroom-jill-donahue--zhrlc">Purpose Boosts Performance—in the Boardroom AND the Bedroom!</a></li>
-<li><a href="https://midus.wisc.edu/findings/pdfs/2313.pdf">Maintaining sense of purpose in midlife predicts better physical health</a></li>
-
-</ul>
-</details>
-
-**Tags**: `#Life Purpose`, `#Personal Development`, `#Midlife`, `#Positive Psychology`, `#Life Design`
-
----
-
 ## Culture &amp; Conversation
 
 <a id="item-culture-news-1"></a>
-### [Royals and Actor Team Up for Charity Film on Youth Empowerment](https://www.bbc.co.uk/news/articles/cmx20wg75gw0o?at_medium=RSS&amp;at_campaign=rss) ⭐️ 8.0/10
-
-King Charles III and Idris Elba star in a Netflix charity film, highlighting the importance of supporting marginalized youth and celebrating the 50th anniversary of the King&\#x27;s Trust.
-
-rss · BBC 文化娱乐 · Dec 3, 19:57
-
-**「About the King&\#x27;s Trust」** The King&\#x27;s Trust, previously known as the Prince&\#x27;s Trust, is a UK-based charity established in 1976 by King Charles III, then Prince of Wales. This organization focuses on supporting young people aged 11 to 30 who face challenges such as difficulties in school, legal issues, unemployment, disabilities, homelessness, and more. The Trust aims to empower these young individuals by building their confidence and skills to secure employment and improve their lives. Notable figures like Sir Idris Elba have benefited from the Trust&\#x27;s support in the past, highlighting its significant impact on young people&\#x27;s lives.
-
-**「Impact on Ordinary Life」** The collaboration between King Charles III and Idris Elba in this charity film serves as a powerful reminder of the transformative impact that support can have on young lives. It encourages viewers to consider the potential of every individual, regardless of their background, and to recognize the importance of investing in youth empowerment. This message resonates with ordinary life, urging communities to look for ways to support and uplift marginalized youth, potentially inspiring similar initiatives or individual acts of support.
-
-<details><summary>References</summary>
-<ul>
-<li><a href="https://en.wikipedia.org/wiki/King&#x27;s_Trust">King&#x27; s Trust - Wikipedia</a></li>
-<li><a href="https://www.capgemini.com/gb-en/insights/research-library/the-princes-trust-partnership/">The Prince ’ s trust partnership - Capgemini UK</a></li>
-<li><a href="https://business.amazon.co.uk/en/customer-stories/the-princes-trust">The Prince &#x27; s Trust | Amazon Business</a></li>
-<li><a href="https://business.amazon.co.uk/en/customer-stories/the-princes-trust">The Prince &#x27; s Trust | Amazon Business</a></li>
-<li><a href="https://web.archive.org/web/20220722164705/https://www.princes-trust.org.uk/about-the-trust/history">Our history | The Prince &#x27; s Trust</a></li>
-<li><a href="https://jenny-oag.co.uk/the-princes-trust-success-stories/">The Princes Trust Success Stories – The Music of Jenny Oag</a></li>
-
-</ul>
-</details>
-
-**Tags**: `#Royals`, `#Charity`, `#Netflix`, `#Youth Empowerment`, `#Social Impact`
-
----
-
-<a id="item-culture-news-2"></a>
 ### [Naga Ancestors&\#x27; Remains Return to India After 80 Years](https://www.smithsonianmag.com/smart-news/the-remains-of-39-indigenous-naga-ancestors-were-once-on-display-in-an-oxford-museum-after-80-years-they-have-returned-to-india-to-be-laid-to-rest-180989979/) ⭐️ 8.0/10
 
 The remains of 39 Naga ancestors, taken by British officials in the early 20th century, have been repatriated to India after 80 years, providing a sense of closure and healing for the Naga community.
 
 rss · Smithsonian 历史与文化 · Dec 3, 21:01
 
-**「Understanding the Naga People and Their Culture」** The Naga people are an indigenous group from northeast India and Myanmar, known for their rich cultural heritage and distinct traditions. They have a deep connection to their land and history, which is reflected in their traditional attire, dances, and rituals. The Naga people are known for their colorful shawls, woven by women, and unique headgear, which are traditional to each group. Their history is marked by a spirit of nationalism and a sense of common identity, with each village considered an independent republic. This sense of independence and cultural pride is evident in their ongoing struggle to preserve their traditions and rights, as they face the challenges of modernization and external influences. For more information on the Naga people and their history, you can visit the following sources: \[Naga people - Wikipedia\]\(https://en.wikipedia.org/wiki/Naga\_people\), \[History of the Nagas - Wikipedia\]\(https://en.wikipedia.org/wiki/History\_of\_the\_Nagas\), and \[Endangering Naga Culture\]\(https://www.morungexpress.com/endangering-naga-culture-outer-influence\).
+**「Understanding the Naga People」** The Naga people are an indigenous group from northeast India and Myanmar, consisting of various tribes with distinct languages and cultures. Historically, each Naga village functioned as an independent republic, with a strong sense of identity and resistance against external domination. Their complex history is marked by a spirit of nationalism and a common identity that has evolved over time. The Naga people have a rich cultural heritage, including traditional practices such as head-hunting, which was once a part of their social structure and rituals. This heritage is deeply intertwined with their identity and sense of community.
 
-**「Impact on Ordinary Life」** This repatriation of Naga ancestors&\#x27; remains highlights the ongoing struggle for cultural respect and recognition for Indigenous peoples. It raises a question about how we, as a society, can better understand and acknowledge the impact of colonialism on various cultures. This event serves as a reminder of the importance of cultural heritage and the need for reconciliation between different communities.
+**「The Healing Power of Repatriation」** The repatriation of the Naga ancestors&\#x27; remains to India serves as a powerful reminder of the healing potential of cultural recognition and respect. It highlights the ongoing struggle for indigenous rights and the importance of acknowledging the impact of colonialism on indigenous cultures. This event encourages a deeper understanding of the historical context and the need for continued efforts to preserve and honor indigenous heritage.
 
 <details><summary>References</summary>
 <ul>
 <li><a href="https://en.wikipedia.org/wiki/Naga_people">Naga people - Wikipedia</a></li>
 <li><a href="https://en.wikipedia.org/wiki/History_of_the_Nagas">History of the Nagas - Wikipedia</a></li>
-<li><a href="https://www.morungexpress.com/endangering-naga-culture-outer-influence">Endangering Naga Culture : Outer Influence | morungexpress.com</a></li>
-<li><a href="https://www-them-us.nproxy.org/story/colonialism-black-and-indigenous-people-gender-identity">Colonialism Still Affects How Black and Indigenous People See Gender</a></li>
-<li><a href="https://www.nationalgeographic.com/culture/article/colonialism">Colonialism facts and information | National Geographic</a></li>
+<li><a href="https://www.britannica.com/topic/Naga-people">Nāga | Tribes, India, Myanmar | Britannica Naga People in Myanmar: Culture &amp; Traditions Guide Naga Tribes: History,Cultural Traditions and the Struggles NAGA 101: A Study of Naga History and Cultural Struggles Naga Tribes: History, Culture, Indigenous Identity and Literature</a></li>
+<li><a href="https://link.springer.com/chapter/10.1007/978-3-031-89771-9_199">The Impact of Colonialism on Indigenous Cultures: A ...</a></li>
+<li><a href="https://globalindiannetwork.com/impact-on-indigenous-worlds-and-knowledge/">Erasing Roots: Colonialism&#x27;s Impact on Indigenous Worlds and ...</a></li>
+<li><a href="https://www.shodhpatra.org/papers/volume-1/issue-9/spijsh45310/">Colonialism and Its Impact on Indigenous Knowledge Systems in ...</a></li>
 
 </ul>
 </details>
@@ -205,24 +151,50 @@ rss · Smithsonian 历史与文化 · Dec 3, 21:01
 
 ---
 
+<a id="item-culture-news-2"></a>
+### [Brazil&\#x27;s Innovative Mosquito Release Program Reduces Disease Cases Among Kids](https://www.smithsonianmag.com/smart-news/researchers-released-32-million-lab-bred-mosquitoes-in-brazil-which-helped-reduce-cases-of-dengue-and-other-diseases-among-kids-180989975/) ⭐️ 8.0/10
+
+Researchers in Brazil have successfully released 32 million lab-bred mosquitoes infected with a virus-fighting bacterium, leading to a significant reduction in dengue and other diseases among children.
+
+rss · Smithsonian 历史与文化 · Dec 3, 20:21
+
+**「Understanding the Wolbachia Bacterium and Its Role in Disease Control」** Wolbachia is a bacterium that occurs naturally in some insects, but not in the species of mosquitoes that commonly spread diseases among humans. It has been discovered that when introduced into disease-spreading mosquitoes, Wolbachia can prevent the transmission of certain viruses, such as dengue, chikungunya, and Zika. This bacterium works by interfering with the mosquito&\#x27;s ability to transmit the virus to humans. The concept of using Wolbachia to control disease spread has gained significant attention as a potential solution to combat mosquito-borne illnesses. This innovative approach has been successfully implemented in various countries, including Brazil, where researchers released lab-bred mosquitoes infected with Wolbachia, leading to a reduction in dengue and other diseases among children. The effectiveness of this method lies in its ability to disrupt the life cycle of the virus within the mosquito, thereby reducing the overall transmission rate of the disease.
+
+**「Impact on Daily Life」** This innovative use of lab-bred mosquitoes infected with Wolbachia could revolutionize disease control, especially in regions prone to dengue and other mosquito-borne illnesses. For ordinary citizens, this means a potentially safer environment, particularly for children, who are more vulnerable to these diseases. It raises the question of how we can leverage science to create more effective and targeted disease prevention strategies in our communities.
+
+<details><summary>References</summary>
+<ul>
+<li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC5325245/">The potential role of Wolbachia in controlling the ...</a></li>
+<li><a href="https://news.yale.edu/2026/11/23/wolbachia-mosquito-bug-could-change-everything">‘Wolbachia’ mosquito: The bug that could change everything</a></li>
+<li><a href="https://www.the-scientist.com/how-wolbachia-emerged-as-an-ally-in-the-fight-against-disease-vectors-74909">How Wolbachia Emerged as an Ally in the Fight Against Disease ...</a></li>
+<li><a href="https://blog.pacr.co/blog/wolbachia-mosquitoes-and-dengue-a-success-story">Wolbachia Mosquitoes and Dengue Control: A Success Story</a></li>
+<li><a href="https://www.cdc.gov/mosquitoes/mosquito-control/mosquitoes-with-wolbachia.html">Mosquitoes with Wolbachia | Mosquitoes | CDC</a></li>
+<li><a href="https://www.nature.com/articles/s41591-026-04764-1">Long-term dengue control in a hyperendemic setting following ...</a></li>
+
+</ul>
+</details>
+
+**Tags**: `#Public Health`, `#Innovation`, `#Disease Control`, `#Brazil`, `#Mosquitoes`, `#Wolbachia`, `#Dengue`
+
+---
+
 <a id="item-culture-news-3"></a>
 ### [Emerging Young Adult Literature in 2026: A Focus on Feminist Fantasy and Cultural Diversity](https://www.theguardian.com/books/2026/dec/03/five-of-the-best-young-adult-books-of-2026) ⭐️ 8.0/10
 
-This year&\#x27;s list of top young adult books features a mix of feminist fantasy and diverse cultural settings, offering thought-provoking reads that resonate with young readers in mainland China.
+Discover the top young adult books of 2026, featuring feminist fantasy and diverse cultural settings, perfect for young readers seeking thought-provoking and culturally relevant reads.
 
 rss · The Guardian 图书 · Dec 3, 16:00
 
-**「Understanding the 2026 Young Adult Literature Trend」** Young adult literature in 2026 is marked by a strong focus on feminist themes and cultural diversity. This trend is evident in the recent list of the best young adult books of the year, which includes titles that explore complex issues such as power dynamics, identity, and social commentary. These books often feature diverse cultural settings and characters, reflecting a broader and more inclusive approach to storytelling in young adult literature. This shift is not only resonating with young readers but also contributing to a deeper understanding of societal issues among this demographic.
+**「Understanding the 2026 Young Adult Literature Trend」** The young adult literature scene in 2026 is marked by a strong emphasis on feminist fantasy and cultural diversity. This trend is reflected in the recent publication of &\#x27;Five of the Best Young Adult Books of 2026&\#x27; by The Guardian. These books, which include &\#x27;The Teller of Tall Tales&\#x27; by Liz Hyder and &\#x27;Blood of Gods and Girls&\#x27; by Katja Kaine, showcase a blend of metaphysical mysteries, power games set in medieval kingdoms, and rich cultural settings. This shift in the genre is not just a literary trend but a reflection of the broader societal changes and the increasing demand for diverse and thought-provoking content among young readers.
 
-**「Impact on Young Readers」** The selection of young adult books for 2026, focusing on feminist fantasy and diverse cultural settings, is likely to have a significant impact on young readers in mainland China. These books, with their thought-provoking content and social commentary, offer a mix of fantasy, mystery, and cultural exploration. They not only provide entertainment but also serve as a mirror to the readers&\#x27; own experiences, fostering empathy and understanding of different cultures and societal issues. This trend towards diverse and inclusive literature is expanding access to more representative and authentic stories, making young adult literature more relevant and engaging for today&\#x27;s youth.
+**「Impact on Young Readers」** These young adult books, with their focus on feminist fantasy and diverse cultural settings, can inspire young readers to explore themes of identity, power, and social justice. By presenting complex narratives that challenge traditional gender roles and offer diverse perspectives, these books can contribute to a more inclusive and empathetic understanding of the world among young adults.
 
 <details><summary>References</summary>
 <ul>
 <li><a href="https://www.theguardian.com/books/2026/dec/03/five-of-the-best-young-adult-books-of-2026">Five of the best young adult books of 2026 - The Guardian</a></li>
-<li><a href="https://jcrelc.com/blog/children-s-and-young-adult-literature-what-are-the-diversity-trends-in-2026">Children’s and Young Adult Literature: What are the Diversity ...</a></li>
-<li><a href="https://jcrelc.com/blog/children-s-and-young-adult-literature-what-are-the-diversity-trends-in-2026">Children’s and Young Adult Literature: What are the Diversity ...</a></li>
-<li><a href="https://en.gmw.cn/2026-10/14/content_39046889.htm">Young Chinese writers share views on bringing Chinese ...</a></li>
-<li><a href="https://www.chinadaily.com.cn/a/202609/11/WS6aa3ca36e4b06d4aa055d9f0.html">Chinese literature reaches global youth through library ...</a></li>
+<li><a href="https://www.euppublishing.com/doi/full/10.3366/ircl.2026.0677">Understanding (Post) Feminist Girlhood Through Young Adult ...</a></li>
+<li><a href="https://msmagazine.com/2026/01/12/anticipated-new-feminist-books-2026-reads-for-the-rest-of-us-women-feminist-lgbtq-writers/">Reads for the Rest of Us: The Most Anticipated Feminist Books ...</a></li>
+<li><a href="https://www.theguardian.com/books/2026/dec/03/five-of-the-best-young-adult-books-of-2026">Five of the best young adult books of 2026 | The Guardian</a></li>
 
 </ul>
 </details>
@@ -232,351 +204,322 @@ rss · The Guardian 图书 · Dec 3, 16:00
 ---
 
 <a id="item-culture-news-4"></a>
-### [The Quest for Gender Equality in Leadership](https://aeon.co/essays/why-dont-voters-elect-women-women-do-lead-and-lead-well) ⭐️ 8.0/10
+### [Audiobook Review: &\#x27;Vigil&\#x27; by George Saunders](https://www.theguardian.com/books/2026/dec/03/vigil-by-george-saunders-audiobook-review-darkly-comic-tale-of-an-oil-tycoons-reckoning) ⭐️ 8.0/10
 
-The essay explores the historical and societal barriers women face in leadership roles, using the example of Hatshepsut, an ancient Egyptian queen, to highlight the challenges and misconceptions surrounding female leadership.
+Discover the audiobook &\#x27;Vigil&\#x27; by George Saunders, a gripping narrative that intertwines dark comedy with the serious theme of climate change and moral reckoning. This review highlights its unique approach to addressing contemporary issues, making it an intriguing read for young adults in mainland China.
 
-rss · Aeon 观念与文化 · Dec 3, 11:00
+rss · The Guardian 图书 · Dec 3, 15:00
 
-**「Understanding the Challenges of Female Leadership」** The concept of leadership has historically been associated with male figures, and this perception has shaped societal norms and expectations. For instance, Hatshepsut, an ancient Egyptian queen, had to be depicted as a male pharaoh to be accepted as a legitimate ruler. This example illustrates the deep-rooted belief that leadership is a male-dominated role. Today, women still face significant barriers in reaching leadership positions. As of 2026, women hold leadership roles in only 28 out of 195 countries globally, and represent a small fraction of CEO positions in major companies. These disparities are often attributed to a perceived lack of aptitude, but this overlooks the fact that leadership has been defined in ways that favor traditionally male traits. Research in leadership styles across different cultures shows that leadership can take many forms, and women have demonstrated effective leadership through social position and expertise, rather than through dominance. This challenges the notion that leadership is inherently masculine and highlights the need for a more inclusive understanding of leadership.
+**「About George Saunders」** George Saunders is an American writer renowned for his short stories and novels. His work often explores complex themes with a blend of dark humor and profound moral insights. Saunders&\#x27; writing style is distinctive, characterized by its wit and ability to tackle serious subjects like climate change and moral reckoning. His novel &\#x27;Vigil&\#x27; is a prime example of his approach, combining elements of dark comedy with a critical examination of the impact of climate change on individuals.
 
-**「The Significance of Women in Leadership」** The essay highlights the importance of recognizing and addressing the underrepresentation of women in leadership roles. It suggests that by promoting women in leadership, societies can benefit from diverse perspectives and skills, which are crucial for tackling complex challenges. This has implications for ordinary life, as it encourages a more inclusive and balanced approach to leadership, potentially leading to more effective and empathetic decision-making processes.
+**「Impact on Ordinary Life」** The audiobook &\#x27;Vigil&\#x27; by George Saunders offers a unique perspective on climate change by intertwining dark comedy with moral reckoning. This approach could prompt young readers to reflect on their own values and the impact of their actions on the environment. It raises the question: How can a blend of humor and serious issues encourage more thoughtful engagement with environmental concerns among the younger generation?
 
 <details><summary>References</summary>
 <ul>
-<li><a href="https://www.stkate.edu/academics/women-in-leadership-degrees/barriers-to-female-leadership">Overcome Barriers to Female Leadership | St. Catherine University</a></li>
-<li><a href="https://www.intangiblecapital.org/index.php/ic/article/view/3238">Barriers to female leadership : A review of the... | Intangible Capital</a></li>
-<li><a href="https://research.cbs.dk/en/publications/women-gender-stereotypes-amp-leadership-overcoming-the-negatives-/">Women , Gender Stereotypes, &amp; Leadership : Overcoming the...</a></li>
-<li><a href="https://egc.yale.edu/news/250306/towards-gender-equality-newsletter-issue-7-women-leadership">Towards Gender Equality Newsletter Issue #7: Women in Leadership</a></li>
-<li><a href="https://www.monitor.co.ug/uganda/oped/letters/current-impact-of-women-in-leadership-positions--4550382">Current impact of women in leadership positions | Monitor</a></li>
+<li><a href="https://en.wikipedia.org/wiki/George_Saunders">George Saunders - Wikipedia</a></li>
+<li><a href="https://www.enotes.com/topics/george-saunders">George Saunders Biography - eNotes.com</a></li>
+<li><a href="https://medium.com/@frat1309/book-summary-vigil-by-george-saunders-2e9b2c9fc66f">George Saunders&#x27; &quot;Vigil&quot; Audiobook: Can Compassion Survive ...</a></li>
+<li><a href="https://www.nybooks.com/articles/2026/07/23/climate-and-punishment-vigil-george-saunders/">George Saunders Takes On the Climate Change Novel | Gabriel ...</a></li>
+<li><a href="https://www.bloomberg.com/news/articles/2026-01-29/george-saunders-on-climate-guilt-ai-and-critical-thinking">George Saunders on Climate Guilt, AI and Critical Thinking</a></li>
 
 </ul>
 </details>
 
-**Tags**: `#Gender Roles`, `#Leadership`, `#Social Debate`, `#Cultural Shifts`, `#History`
-
----
-
-<a id="item-culture-news-5"></a>
-### [Pride and Prejudice Series Director Discusses Adaptation Challenges](https://www.bbc.co.uk/news/articles/cv8e05d414l9o?at_medium=RSS&amp;at_campaign=rss) ⭐️ 8.0/10
-
-The director of Netflix&\#x27;s new Pride and Prejudice series, Euros Lyn, discusses the &\#x27;huge responsibility&\#x27; of adapting Jane Austen&\#x27;s classic novel for modern audiences, emphasizing the importance of capturing its emotional heart and themes.
-
-rss · BBC 文化娱乐 · Dec 3, 19:01
-
-**「About Jane Austen and Pride and Prejudice」** Jane Austen, a renowned 18th-century English writer, is celebrated for her literary realism and romantic fiction. Her works, including &\#x27;Sense and Sensibility&\#x27;, &\#x27;Pride and Prejudice&\#x27;, and &\#x27;Persuasion&\#x27;, have defined the novel of manners and remain timeless classics. &\#x27;Pride and Prejudice&\#x27;, published in 1813, is one of her most famous novels, known for its wit, social commentary, and enduring appeal. The story revolves around the romantic entanglements of Elizabeth Bennet and Mr. Darcy, set against the backdrop of the British landed gentry of the early 19th century. This new Netflix adaptation, directed by Euros Lyn, aims to capture the essence of Austen&\#x27;s work while appealing to modern audiences.
-
-**「Impact on Ordinary Life」** The new adaptation of Jane Austen&\#x27;s &\#x27;Pride and Prejudice&\#x27; by Euros Lyn for Netflix highlights the ongoing relevance of classic literature in modern media. This adaptation&\#x27;s focus on capturing the novel&\#x27;s emotional heart and exploring its themes in an authentic way can inspire readers and viewers to revisit or discover classic literature, fostering a deeper appreciation for the timeless nature of storytelling and its ability to resonate across generations.
-
-<details><summary>References</summary>
-<ul>
-<li><a href="https://en.wikipedia.org/wiki/Jane_Austen">Jane Austen - Wikipedia</a></li>
-<li><a href="https://www.britannica.com/biography/Jane-Austen">Jane Austen | Biography, Books, Timeline, Cause of Death ...</a></li>
-<li><a href="https://www.bbc.com/news/articles/cmx20wg75gw0o">King Charles and Idris Elba to appear as double act for charity film</a></li>
-
-</ul>
-</details>
-
-**Tags**: `#Jane Austen`, `#Pride and Prejudice`, `#Netflix`, `#Adaptation`, `#Literary Discussion`, `#Cultural Adaptation`
+**Tags**: `#Audiobook`, `#Climate Change`, `#Moral Reckoning`, `#Dark Comedy`, `#George Saunders`, `#Book Review`
 
 ---
 
 ## Financial News
 
 <a id="item-finance-news-1"></a>
-### [Basel Committee Reviews Prudential Standards for Banks&\#x27; Cryptoasset Exposures](https://www.bis.org/media-releases/20261203-basel-committee-review-prudential-standard-banks-cryptoasset-exposures) ⭐️ 7.0/10
+### [ECB&\#x27;s AI Strategy and Its Impact on Euro Area Productivity](https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261204~b7cc128979.en.html) ⭐️ 8.0/10
 
-The Basel Committee is reviewing prudential standards for banks&\#x27; exposure to cryptoassets, with an update expected in Q1 2027. This review is crucial for Chinese university students studying accounting and finance, as it impacts emerging financial regulations and the risks associated with cryptoassets.
+The European Central Bank&\#x27;s \(ECB\) Vice-President, Boris Vujčić, highlights the economic benefits and strategic implications of AI adoption in the euro area. He emphasizes the need for strategic autonomy and rapid integration of AI technologies to enhance productivity and reduce dependence on external technology providers.
 
-rss · BIS 监管与政策公告 · Dec 3, 00:00
+rss · 欧洲央行 — 新闻发布 · Dec 4, 08:15
 
-**「Basel Committee Overview」** The Basel Committee on Banking Supervision is a group of banking regulators from around the world that sets international banking standards. It aims to enhance the regulation, supervision, and practices of banks globally to promote financial stability. The Committee is part of the Bank for International Settlements \(BIS\) and works with central banks and supervisors to develop and implement these standards. Its decisions are not legally binding but are influential in shaping banking regulations worldwide.
+**「Understanding the ECB&\#x27;s Perspective on AI Adoption」** The European Central Bank \(ECB\) has been focusing on the strategic implications of adopting artificial intelligence \(AI\) in the euro area. This emphasis is particularly relevant for a Chinese university student studying accounting and finance. The ECB&\#x27;s Vice-President, Boris Vujčić, highlighted the need for strategic autonomy and rapid integration of AI technologies. Europe&\#x27;s heavy dependence on technologies developed elsewhere, especially in the United States and China, poses risks, including potential disruptions due to export-control directives. The ECB is working towards building the necessary infrastructure for AI development and deployment within Europe. This initiative is part of a broader effort to ensure that Europe can choose and compete independently in the technology domain. The ECB also emphasizes the economic benefits of AI, estimating that swift and broad adoption could add up to 0.4 percentage points per year to euro area productivity growth over the next decade.
 
-**「Impact on Accounting and Finance Students」** The upcoming update by the Basel Committee on prudential standards for banks&\#x27; cryptoasset exposures will have significant implications for accounting and finance students. Understanding these standards is crucial as they shape the regulatory landscape for financial institutions dealing with cryptoassets. This knowledge can help students grasp the complexities of financial risk management and the evolving role of digital assets in the financial system, providing them with a competitive edge in their future careers.
+**「Impact on Ordinary Life」** The rapid adoption of AI in the euro area, as highlighted by the European Central Bank&\#x27;s Vice-President Boris Vujčić, could lead to significant changes in productivity and economic growth. For individuals, this means that AI could potentially lead to more efficient work processes, saving time and resources. However, it also raises questions about the need for upskilling and reskilling to keep up with the changing job landscape. This shift could impact the accounting and finance field, requiring professionals to adapt to new technologies and methodologies.
 
 <details><summary>References</summary>
 <ul>
-<li><a href="https://en.wikipedia.org/wiki/Basel_Committee_on_Banking_Supervision">Basel Committee on Banking Supervision - Wikipedia</a></li>
-<li><a href="https://www.bis.org/committees/bcbs/overview">Basel Committee on Banking Supervision | Bank for International...</a></li>
-<li><a href="https://corporatefinanceinstitute.com/resources/career-map/sell-side/risk-management/basel-iii/">Basel III - Overview , History, Key Principles, Impact</a></li>
-<li><a href="https://en.wikipedia.org/wiki/Basel_II">Basel II - Wikipedia</a></li>
-<li><a href="https://www.bis.org/publications/202407-standards-disclosure-cryptoasset-exposures.pdf">Disclosure of cryptoasset exposures</a></li>
-<li><a href="https://www.fsb.org/">Financial Stability Board - Promoting global financial stability ...</a></li>
+<li><a href="https://www.ecb.europa.eu/press/financial-stability-publications/fsr/special/html/ecb.fsrart202611_01~dd6e15a84a.en.html">Financial stability implications of AI adoption in the financial industry...</a></li>
+<li><a href="https://www.anthropic.com/institute/econ-scenarios">Scenarios for our Economic Future \ Anthropic</a></li>
+<li><a href="https://link.springer.com/article/10.1007/s13132-026-03503-8">The Industrial Readiness for Adoption of Artificial Intelligence in Small...</a></li>
+<li><a href="https://www.ecb.europa.eu/press/key/date/2026/html/ecb.sp261204~b7cc128979.en.html">The AI opportunity for the euro area and the ECB</a></li>
 
 </ul>
 </details>
 
-**Tags**: `#Basel Committee`, `#banking regulation`, `#cryptoassets`, `#financial stability`, `#accounting`, `#finance`
+**Tags**: `#AI in Finance`, `#European Central Bank`, `#Economic Strategy`, `#Technology Adoption`, `#Productivity Growth`
 
 ---
 
 ## Technology News
 
 <a id="item-tech-news-1"></a>
-### [MedGemma 2: Google&\#x27;s Advanced Open Health AI Model](https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/) ⭐️ 8.0/10
+### [Cloudflare&\#x27;s Quantum Leap: Securing the Internet Against Future Threats](https://blog.cloudflare.com/project-quantum-leap/) ⭐️ 8.0/10
 
-MedGemma 2, an advanced open health AI model by Google, has been released. This model, built on Gemma 4, is designed to assist developers in building more complex healthcare applications. It has gained significant community engagement and derivative models, indicating its potential for real-world impact in healthcare.
+Cloudflare, a major player in internet security, has announced its plan to be fully post-quantum secure by 2027. This move affects all users of Cloudflare&\#x27;s services, ensuring their data remains protected against future quantum computing threats.
 
-rss · Google Research · Dec 3, 17:11
+hackernews · Cloudflare 官方博客 · Dec 3, 12:26 · [Discussion](https://news.ycombinator.com/item?id=50744609)
 
-**「Understanding MedGemma 2」** MedGemma 2 is an advanced open-source health AI model developed by Google Research. It is built upon the Gemma 4 architecture and is designed to assist developers in creating healthcare-related AI applications. This model is notable for its native medical tool calling and grounding capabilities, which enable it to handle complex tasks in healthcare. MedGemma 2 is available in two sizes, tailored for servers and edge devices, and can be deployed across various infrastructures, including on-premises hospital servers, private clouds, mobile devices, and offline clinic workstations. It supports a range of ecosystems and is compatible with tools like Hugging Face Transformers and vLLM, as well as Ollama, Unsloth, llama.cpp, and MLX. This model is part of Google&\#x27;s Health AI Developer Foundations, which aims to empower developers worldwide to positively impact patients&\#x27; lives at scale in healthcare.
+**「What is Post-Quantum Security?」** Post-quantum security refers to cryptographic systems that are designed to be secure against attacks from quantum computers. Quantum computers have the potential to break many of the encryption methods currently used on the internet, such as RSA and Elliptic Curve cryptography. Cloudflare, a major internet infrastructure company, has been working towards making its services fully post-quantum secure. This involves developing and implementing new cryptographic algorithms that are resistant to quantum computing attacks. Cloudflare&\#x27;s commitment to this goal is significant, as it aims to protect internet traffic from evolving threats, including those posed by quantum computers and AI-accelerated research. By 2027, Cloudflare plans to have all its products and internal infrastructure fully post-quantum secure.
 
-**「Real-World Impact in Healthcare」** MedGemma 2&\#x27;s open model approach is not just a technological advancement but a practical one for healthcare. Its ability to assist clinicians in real-world clinical workflows by flagging missing information and invoking the right tools could lead to more efficient and accurate patient care. This development suggests that AI in healthcare is moving beyond simple data analysis to actively enhancing clinical processes, potentially leading to better patient outcomes and a new era of personalized medicine.
+**「Impact on Everyday Life」** The move to post-quantum security by Cloudflare means that everyday internet users will benefit from enhanced protection against future threats, such as quantum computing attacks. This shift could lead to more secure online transactions and communications, ensuring that personal and sensitive data remains protected as technology evolves.
 
 <details><summary>References</summary>
 <ul>
-<li><a href="https://huggingface.co/google/medgemma-2-E4B-it">google/medgemma-2-E 4 B-it · Hugging Face</a></li>
-<li><a href="https://deepmind.google/models/gemma/">Gemma — Google DeepMind</a></li>
-<li><a href="https://ollama.com/library/medgemma2">Google&#x27;s most advanced open model for health AI , built for real-world...</a></li>
-<li><a href="https://blog.google/innovation-and-ai/technology/health/medgemma-2/">Introducing MedGemma 2: our most advanced open model for ...</a></li>
-<li><a href="https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/">Introducing MedGemma 2: Our most capable open model for ...</a></li>
-<li><a href="https://ollama.com/library/medgemma2">Google&#x27;s most advanced open model for health AI, built for real - world ...</a></li>
+<li><a href="https://blog.cloudflare.com/project-quantum-leap/">Cloudflare will be fully post-quantum in 2027 | Cloudflare Blog</a></li>
+<li><a href="https://developers.cloudflare.com/ssl/post-quantum-cryptography/">Post-quantum cryptography (PQC) · Cloudflare SSL/TLS docs</a></li>
+<li><a href="https://www.cloudflare.com/pqc/">Post-quantum cryptography solutions | PQC compliance | Cloudflare</a></li>
+<li><a href="https://developers.cloudflare.com/ssl/post-quantum-cryptography/">Post-quantum cryptography (PQC) · Cloudflare SSL/TLS docs</a></li>
+<li><a href="https://blog.cloudflare.com/project-quantum-leap/">Cloudflare will be fully post-quantum in 2027 | Cloudflare Blog</a></li>
+<li><a href="https://blog.cloudflare.com/pq-is-still-safe/">Post-quantum cryptography is still safe | Cloudflare Blog</a></li>
 
 </ul>
 </details>
 
-**Tags**: `#Health AI`, `#Open Model`, `#Google Research`, `#Developer Community`, `#Healthcare Innovation`
+**Tags**: `#Cybersecurity`, `#Post-Quantum Encryption`, `#Cloudflare`, `#Technology`, `#Innovation`
 
 ---
 
 <a id="item-tech-news-2"></a>
-### [Rethinking Governance for AI at Scale](https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale/) ⭐️ 8.0/10
+### [MedGemma 2: Google&\#x27;s Advanced Open Health AI Model](https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/) ⭐️ 8.0/10
 
-The financial services industry is at the forefront of integrating responsible AI practices to manage its rapid growth and complexity. This shift emphasizes structural integration over superficial solutions, ensuring AI governance is deeply embedded in all aspects of the industry.
+Google Research has launched MedGemma 2, an advanced open health AI model. This model, built on Gemma 4, is designed to assist developers in creating more complex health AI applications. It has been downloaded over 10 million times and has spurred the creation of over 1,000 derivative models, indicating its popularity and potential impact in the healthcare sector.
 
-rss · MIT 科技评论 · Dec 3, 14:00
+rss · Google Research · Dec 3, 17:11
 
-**「Understanding the Role of MIT Technology Review Insights」** MIT Technology Review Insights is a division of the renowned MIT Technology Review, a bimonthly magazine that has been published since 1899. This publication is owned entirely by the Massachusetts Institute of Technology. MIT Technology Review Insights specializes in custom publishing and conducts research and analysis both in the United States and internationally. It is known for its in-depth content that covers a wide range of topics, including technology, innovation, and its societal impact. This division, in particular, focuses on providing detailed insights and research on various aspects of technology, making it a valuable source for understanding complex technological issues, such as the governance of AI in industries like financial services.
+**「Understanding MedGemma 2」** MedGemma 2 is an advanced health AI model developed by Google Research. It is built upon the foundation of Gemma 4, a series of large language models developed by Google DeepMind. MedGemma 2 is designed to assist health AI developers in creating more complex tool-enabled workflows. This model is notable for its native medical tool calling and grounding capabilities, which allow it to interact with various medical tools and databases. It is available in two sizes, tailored for different types of hardware, and can be deployed on a range of infrastructures, from hospital servers to mobile devices. The model is open-source, which means developers can adapt it to their specific needs and integrate it into their own systems. This approach is part of Google&\#x27;s broader effort to collaborate with researchers, developers, clinicians, health systems, and policymakers to harness the potential of AI in healthcare. The first version of MedGemma was released in 2025 and has since been downloaded over 10 million times, with contributions from more than 60,000 unique users and over 1,000 derivative models created. This indicates a strong community engagement and the potential for real-world impact in healthcare.
 
-**「Impact on Ordinary Life」** The integration of responsible AI practices in the financial services industry has a significant impact on ordinary life. As AI becomes more deeply embedded in financial processes, it&\#x27;s crucial for individuals to understand how these systems operate and make decisions. This awareness can help people make more informed financial choices and be prepared for the potential implications of AI-driven services, such as personalized lending decisions or automated investment strategies. It also raises questions about data privacy and the need for transparency in AI algorithms, which are increasingly influencing everyday financial experiences.
+**「Real-World Impact on Healthcare」** MedGemma 2, an advanced open health AI model by Google Research, is not just a technological advancement; it&\#x27;s making a tangible difference in healthcare. By enabling developers to create tools that assist clinicians in real-world clinical workflows, MedGemma 2 is helping healthcare providers deliver better care globally. This development signifies the potential of AI in transforming healthcare delivery and patient outcomes.
 
 <details><summary>References</summary>
 <ul>
-<li><a href="https://en.wikipedia.org/wiki/MIT_Technology_Review">MIT Technology Review - Wikipedia</a></li>
-<li><a href="https://www.technologyreview.com/author/mit-technology-review-insights/">MIT Technology Review Insights</a></li>
-<li><a href="https://www.technologyreview.com/supertopic/about-mit-technology-review/">About MIT Technology Review</a></li>
-<li><a href="https://www.gibsondunn.com/sameera-kimatrai-and-aliya-padhani-explore-responsible-ai-governance-in-financial-services/">Sameera Kimatrai and Aliya Padhani Explore Responsible AI ...</a></li>
-<li><a href="https://www.linkedin.com/posts/sridharpoluri_why-ai-governance-will-define-the-future-activity-7452393822887641088-eNwP">Aninda Bhattacharyya on AI responsibility in financial services</a></li>
-<li><a href="https://www.microsoft.com/en-us/ai/responsible-ai">Responsible AI : Ethical policies and practices | Microsoft AI</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Gemma_%28language_model%29">Gemma (language model) - Wikipedia</a></li>
+<li><a href="https://deepmind.google/models/gemma/gemma-4/">Gemma 4 — Google DeepMind</a></li>
+<li><a href="https://gemmai4.com/features/">Gemma 4: Features &amp; Technical Capabilities - full feature ...</a></li>
+<li><a href="https://blog.google/innovation-and-ai/technology/health/medgemma-2/">Introducing MedGemma 2: our most advanced open model for ...</a></li>
+<li><a href="https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/">Introducing MedGemma 2: Our most capable open model for ...</a></li>
+<li><a href="https://blog.google/innovation-and-ai/technology/health/medgemma-global-healthcare/">MedGemma is helping health providers deliver better care</a></li>
 
 </ul>
 </details>
 
-**Tags**: `#AI Governance`, `#Financial Services`, `#Technology Ethics`, `#Innovation`
+**Tags**: `#Health AI`, `#Open Model`, `#Google Research`, `#Developer Community`, `#Medical AI`
 
 ---
 
 <a id="item-tech-news-3"></a>
-### [NVIDIA&\#x27;s Quantum Computing Breakthroughs and AI&\#x27;s Role](https://blogs.nvidia.com/blog/gtc-washington-dc-2026-sam-stanwyck-quantum/) ⭐️ 8.0/10
+### [AI Predicts Pregnancy Complications](https://news.mit.edu/2026/could-ai-be-used-predict-pregnancy-complications-1203) ⭐️ 8.0/10
 
-NVIDIA&\#x27;s Sam Stanwyck reveals groundbreaking advancements in quantum computing, emphasizing AI&\#x27;s crucial role in speeding up the development of quantum computers and reducing resource needs for scientific applications.
+AI is being explored to predict pregnancy complications, aiming to improve maternal health outcomes in the U.S., particularly for marginalized groups.
 
-rss · NVIDIA 官方博客 · Dec 3, 17:43
+rss · MIT News — AI · Dec 3, 22:00
 
-**「NVIDIA&\#x27;s Quantum Computing Breakthroughs」** NVIDIA, a leading technology company, has been making significant strides in the field of quantum computing. Sam Stanwyck, the director of quantum product at NVIDIA, highlighted advancements in quantum hardware and resource efficiency during NVIDIA GTC Washington, D.C. These developments include the use of AI in quantum error correction, which is crucial for reliable quantum computing. NVIDIA&\#x27;s Groq 3 LPX systems have shown promise in decoding quantum errors, and Atom Computing has deployed an AI agent using NVIDIA&\#x27;s Ising calibration model to automate quantum hardware calibration. These breakthroughs are expected to accelerate the development of quantum computers and make them more accessible for scientific applications.
+**「Understanding the Research on AI and Pregnancy Complications」** The research in question involves the use of artificial intelligence \(AI\) to predict pregnancy complications, a critical area of study given the United States&\#x27; high maternal mortality rate, particularly among marginalized groups. This research is significant as it aims to improve health outcomes for pregnant individuals. The team from MIT’s Abdul Latif Jameel Clinic for Machine Learning in Health and Kaiser Permanente Northern California has been working on this project. They designed an AI model using data from over 400,000 pregnancies over a decade, focusing on various risk categories such as preeclampsia, gestational hypertension, and gestational diabetes. The goal is to create more generalized models that can predict future complications, potentially leading to better preventive care and management. This research is particularly relevant as it could help identify high-risk individuals early in their pregnancy, thereby improving maternal and infant health outcomes.
 
-**「Impact on Ordinary Life」** The advancements in quantum computing, particularly the integration of AI for error correction and simulation, could lead to more efficient scientific research. This means that in the future, complex scientific problems in fields like chemistry and physics could be solved faster, potentially leading to new discoveries and advancements that could impact everyday life, such as more efficient materials or new medical treatments.
+**「Impact on Ordinary Life」** The potential of AI to predict pregnancy complications has significant implications for ordinary life. It could lead to more personalized and timely medical interventions, potentially saving lives and improving health outcomes for mothers and infants. For example, if AI can accurately predict conditions like gestational diabetes or preeclampsia early in pregnancy, healthcare providers can take proactive measures to manage these conditions, reducing the risk of complications. This could mean more effective use of medical resources and a better quality of life for expectant mothers.
 
 <details><summary>References</summary>
 <ul>
-<li><a href="https://forklog.com/en/nvidia-boosts-quantum-computer-error-correction-speed-by-nearly-14-times/">Nvidia Boosts Quantum Computer Error Correction Speed... | ForkLog</a></li>
-<li><a href="https://www.ixbt.com/news/2026/12/03/nvidia-zaiavila-cto-groq-3-lpx-uskoriaet-dekodirovanie-osibok-kvantovyx-kompiuterov-pocti-v-14-raz.html">Nvidia заявила, что Groq 3 LPX ускоряет декодирование ошибок...</a></li>
-<li><a href="https://t.me/NVIDIA/2903">NVIDIA – Telegram</a></li>
-<li><a href="https://quantumcomputingreport.com/atom-computing-deploys-autonomous-ai-agent-built-on-nvidia-ising-achieving-15x-gate-fidelity-gain/">Atom Computing Deploys Autonomous AI Agent Built on NVIDIA ...</a></li>
-<li><a href="https://thequantuminsider.com/2026/12/01/atom-computing-deploys-nvidia-ai-agent-quantum-hardware-development/">Atom Computing Deploys NVIDIA-Powered AI Agent for Quantum ...</a></li>
-<li><a href="https://developer.nvidia.com/ising">NVIDIA Ising — AI for Quantum Computing - NVIDIA Developer</a></li>
-<li><a href="https://developer.nvidia.com/cuda-downloads">CUDA Toolkit 13.5.0 Downloads | NVIDIA Developer</a></li>
-<li><a href="https://nvidia.github.io/cuda-quantum/latest/">CUDA - Q — NVIDIA CUDA - Q documentation</a></li>
-<li><a href="https://www.storagereview.com/news/nvidia-sc26-rubin-hpc-gpu-vera-cpu-hpc-rack-nemotron-for-science-quantum">NVIDIA SC26: Rubin HPC GPU With 50,000 CUDA Cores Due in 2028...</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Black_maternal_mortality_in_the_United_States">Black maternal mortality in the United States - Wikipedia</a></li>
+<li><a href="https://worldpopulationreview.com/country-rankings/maternal-mortality-rate-by-country">Maternal Mortality Rate by Country 2026</a></li>
+<li><a href="https://www.sheknows.com/parenting/articles/1235097806/america-maternal-infant-health-crisis/">America&#x27;s Maternal and Infant Health Crisis is Getting Worse</a></li>
+<li><a href="https://verticalaihealthcare.com/vertical-vs-horizontal-ai-2026-healthcare-outcomes/">Vertical vs. Horizontal AI in Healthcare : 2026 Outcomes</a></li>
+<li><a href="https://www.frontiersin.org/journals/reproductive-health/articles/10.3389/frph.2026.1787867/full">Frontiers | Advanced maternal age and assisted reproductive...</a></li>
+<li><a href="https://www.researchwithrutgers.org/en/publications/optimal-maternal-and-neonatal-outcomes-and-associated-hospital-ch/">Optimal maternal and neonatal outcomes and associated hospital...</a></li>
 
 </ul>
 </details>
 
-**Tags**: `#Quantum Computing`, `#AI in Technology`, `#NVIDIA`, `#Science Advancements`, `#Quantum Error Correction`
+**Tags**: `#AI in Healthcare`, `#Maternal Health`, `#Public Health`, `#Machine Learning`, `#Pregnancy Complications`
 
 ---
 
 <a id="item-tech-news-4"></a>
-### [Intuit and OpenAI&\#x27;s NightFalcon: Revolutionizing Workflow Security](https://openai.com/business/customer-stories/intuit) ⭐️ 8.0/10
+### [AI&\#x27;s Transformation in Drug Industry](https://www.technologyreview.com/2026/12/04/1150713/heres-how-ai-is-hijacking-the-drug-industry-from-the-inside/) ⭐️ 8.0/10
 
-Intuit and OpenAI have developed NightFalcon, an AI-powered security-review system that automates the identification and remediation of vulnerabilities in complex workflows, significantly enhancing cybersecurity for businesses.
+AI is revolutionizing the drug industry, potentially leading to more effective and affordable cures, which could disrupt the current pharmaceutical landscape.
 
-rss · OpenAI 官方博客 · Dec 3, 14:00
+rss · MIT 科技评论 · Dec 4, 10:00
 
-**「What is NightFalcon?」** NightFalcon is a security-review system developed by Intuit and OpenAI. It is designed to automate the investigation and remediation of vulnerabilities in complex workflows. By combining Intuit&\#x27;s business context with OpenAI&\#x27;s cyber capabilities, NightFalcon uses AI to review how business rules and permissions are enforced across services and repositories, helping engineers identify and fix potential security issues. This tool is particularly useful as AI accelerates code production, making it harder to keep up with vulnerabilities across systems and workflows. Intuit has reported that 87% of NightFalcon&\#x27;s findings were confirmed vulnerabilities that were fixed, with the remainder assessed as benign.
+**「Understanding AI&\#x27;s Role in Drug Discovery」** Artificial Intelligence \(AI\) has been making significant strides in the field of drug discovery and development. This technology has the potential to revolutionize the pharmaceutical industry by speeding up the process of creating new medications. AI&\#x27;s applications range from assisting in the design of drug molecules to analyzing vast amounts of data from clinical trials. Companies like Pfizer are already integrating AI into their drug development processes, using it for tasks such as drafting documents and summarizing safety reports. This integration is part of a larger trend where AI is reshaping various aspects of the pharmaceutical sector, potentially leading to more effective and affordable treatments. The impact of AI in this field is a subject of great interest, especially for those following technology trends in healthcare.
 
-**「Impact on Ordinary Life」** NightFalcon&\#x27;s ability to automate the identification and remediation of vulnerabilities in complex workflows could significantly impact ordinary life by enhancing the security of the services we use daily. For instance, if a company like Intuit uses NightFalcon to secure its financial services, it could lead to more secure transactions and less risk of fraud for individuals. This demonstrates how AI can be a practical tool in ensuring the integrity and security of the digital services that are integral to our daily lives.
+**「Impact on Ordinary Life」** The rapid integration of AI in drug development could lead to more affordable and effective treatments. This shift might not only benefit patients by providing quicker access to new cures but also challenge the traditional pharmaceutical industry&\#x27;s business models. For ordinary individuals, this could mean a future where life-threatening diseases are more manageable, and healthcare costs are more manageable.
 
 <details><summary>References</summary>
 <ul>
-<li><a href="https://openai.com/business/customer-stories/intuit/">Intuit and OpenAI build NightFalcon to secure complex... | OpenAI</a></li>
-<li><a href="https://www.intuit.com/blog/innovative-thinking/tech-innovation/nightfalcon-context-aware-security-review/?ref=explainx">NightFalcon: Intuit and OpenAI&#x27;s security harness - Intuit Blog</a></li>
-<li><a href="https://cryptobriefing.com/intuit-openai-nightfalcon-workflow-security/">Intuit and OpenAI open-source NightFalcon to hunt security ...</a></li>
-<li><a href="https://blockchain.news/news/intuit-openai-nightfalcon-security">Intuit and OpenAI Launch NightFalcon for Workflow Security</a></li>
-<li><a href="https://openai.com/business/customer-stories/intuit/">Intuit and OpenAI build NightFalcon to secure complex ...</a></li>
-<li><a href="https://www.startuphub.ai/ai-news/artificial-intelligence/2026/intuit-s-nightfalcon-real-flaws-87-of-the-time">Intuit&#x27;s NightFalcon: real flaws 87% of the time - startuphub.ai</a></li>
+<li><a href="https://link.springer.com/chapter/10.1007/978-3-031-98022-0_1">History of Artificial Intelligence and Drug Discovery - Springer</a></li>
+<li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC7577280/">Artificial intelligence in drug discovery and development - PMC</a></li>
+<li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC11851753/">Artificial intelligence in drug development: reshaping the ...</a></li>
+<li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10385763/">Artificial Intelligence in Pharmaceutical Technology and Drug ...</a></li>
+<li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12972552/">Artificial Intelligence Applicability in the Pharmaceutical ...</a></li>
+<li><a href="https://www.mckinsey.com/industries/life-sciences/our-insights/generative-ai-in-the-pharmaceutical-industry-moving-from-hype-to-reality">Generative AI in the pharmaceutical industry | McKinsey</a></li>
 
 </ul>
 </details>
 
-**Tags**: `#AI in cybersecurity`, `#Intuit`, `#OpenAI`, `#NightFalcon`, `#complex workflow security`
+**Tags**: `#AI in Healthcare`, `#Drug Development`, `#Industry Disruption`, `#Technology Trends`
 
 ---
 
 <a id="item-tech-news-5"></a>
-### [OpenEuroLLM&\#x27;s Prelude 9B: Europe&\#x27;s First Open-Source Text Model](https://openeurollm.eu/blog/prelude-announcement) ⭐️ 8.0/10
+### [OpenEuroLLM&\#x27;s Prelude 9B: A Milestone in Open Source Language Models](https://openeurollm.eu/blog/prelude-announcement) ⭐️ 8.0/10
 
-OpenEuroLLM has launched Prelude 9B, the first open-source text-only base model, trained on European supercomputers and released under Apache 2.0. This marks a significant step towards open-source language models and is particularly relevant for young readers interested in technology and AI.
+OpenEuroLLM has launched Prelude 9B, the first open-source language model with comprehensive training data and code. This move aims to enhance technological sovereignty in Europe, offering a significant contribution to the open-source community and supporting diverse language research.
 
 hackernews · magru · Dec 3, 17:32 · [Discussion](https://news.ycombinator.com/item?id=50749376)
 
-**「Understanding OpenEuroLLM and Prelude 9B」** OpenEuroLLM is a consortium backed by the European Union, aiming to develop open-source foundation models for all official EU languages. The project, with a budget of €37.4 million, involves 20 partners and is focused on advancing AI innovation and digital sovereignty in Europe. Prelude 9B, their first model, is a text-only base model, making it the first of its kind from OpenEuroLLM. It is trained on the European supercomputer Leonardo and released under the Apache 2.0 license, ensuring full transparency and accessibility of the training data and configuration. This initiative reflects Europe&\#x27;s commitment to fostering open-source AI technologies and contributing to the global AI landscape.
+**「Understanding OpenEuroLLM and Prelude 9B」** OpenEuroLLM is a collaborative project supported by the European Union, aiming to develop open-source large language models for various European languages. The project was initiated in February 2025 and is set to run until January 2028. It is part of the Digital Europe Programme, which focuses on advancing digital skills and digital sovereignty in Europe. One of the key outputs of this project is Prelude 9B, the first open model from OpenEuroLLM. Prelude 9B is a dense, text-only base model and is designed to be fully open, with comprehensive training data and code available under the Apache 2.0 license. This model is significant as it was trained on the European supercomputer Leonardo, using 1,024 GPUs and approximately 10 trillion tokens. The training data for Prelude 9B spans 35 languages, with a strong focus on European languages, and includes a diverse mix of English, math, and code. The model&\#x27;s architecture is based on the Qwen 3 architecture, with 36 layers and a dense decoder-only design. It is important to note that Prelude 9B is not an instruction-tuned, aligned, or safety-filtered model and is intended as a research foundation for downstream fine-tuning rather than for high-stakes decisions.
 
-**「Educational and Research Implications」** The release of Prelude 9B, an open-source text-only base model, has significant implications for education and research. Its comprehensive openness, including training data and configuration, provides a valuable resource for educators and researchers to understand and contribute to the development of language models. This could lead to innovative teaching methods and research findings, especially in the context of European languages and cultures.
+**「Impact on Ordinary Life」** The release of Prelude 9B by OpenEuroLLM could lead to more diverse and localized AI applications. With its comprehensive training data and code, it allows researchers and developers to create AI models that better understand and cater to local languages and cultures, potentially improving services like translation and customer support. This could also encourage more European companies to develop AI solutions, fostering a competitive AI landscape within the continent.
 
 <details><summary>References</summary>
 <ul>
-<li><a href="https://mrkt30.com/what-is-openeurollm/">OpenEuroLLM: What It Is, Who Builds It and Prelude (2026)</a></li>
 <li><a href="https://www.openeurollm.eu/">OpenEuroLLM</a></li>
+<li><a href="https://mrkt30.com/what-is-openeurollm/">OpenEuroLLM: What It Is, Who Builds It and Prelude (2026)</a></li>
 <li><a href="https://openeurollm.eu/launch-press-release">OpenEuroLLM</a></li>
-<li><a href="https://www.mdpi.com/3042-8130/2/1/4">Open-Source Large Language Models in Education: A ... - MDPI</a></li>
-<li><a href="https://www.researchgate.net/publication/401321674_Open-Source_Large_Language_Models_in_Education_A_Narrative_Review_of_Evidence_Pedagogical_Roles_and_Learning_Outcomes">(PDF) Open-Source Large Language Models in Education: A ...</a></li>
-<li><a href="https://www.sciencedirect.com/science/article/pii/S2666920X2600007X">Large language models for education: An open-source paradigm ...</a></li>
+<li><a href="https://www.openeurollm.eu/prelude">Prelude 9B - OpenEuroLLM</a></li>
+<li><a href="https://www.startuphub.ai/ai-news/ai-research/2026/openeurollm-opens-its-first-model-prelude-9b">OpenEuroLLM opens its first model, Prelude 9B | StartupHub.ai</a></li>
+<li><a href="https://technewsreel.com/software-and-development/openeurollm-launches-prelude-9b-as-fully-transparent-ai-foundation">OpenEuroLLM Launches Prelude 9B as Fully Transparent AI ...</a></li>
 
 </ul>
 </details>
 
-**Tags**: `#AI`, `#Open Source`, `#Language Models`, `#European Technology`, `#Education`
+**Tags**: `#Open Source`, `#Language Models`, `#AI Research`, `#European Technology`, `#OpenEuroLLM`, `#Prelude 9B`
 
 ---
 
 <a id="item-tech-news-6"></a>
-### [Tailscale Introduces Post-Quantum Key Exchange](https://tailscale.com/blog/pqc-key-exchange) ⭐️ 8.0/10
+### [Tailscale Enhances Cybersecurity with Post-Quantum Key Exchange](https://tailscale.com/blog/pqc-key-exchange) ⭐️ 8.0/10
 
-Tailscale&\#x27;s v1.106 update introduces post-quantum key exchange, enhancing cybersecurity in line with NSA recommendations.
+Tailscale has introduced post-quantum key exchange in its latest version, Tailscale v1.106, to bolster cybersecurity, following the NSA&\#x27;s recommendation to transition to post-quantum cryptography by 2030.
 
 hackernews · tatersolid · Dec 3, 18:29 · [Discussion](https://news.ycombinator.com/item?id=50750276)
 
-**「Understanding Post-Quantum Cryptography in Tailscale」** Post-quantum cryptography \(PQC\) is a field of study aimed at creating cryptographic algorithms that are secure against attacks by quantum computers. Quantum computers, which are still in the research phase, have the potential to break many of the current cryptographic systems, including RSA and elliptic-curve cryptography, which are widely used today. Tailscale, a network connectivity platform, has taken a significant step in this direction by introducing post-quantum key exchange in its latest version, Tailscale v1.106. This update is in line with the National Security Agency&\#x27;s \(NSA\) recommendation to transition to PQC by the end of 2030. The NSA&\#x27;s advice followed the disclosure of recent discoveries that could impact the security of some cryptographic systems currently in use. Tailscale&\#x27;s adoption of PQC is part of a broader effort to enhance cybersecurity and ensure that its users&\#x27; traffic remains secure against future threats from quantum computing.
+**「Understanding Post-Quantum Cryptography in Tailscale」** Post-quantum cryptography \(PQC\) is a field of study that aims to develop cryptographic algorithms that are secure against attacks by quantum computers. Quantum computers, which are still in the research phase, have the potential to break many of the cryptographic systems currently in use, including RSA and elliptic-curve cryptography. The U.S. National Security Agency \(NSA\) has been advocating for a transition to PQC, recommending that national security systems should complete this transition by the end of 2030. Tailscale, a company focusing on secure networking, has taken a proactive step in this direction by introducing post-quantum key exchange in its latest version, Tailscale v1.106. This update includes a protocol change that enhances the security of user traffic by incorporating a quantum-resistant ephemeral key exchange, providing an additional layer of protection against future attacks.
+
+**「Impact on Everyday Life」** The introduction of post-quantum key exchange in Tailscale v1.106 signifies a crucial advancement in cybersecurity, offering a glimpse into the future of data protection. For ordinary users, this means enhanced security for their online activities, safeguarding against potential threats from advanced quantum computing. It raises the question: How will the increasing adoption of quantum-resistant technologies change our digital lives and privacy expectations?
 
 <details><summary>References</summary>
 <ul>
-<li><a href="https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/">NSA Advises Immediate Transition to Post-Quantum Cryptography ...</a></li>
-<li><a href="https://arstechnica.com/security/2026/12/nsa-advises-immediate-transition-to-quantum-safe-crypto-what-you-should-know/">NSA advises immediate transition to quantum-safe crypto. What ...</a></li>
-<li><a href="https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4615285/nsa-announces-post-quantum-cryptography-measures-to-safeguard-national-security/">NSA Announces Post-Quantum Cryptography Measures to Safeguard ...</a></li>
+<li><a href="https://www.newscientist.com/article/2602229-what-is-post-quantum-cryptography-and-why-does-it-matter/">What is post - quantum cryptography and why does it... | New Scientist</a></li>
+<li><a href="https://news.ycombinator.com/item?id=50730738">NSA advises immediate transition to post - quantum cryptography</a></li>
+<li><a href="https://cellcog.ai/blog/post-quantum-joint-statement/">Anthropic, OpenAI, Google Urge Fast Post - Quantum Move | CellCog</a></li>
+<li><a href="https://tsapps.nist.gov/publication/get_pdf.cfm?pub_id=936706">Post-quantum cryptography and the quantum future of cybersecurity</a></li>
+<li><a href="https://blog.checkpoint.com/innovation/quantum-safe-cyber-security-current-capabilities-and-the-road-ahead/">Quantum-Safe Cybersecurity with Check Point</a></li>
+<li><a href="https://arxiv.org/html/2603.28728v1">Study of Post Quantum status of Widely Used Protocols</a></li>
 
 </ul>
 </details>
 
-**Tags**: `#Cybersecurity`, `#Post-Quantum Cryptography`, `#Tailscale`, `#NSA`, `#Quantum Computing`
+**Tags**: `#cybersecurity`, `#post-quantum cryptography`, `#Tailscale`, `#technology`, `#privacy`
 
 ---
 
 <a id="item-tech-news-7"></a>
-### [MiniMax-M4: A Breakthrough in Multimodal AI Models](https://github.com/MiniMax-AI/MiniMax-M4) ⭐️ 7.0/10
+### [Chrome&\#x27;s Security Update: HTTPS Certificates Change](https://blog.google/security/keeping-https-connections-safe-in-chrome/) ⭐️ 7.0/10
 
-MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts \(MoE\) model, has shown remarkable performance on Huawei&\#x27;s 950DT chip, offering 3 times the throughput of NVIDIA&\#x27;s GB300, highlighting its compute efficiency and cost-effectiveness.
+Starting March 15, 2027, Chrome will no longer trust ECDSA P-256 keys for website certificates, affecting sites that use these keys. Websites must obtain new certificates from a CA not using ECDSA P-256 to remain secure on Chrome.
 
-hackernews · cmrdporcupine · Dec 3, 15:52 · [Discussion](https://news.ycombinator.com/item?id=50747624)
+hackernews · arwt · Dec 4, 05:16 · [Discussion](https://news.ycombinator.com/item?id=50756729)
 
-**「Understanding MiniMax-M4」** MiniMax-M4 is a cutting-edge AI model developed by MiniMax-AI. It is an open-weight, natively multimodal Mixture-of-Experts \(MoE\) model, which means it can process and integrate information from multiple sources, such as text, images, and sound. This model is notable for its high compute efficiency, which is crucial for its performance on Huawei&\#x27;s 950DT chip. The MiniMax-M4 model has a total of 2.74 trillion parameters and a context window of 1 million tokens, allowing it to handle complex tasks. It achieves impressive results, delivering 3 times the throughput of NVIDIA&\#x27;s GB300 on the same hardware, showcasing its cost efficiency. The model&\#x27;s design focuses on deep model-system co-design and hardware-aware model training, pushing the limits of compute efficiency. This development is significant in the field of AI, particularly for those interested in the intersection of AI and hardware optimization.
+**「Understanding Chrome&\#x27;s Security Update」** Chrome, a widely used web browser, is enhancing its security measures by planning to stop trusting ECDSA P-256 keys for Certification Authority \(CA\) certificates. This change affects websites that rely on these certificates for secure HTTPS connections. As of March 15, 2027, Chrome will no longer trust certificates issued using ECDSA P-256 keys, prompting websites to obtain new certificates from CAs that do not use this key type. This move is part of Chrome&\#x27;s ongoing efforts to advance post-quantum cryptography and ensure user safety. The update also involves supporting Merkle Tree Certificates \(MTCs\) and hybrid ML-KEM key agreement \(X25519MLKEM768\) for enhanced security.
 
-**「Impact on Ordinary Life」** The MiniMax-M4 model&\#x27;s impressive compute efficiency and performance on Huawei&\#x27;s 950DT chip could lead to more cost-effective AI applications. This means that AI services and tools, which were previously too expensive for small businesses or individual users, might now become more accessible. For example, a small business could use AI for customer service or data analysis without breaking the bank. However, it&\#x27;s important to note that while the model is efficient, its real-world application and community reception are still mixed, so there may be limitations or challenges to consider.
+**「Impact on Everyday Life」** This change in Chrome&\#x27;s security measures means that websites will need to update their certificates to maintain secure HTTPS connections. For users, this could lead to more frequent security warnings when visiting sites with outdated certificates. It highlights the importance of keeping online services updated to protect user data and privacy.
 
 <details><summary>References</summary>
 <ul>
-<li><a href="https://www.minimax.io/blog/m4">MiniMax M 4 : The Intelligence Frontier Under Compute Constraints...</a></li>
-<li><a href="https://github.com/MiniMax-AI/MiniMax-M4/blob/main/docs/MiniMax_M4_Technical_Report.pdf">MiniMax - M 4 /docs/ MiniMax _ M 4 _ Technical _Report.pdf at main...</a></li>
-<li><a href="https://openrouter.ai/minimax/minimax-m4">MiniMax M 4 - API Pricing &amp; Providers | OpenRouter</a></li>
-<li><a href="https://www.minimax.io/blog/m4">MiniMax M4: The Intelligence Frontier Under Compute ...</a></li>
-<li><a href="https://aimarketcap.ru/news/minimax-m4/">MiniMax M 4 : модель на 2,74T параметров... | Aimarketcap.Ru</a></li>
+<li><a href="https://www.comss.ru/page.php?id=23235">Chrome с 15 марта 2027 года перестанет доверять...</a></li>
+<li><a href="https://habr.com/ru/articles/1115778/">Let&#x27;s Encrypt в начале 2027 года планирует выдавать... / Хабр</a></li>
+<li><a href="https://mainspy.ru/generator-ssh-klyuchej">Генератор SSH-ключей онлайн — Ed25519, RSA и ECDSA</a></li>
+<li><a href="https://blog.google/security/keeping-https-connections-safe-in-chrome/">Keeping HTTPS Connections Safe in Chrome</a></li>
+<li><a href="https://news.ycombinator.com/item?id=50756729">Keeping HTTPS Connections Safe in Chrome | Hacker News</a></li>
 
 </ul>
 </details>
 
-**Tags**: `#AI Model`, `#Multimodal`, `#Mixture-of-Experts`, `#Compute Efficiency`, `#Huawei 950DT`, `#NVIDIA GB300`
+**Tags**: `#Chrome`, `#HTTPS`, `#Security`, `#Cybersecurity`, `#Technology`
+
+---
+
+<a id="item-tech-news-8"></a>
+### [From Tech Giant to AI Builder: A Product Design Engineer&\#x27;s Journey](https://drawsolve.com/blog/building-with-ai) ⭐️ 7.0/10
+
+A product design engineer shares his journey from a stable tech job to building AI-driven software, revealing the unexpected challenges and rewarding experiences of this new path.
+
+hackernews · James\_Stryker\_D · Dec 4, 00:55 · [Discussion](https://news.ycombinator.com/item?id=50754860)
+
+**「Transition to AI-Driven Software Development」** The transition from traditional software development to AI-driven software development is a significant shift in the tech industry. It involves leveraging artificial intelligence to automate certain tasks and enhance the efficiency of software development processes. This shift is marked by the use of AI agents, which can assist in coding and problem-solving, but also requires developers to adapt their skills and approaches. The journey from a seasoned software developer to an AI engineer is not just about learning new tools and technologies but also about understanding how to work effectively with AI agents and integrating them into the development process.
+
+**「The Real-World Impact of AI-Driven Development」** The transition to AI-driven software development, as experienced by James Stryker, reveals a shift in the role of engineers. Instead of focusing on repetitive tasks, engineers are now faced with the challenge of making critical decisions and managing complex trade-offs. This shift requires a new skill set, emphasizing the importance of understanding what to calculate rather than how to calculate it. AI, while powerful, is a tool that requires human direction and oversight, highlighting the evolving nature of engineering roles and the increasing need for a balance between human creativity and AI efficiency.
+
+<details><summary>References</summary>
+<ul>
+<li><a href="https://www.novelvista.com/blogs/ai-and-ml/software-developer-to-ai-engineer">From Software Developer to AI Engineer: A Practical Career ...</a></li>
+<li><a href="https://www.linkedin.com/pulse/software-engineer-ai-12-month-transition-roadmap-5yiyc/">Software Engineer to AI Engineer: 12-Month Roadmap - LinkedIn</a></li>
+<li><a href="https://medium.com/fonzi-ai/how-to-transition-from-software-developer-to-ai-engineer-in-2025-4d907667b32a">How to Transition from Software Developer to AI Engineer in ...</a></li>
+<li><a href="https://www.intuit.com/blog/innovative-thinking/ai-impact-engineering-jobs/">The Impact of AI on Engineering Jobs - Intuit Blog</a></li>
+<li><a href="https://www.cnn.com/2026/04/08/tech/ai-software-developer-jobs">The demise of software engineering jobs has been greatly ...</a></li>
+<li><a href="https://humanizeai.com/blog/ai-impact-on-software-developer-jobs-2026/">AI Impact on Software Developer Jobs in 2026 | Data &amp; Outlook</a></li>
+
+</ul>
+</details>
+
+**Tags**: `#AI Development`, `#Personal Journey`, `#Technology`, `#Software Engineering`
 
 ---
 
 ## Research &amp; Ideas
 
 <a id="item-research-news-1"></a>
-### [Pixels &amp; Parcels – Managing New Mexico’s Water with Landsat](https://science.nasa.gov/earth/pixels-parcels-managing-new-mexicos-water-with-landsat/) ⭐️ 8.0/10
+### [Nancy Grace Roman Space Telescope Observes Jupiter-like Worlds](https://www.nature.com/articles/s41550-026-03043-w) ⭐️ 8.0/10
 
-New Mexico&\#x27;s state engineers, in collaboration with NASA, have developed a tool using Landsat satellite data to monitor water usage, significantly reducing the time needed for water management decisions and aiding in agriculture and wildfire risk reduction.
+The Nancy Grace Roman space telescope is set to observe Jupiter-like worlds in other solar systems, a groundbreaking step in astronomy that could lead to the discovery of alien Earths.
 
-rss · NASA 最新消息 · Dec 3, 19:27
+rss · Nature Astronomy · Dec 4, 00:00
 
-**「Understanding Landsat Satellite Data in Water Management」** Landsat, a project by NASA, has been instrumental in environmental monitoring and research. It provides a wealth of satellite imagery that can be used for various applications, including water management. In New Mexico, a state known for its arid climate, the Office of the State Engineer has partnered with NASA to utilize this satellite data. This collaboration has led to the development of the Water ET Reporting Tool, which allows water managers to analyze water usage on any piece of land, month by month, dating back to the 1980s. This tool significantly reduces the time required for water usage analysis, aiding in the protection of agriculture and the reduction of wildfire risks. The use of Landsat satellite data in this manner is a prime example of how advanced technology can be harnessed to address critical environmental issues.
-
-**「Impact on Everyday Life」** The Water ET Reporting Tool developed by New Mexico&\#x27;s Office of the State Engineer and NASA using Landsat satellite data offers a significant impact on everyday life. By providing detailed water usage data, the tool helps in making informed decisions about water allocation, especially in agriculture and wildfire risk reduction. This is particularly crucial in regions like New Mexico, where water scarcity is a major concern. The tool&\#x27;s ability to track water usage over decades aids in long-term planning and conservation efforts, ensuring that every drop of water is used efficiently.
+**「Understanding the Nancy Grace Roman Space Telescope&\#x27;s Coronagraph Instrument」** The Nancy Grace Roman Space Telescope, a cutting-edge tool in astronomy, is designed to observe Jupiter-like worlds in other solar systems. A key feature of this telescope is its Coronagraph Instrument. This instrument is a sophisticated system that includes masks, prisms, detectors, and self-flexing mirrors. Its primary function is to block out the intense glare from distant stars, allowing for a clear image of the planets orbiting them. This technology is crucial for the telescope&\#x27;s mission, as it enables direct observation of these distant worlds. The Roman Coronagraph Instrument is not just a tool for observing Jupiter-like planets; it is also a testbed for new technologies in space-based planet hunting. These advancements have the potential to revolutionize our understanding of exoplanets and the search for alien Earths.
 
 <details><summary>References</summary>
 <ul>
-<li><a href="https://landsat.gsfc.nasa.gov/">landsat .gsfc.nasa.gov</a></li>
-<li><a href="https://gisgeography.com/free-satellite-imagery-data-list/">15 Free Satellite Imagery Data Sources - GIS Geography</a></li>
-<li><a href="https://nasayournameinlandsat.com/">Your Name in Landsat — NASA Landsat name generator</a></li>
-<li><a href="https://en.wikipedia.org/wiki/Water_resources_management_in_Mexico">Water resources management in Mexico - Wikipedia</a></li>
-<li><a href="https://www.youtube.com/watch?v=xjvDN2mTvEc">Pixels &amp; Parcels - Managing New Mexico &#x27;s Water with... - YouTube</a></li>
-<li><a href="https://www.usatoday.com/story/news/2017/04/13/officials-roll-out-good-news-new-mexico-water-front/100446922/">Officials roll out good news on New Mexico water front</a></li>
+<li><a href="https://science.nasa.gov/mission/roman-space-telescope/coronagraph/">Coronagraph - NASA Science</a></li>
+<li><a href="https://www.jpl.nasa.gov/missions/the-roman-coronagraph-instrument/">The Roman Coronagraph Instrument - NASA Jet Propulsion ...</a></li>
+<li><a href="https://science.nasa.gov/blogs/roman/2026/09/15/nasa-activates-romans-primary-instrument-checks-out-coronagraph/">NASA Activates Roman’s Primary Instrument, Checks Out ...</a></li>
 
 </ul>
 </details>
 
-**Tags**: `#Environmental Science`, `#Technology`, `#Water Management`, `#Landsat Satellite`, `#Agriculture`
+**Tags**: `#Astronomy`, `#Space Exploration`, `#Exoplanets`, `#Technology`, `#Science`
 
 ---
 
 <a id="item-research-news-2"></a>
-### [Hot Jupiters Formed by Galactic Perturbations](https://www.nature.com/articles/s41550-026-03012-3) ⭐️ 8.0/10
+### [First-order Polarization Process Offers New Material Science Insight](https://www.nature.com/articles/s41467-026-79545-y) ⭐️ 8.0/10
 
-A study reveals that wide binary stars perturbed by the galactic tidal field are a significant source of hot Jupiters, contributing to a better understanding of their formation and evolution.
+A new first-order polarization process in non-polar CaTiO3 has been discovered, offering an alternative to antiferroelectricity and potentially opening new avenues in technology.
 
-rss · Nature Astronomy · Dec 3, 00:00
+rss · Nature Communications · Dec 4, 00:00
 
-**「Understanding Hot Jupiters」** Hot Jupiters are massive planets that orbit very close to their stars, completing an orbit in less than 10 days. This close proximity causes them to be extremely hot. The study by Alvarado-Montes suggests that these planets are formed through a process involving wide binary stars, which are systems with two stars that are far apart from each other. These binary stars are perturbed by the galactic tidal field, leading to the formation of hot Jupiters. This finding offers a new perspective on how planetary systems evolve over billions of years.
+**「Understanding the New First-Order Polarization Process」** The study revolves around a material called non-polar CaTiO3. This material has the unique ability to become ferroelectric when subjected to tensile strain. Researchers have been exploring epitaxial thin films of CaTiO3 on differently-oriented NdGaO3 substrates. By using a mix of theoretical and experimental methods, they have discovered a first-order polarization process in CaTiO3. This process is significant because it can create double-hysteresis loops, similar to those found in antiferroelectrics, which are rare. This finding could potentially offer a new pathway to achieve similar practical applications.
 
-**「Impact on Ordinary Life」** This study&\#x27;s findings could lead to a better understanding of how planetary systems evolve over time. It raises the intriguing question: Could similar forces at work in our own galaxy influence the development of planets in our solar system, potentially affecting the search for life beyond Earth?
+**「Impact on Ordinary Life」** This groundbreaking research on a new first-order polarization process in non-polar CaTiO3 could revolutionize technology. By offering an alternative to antiferroelectricity, this discovery could lead to the development of new materials with improved hysteresis and functional responses. Imagine a future where devices are more efficient and reliable due to advancements in material science.
 
 <details><summary>References</summary>
 <ul>
-<li><a href="https://en.wikipedia.org/wiki/Hot_Jupiter">Hot Jupiter - Wikipedia</a></li>
-<li><a href="https://arxiv.org/html/2510.13527">Investigating the Formation of Planets Interior to in situ Hot Jupiters</a></li>
-<li><a href="https://www.researchgate.net/publication/389908273_Formation_of_Ultra-short-period_Planets_in_Hot_Jupiter_Systems_Application_to_WASP-47">(PDF) Formation of Ultra-short-period Planets in Hot Jupiter Systems...</a></li>
-<li><a href="https://en.wikipedia.org/wiki/Galactic_tide">Galactic tide - Wikipedia</a></li>
-<li><a href="https://www.researchgate.net/publication/271525197_Galactic_planar_tides_on_the_comets_of_Oort_Cloud_and_analogs_in_different_reference_systems_I">(PDF) Galactic planar tides on the comets of Oort Cloud and analogs...</a></li>
-<li><a href="https://arxiv.org/pdf/1212.4150">Exoplanets Beyond the Solar Neighbourhood: Galactic Tidal</a></li>
+<li><a href="https://arxiv.org/abs/2603.27590">[2603.27590] First-order polarization process as an ...</a></li>
+<li><a href="https://arxiv.org/html/2603.27590v1">First-order polarization process as an alternative to ...</a></li>
+<li><a href="https://www.nature.com/articles/s41467-026-79545-y_reference.pdf">First-order polarization process as an alternative to ...</a></li>
+<li><a href="https://arxiv.org/html/2603.27590v1">First-order polarization process as an alternative to ...</a></li>
+<li><a href="https://arxiv.org/pdf/2603.27590">First-order polarization process as an alternative to ...</a></li>
+<li><a href="https://www.researchgate.net/publication/403308491_First-order_polarization_process_as_an_alternative_to_antiferroelectricity">First-order polarization process as an alternative to ...</a></li>
 
 </ul>
 </details>
 
-**Tags**: `#Astronomy`, `#Planetary Science`, `#Hot Jupiters`, `#Galactic Dynamics`, `#Exoplanets`
-
----
-
-## World News
-
-<a id="item-world-news-1"></a>
-### [China&\#x27;s New Rules on Human-Robot Relationships](https://www.bbc.co.uk/news/articles/ckpdwyxg0nn7o?at_medium=RSS&amp;at_campaign=rss) ⭐️ 8.0/10
-
-China is introducing new regulations to prevent excessive emotional bonding with humanoid robots, emphasizing the need for ethical standards in the growing robot industry.
-
-rss · BBC 国际新闻 · Dec 3, 18:53
-
-**「Understanding China&\#x27;s Proposal to Regulate Human-Robot Relationships」** China, the world&\#x27;s largest producer of humanoid robots, is introducing new rules to manage the relationships between humans and these machines. These regulations aim to prevent excessive emotional companionship and ensure ethical standards in the humanoid robot industry. The Ministry of Industry and Information Technology \(MIIT\) highlights the need for such standards due to the lack of a unified set of ethical guidelines. This move comes in response to the growing concern that humanoid robots, which are increasingly being used in daily life for tasks like elderly care and childminding, might distort human-robot emotional bonds. The proposed regulations include requiring humanoid robots to remind users of their non-human nature, obtaining user consent for physical contact, and providing a &\#x27;one-click&\#x27; deactivation function to prevent emotional dependence. These rules are part of a broader effort by China to regulate AI relationships, which includes restrictions on AI companionship apps and virtual intimate relationships.
-
-**「Impact on Daily Life」** The proposed regulations in China could lead to a more balanced integration of humanoid robots into society. This means that robots could be better suited for assisting with tasks like elderly care, medical needs, and childminding, without causing emotional dependence. For young readers, it raises the question of how we can ensure that technology enhances our lives without creating new forms of dependency or ethical dilemmas.
-
-<details><summary>References</summary>
-<ul>
-<li><a href="https://www.theguardian.com/world/2026/feb/18/china-dancing-humanoid-robots-festival-show">China ’s dancing robots : how worried should we be? | The Guardian</a></li>
-<li><a href="https://www.globaltimes.cn/page/202612/1375548.shtml">China &#x27;s core AI industry exceeds 1.2 trillion yuan, as... - Global Times</a></li>
-<li><a href="https://www.stats.gov.cn/english/">National Bureau of Statistics of China</a></li>
-<li><a href="https://www.bbc.com/news/articles/ckpdwyxg0nn7o">China seeks to regulate relationships between humans and robots</a></li>
-
-</ul>
-</details>
-
-**Tags**: `#Technology Ethics`, `#AI Relationships`, `#Humanoid Robots`, `#China`, `#Ethical Standards`
+**Tags**: `#Material Science`, `#Technology`, `#Innovation`, `#First-order Polarization`, `#CaTiO3`
 
 ---
