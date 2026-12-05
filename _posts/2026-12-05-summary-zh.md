@@ -5,38 +5,39 @@ date: 2026-12-05
 lang: zh
 ---
 
-> 从 4739 条内容中筛选出 19 条重要资讯。
+> 从 4143 条内容中筛选出 20 条重要资讯。
 
 ---
 
 **生活与社会**
 1. [英国政府支持将性教育扩展至 18 岁的提案](#item-life-news-1) ⭐️ 8.0/10
-2. [英国托尔莱斯亨骑士的圣索弗罗尼地下墓穴：历史与灵性的交汇](#item-life-news-2) ⭐️ 7.0/10
-3. [蝙蝠样本揭示新病毒线索](#item-life-news-3) ⭐️ 7.0/10
-4. [英国首相认真对待 AI：Kanishka Narayan 如何说服 Andy Burnham](#item-life-news-4) ⭐️ 7.0/10
+2. [英国托尔莱斯亨骑士的圣索弗罗尼地下墓穴：宗教与个人故事的交汇](#item-life-news-2) ⭐️ 7.0/10
+3. [英国首相认真对待 AI：Kanishka Narayan 如何说服 Andy Burnham](#item-life-news-3) ⭐️ 7.0/10
+4. [育儿建议冲突，新手父母焦虑](#item-life-news-4) ⭐️ 6.0/10
 
 **文化与热议**
-1. [澳大利亚少年打破 58 年 U20 200 米纪录](#item-culture-news-1) ⭐️ 8.0/10
-2. [2026 年最佳犯罪与惊悚小说盘点](#item-culture-news-2) ⭐️ 8.0/10
-3. [利物浦说唱歌手 EsDeeKid 在音乐界崭露头角](#item-culture-news-3) ⭐️ 8.0/10
-4. [2026 年五本最佳体育书籍](#item-culture-news-4) ⭐️ 8.0/10
-5. [Solana 的 YoruPop 音乐风格：融合尼日利亚流行音乐和 80 年代电子音乐的突破性趋势](#item-culture-news-5) ⭐️ 8.0/10
-
-**财经新闻**
-1. [欧洲央行副行长探讨欧元区 AI 机遇](#item-finance-news-1) ⭐️ 8.0/10
+1. [纪录片《Concrete Land》荣获 IDA 纪录片大奖](#item-culture-news-1) ⭐️ 8.0/10
+2. [2026 IDA 纪录片奖揭晓：《混凝土之地》获最佳长篇纪录片](#item-culture-news-2) ⭐️ 8.0/10
+3. [2026 年最佳书籍盘点](#item-culture-news-3) ⭐️ 8.0/10
+4. [利物浦说唱歌手 EsDeeKid 在 OVO Arena Wembley 的精彩表演巩固了他的地下说唱界偶像地位](#item-culture-news-4) ⭐️ 8.0/10
+5. [互动动画电影《Replica》首曝预告片](#item-culture-news-5) ⭐️ 8.0/10
 
 **AI 与有趣工具**
-1. [Google Research 推出新型 AI 训练方法：无需标注理由的推理模型训练](#item-tech-news-1) ⭐️ 8.0/10
+1. [Google Research 推出新型 AI 推理模型训练方法](#item-tech-news-1) ⭐️ 8.0/10
 2. [AI 重发现 NSA 自 2015 年以来就知道的加密攻击？](#item-tech-news-2) ⭐️ 8.0/10
-3. [OpenAI Dot 自主发现代码更新，引发 AI 主动解决问题的讨论](#item-tech-news-3) ⭐️ 8.0/10
-4. [开源体积捕捉技术：用 Raspberry Pi 轻松捕捉 4D 人体表演数据](#item-tech-news-4) ⭐️ 8.0/10
-5. [AI 实验室共享预训练损失数据以协调 AI 模型能力](#item-tech-news-5) ⭐️ 8.0/10
-6. [AI 如何从内部颠覆制药行业](#item-tech-news-6) ⭐️ 8.0/10
-7. [台积电在亚利桑那州奠基第五座芯片制造厂](#item-tech-news-7) ⭐️ 8.0/10
-8. [空气呼吸引擎竞速，争夺地球最低轨道](#item-tech-news-8) ⭐️ 8.0/10
+3. [BetterSPICE：免费开源的电路仿真利器](#item-tech-news-3) ⭐️ 8.0/10
+4. [TSMC 在亚利桑那州奠基第五个芯片制造工厂](#item-tech-news-4) ⭐️ 8.0/10
+5. [TikTok 算法推送给青少年虚假青少年账户的“追求完美外貌”和自残视频](#item-tech-news-5) ⭐️ 7.0/10
+6. [太空竞赛：呼吸空气的卫星与 AI 药物产业的变革](#item-tech-news-6) ⭐️ 7.0/10
+7. [CleanYourTV：Android TV 和 Google TV 去广告和去冗余工具](#item-tech-news-7) ⭐️ 7.0/10
+8. [OpenAI Dot 意外发现，AI 主动监控潜力巨大](#item-tech-news-8) ⭐️ 7.0/10
 
 **研究与新知**
-1. [火星探测车上的小相机：从下降相机到科研利器](#item-research-news-1) ⭐️ 8.0/10
+1. [如何评估在线来源：横向阅读法](#item-research-news-1) ⭐️ 8.0/10
+2. [基于超表面增强的偏振激光雷达实现多维感知](#item-research-news-2) ⭐️ 8.0/10
+
+**全球动态**
+1. [AI 失控风险引关注，Anthropic 投资者警告或面临灭绝](#item-world-news-1) ⭐️ 8.0/10
 
 ---
 
@@ -49,102 +50,71 @@ lang: zh
 
 rss · BBC 教育 · 12月4日 17:30
 
-**「背景信息」** 在英国，政府支持了一项将性教育强制扩展到 18 岁的提案。这项提案旨在确保年轻人能够识别有害行为并建立健康的关系。目前，关系教育对所有小学生是强制性的，而性教育对所有中学生也是强制性的，这意味着在 16 岁时，提供这种教育的义务基本上就结束了。然而，进一步教育学院和第六形式目前并不需要提供这种教育，这是政府希望改变的情况。
+**「背景信息」** 英国政府支持了一项提议的法律，将强制性的性教育扩展到 18 岁。这项法律旨在确保年轻人能够识别有害行为并建立健康的关系。目前，关系教育和性教育在小学和中学是强制性的，但在进一步教育阶段并非如此。政府支持这项法律，并得到了一个由幸存者领导的运动组织的支持，这增加了该问题的可信度和相关性。
 
-**「影响」** 这项提议将使年轻人能够更早地学习如何识别有害行为并建立健康的关系，这对于他们未来的社交和情感生活至关重要。它可能会促使教育机构更加重视性教育课程的质量，确保学生获得准确、全面的信息。
+**「影响」** 这项法案的通过将有助于年轻人更好地理解性、同意和关系，从而在社交媒体等平台上避免接触物化女性和女孩的内容以及被算法放大的仇视内容。对于普通生活而言，这意味着家长和教育者需要更加关注青少年在社交媒体上的行为，并引导他们建立健康的网络使用习惯。
 
 <details><summary>参考链接</summary>
 <ul>
-<li><a href="https://www.brook.org.uk/blog/the-fight-for-inclusive-sex-education-in-the-uk/">The Fight for Inclusive Sex Education in the UK - Brook</a></li>
-<li><a href="https://www.freetest.me/blog/history-of-sex-ed">Sex Education in the UK • Freetest.me</a></li>
-<li><a href="https://www.historytoday.com/archive/sex-education-britain-1870-1995">Sex Education in Britain 1870-1995 - History Today</a></li>
-<li><a href="https://en.wikipedia.org/wiki/LGBTQ_sex_education">LGBTQ sex education - Wikipedia</a></li>
-<li><a href="https://aibm.org/commentary/gen-zs-romance-gap-why-nearly-half-of-young-men-arent-dating/">Nearly Half of Young Men Aren&#x27;t Dating: Gen Z&#x27; s Romance Gap...</a></li>
-<li><a href="https://boldscience.org/early-romantic-relationships-offer-many-opportunities-for-learning/">“Early romantic relationships offer many opportunities for learning”...</a></li>
-<li><a href="https://en.wikipedia.org/wiki/Sex_education">Sex education - Wikipedia</a></li>
-<li><a href="https://www.bbc.com/news/articles/cmy86y3leljgo">Government backs proposed law extending compulsory sex ...</a></li>
-<li><a href="https://www.bbc.com/news/articles/cqgkl38j1r76o">Reality TV&#x27;s Georgia Harrison backs extending sex education to 18</a></li>
+<li><a href="https://www.birmingham.ac.uk/research/perspective/sex-education-and-human-rights">Let&#x27;s Talk about Sex Education and Human Rights - University of...</a></li>
+<li><a href="https://warwick.ac.uk/news/expertcomment/compulsory_sex_education/">Compulsory sex education in schools &quot;crystallises contemporary...&quot;</a></li>
+<li><a href="https://petition.parliament.uk/archived/petitions/326632">Make LGBTQ+/BAME history (and relevant sex education )... - Petitions</a></li>
+<li><a href="https://impact.com/">impact .com - The All-in-One Partnership Management Platform</a></li>
+<li><a href="https://www.merriam-webster.com/dictionary/impact">IMPACT Definition &amp; Meaning - Merriam-Webster</a></li>
+<li><a href="https://dictionary.cambridge.org/dictionary/english/impact">IMPACT | English meaning - Cambridge Dictionary</a></li>
 
 </ul>
 </details>
 
-**标签**: `#sex education`, `#youth policy`, `#education reform`, `#relationships education`, `#public health`
+**标签**: `#sex education`, `#government policy`, `#youth`, `#education reform`, `#healthy relationships`
 
 ---
 
 <a id="item-life-news-2"></a>
-### [英国托尔莱斯亨骑士的圣索弗罗尼地下墓穴：历史与灵性的交汇](https://www.atlasobscura.com/places/crypt-of-st-sophrony) ⭐️ 7.0/10
+### [英国托尔莱斯亨骑士的圣索弗罗尼地下墓穴：宗教与个人故事的交汇](https://www.atlasobscura.com/places/crypt-of-st-sophrony) ⭐️ 7.0/10
 
-英国托尔莱斯亨骑士的圣索弗罗尼地下墓穴，不仅是历史和灵性的重要地点，还提供了与圣索弗罗尼及其修道院深厚传统的个人联系。
+英国托尔莱斯亨骑士的圣索弗罗尼地下墓穴，不仅是宗教圣地，也是个人故事的宝库，为年轻读者提供了了解东正教修士生活的独特视角。
 
 rss · Atlas Obscura 新奇世界 · 12月4日 21:00
 
-**「背景信息」** 位于英格兰托尔莱斯亨特骑士的圣索弗罗尼地下墓穴是一个具有历史和精神意义的地方，它融合了宗教传统和个人故事。圣索弗罗尼长老（现被尊为圣徒）萨哈罗夫在 20 世纪 50 年代在埃塞克斯创立了圣约翰大教堂修道院，这是英国最古老的东正教修道院社区。这个修道院因其僧侣和修女共同居住在院地上而显得尤为罕见，并且对游客开放。修道院的宗教生活以每日长时间的耶稣祈祷为中心，其原始教堂内有一座由著名圣像画家列昂尼德·乌斯宾斯基和格里高利·克鲁格创作的圣像屏风，而修道院地面上的一些圣像面孔则是由圣徒本人绘制的，因为他在成为阿索斯山修道院修士之前是一名受过训练的画家。当地当局告诉社区，在院地上埋葬成员的唯一合法方式是建造地下墓穴时，索弗罗尼表示他不会死，直到它准备好。当被告知它将在 1993 年 7 月 12 日完工时，他回答说“我会准备好了”。索弗罗尼在 7 月 11 日去世，7 月 14 日被埋葬在那里。他的精神洞察力，以及他亲密门徒母亲伊丽莎白不久后的去世——他曾预言她会跟随他——是为什么这个地下墓穴对东正教朝圣者具有如此重要性的原因之一。2019 年由普世牧首公会议封圣后，它实际上成为了一位认可圣徒的陵墓。这个地下墓穴值得参观的地方与其说是作为一个物理空间，不如说是由于认识索弗罗尼的修女，如特克拉修女，她们亲自引导游客下去，讲述他的生平：他作为儿童的神秘体验，他在莫斯科的画家训练，他在阿索斯山圣西里尔大教堂下的形成，以及通过法国到英国的迁移。据说，朝圣者中，在地下墓穴进行沉默的个人祈祷特别有力，是参观修道院时必须做的。
+**「背景信息」** 圣索弗罗尼地下墓穴位于英格兰托尔莱斯亨骑士，是圣索弗罗尼·萨哈罗夫长老（现已被封为圣徒）于 20 世纪 50 年代创立的圣约翰大教堂修道院的所在地。这是英国最古老的东正教修道院社区，因其僧侣和修女共同居住在院地上而显得尤为罕见。修道院的宗教生活以每日长时间的耶稣祈祷为中心，其原始教堂内有一座由著名圣像画家列昂尼德·乌斯宾斯基和格里高利·克鲁格创作的圣像屏风。圣索弗罗尼本人也是一位受过训练的画家，他在雅典修道院的僧侣生活中亲自绘制了一些修道院地面的圣像。
 
-**「影响」** 对于普通人的生活，圣索弗罗尼地下墓穴的故事提醒我们，历史和宗教传统不仅仅是过去的事件，它们与我们的个人故事和精神体验紧密相连。这个墓穴不仅是圣索弗罗尼的安息之地，也是他生平和精神教导的见证。对于对文化和宗教历史感兴趣的年轻读者来说，这里提供了一个深入了解和反思的机会，思考如何将历史人物的精神遗产融入现代生活中。
+**「影响」** 对于普通读者来说，参观圣索弗罗尼地下墓穴不仅是一次对宗教遗产的探索，更是一次深入了解东正教修士生活的机会。通过了解圣索弗罗尼的生平和他与门徒们的神秘体验，读者可以更深刻地理解文化传统和精神旅程。这种个人化的故事讲述方式，为年轻读者提供了一个独特的视角，去思考宗教在个人生活中的意义。
 
 <details><summary>参考链接</summary>
 <ul>
-<li><a href="https://en.wikipedia.org/wiki/Silouan_the_Athonite">Silouan the Athonite - Wikipedia</a></li>
-<li><a href="https://www.theeasternchurch.com/saints/saint-silouan-the-athonite">Saint Silouan the Athonite: Complete Biography of the Peasant ...</a></li>
-<li><a href="https://obitel-minsk.org/en/saint-silouan-the-athonite">The Life of Elder Silouan the Athonite - obitel-minsk.org Saint Silouan the Athonite: Life, Teaching, and Prayers St. Silouan of Mount Athos - American Carpatho-Russian ... Saint Silouan the Athonite Saint Silouan the Athonite: Life &amp; Teachings | Mercy Fold</a></li>
-<li><a href="https://www.patrickcomerford.com/2019/10/saint-sophrony-new-saint-from-mount.html">COMERFORD WAY: Patrick Comerford: Saint Sophrony : a new saint ...</a></li>
-<li><a href="https://obitel-minsk.org/en/become-poets-of-the-soul-st-sophrony-sakharov-on-great-lent">Saint Sophrony the Athonite on Lent and the Vision of the God-Man</a></li>
-<li><a href="https://otelders.org/special-moments/how-to-make-your-life-fruitful-voice-of-st-sophrony-july-11/">How to make your life fruitful | Voice of St . Sophrony ( Sakharov ), July...</a></li>
+<li>mount athos | Classically Christian - WordPress.com</li>
+<li>The modern elders of Mount Athos are revered across Eastern Orthodoxy ...</li>
+<li>Saint Silouan the Athonite - orthodox christian faith and life</li>
+<li><a href="https://en.wikipedia.org/wiki/Sophrony_%28Sakharov%29">Sophrony (Sakharov) - Wikipedia</a></li>
+<li><a href="https://www.youtube.com/watch?v=rdyvi5VspF4">I Found England&#x27;s Forgotten Orthodox Saints - YouTube</a></li>
+<li><a href="https://orthodoxartsjournal.org/the-icon-of-a-new-saint-sophrony-the-athonite/6b/">View of St . Sophrony Crypt Interior – Orthodox Arts Journal</a></li>
 
 </ul>
 </details>
 
-**标签**: `#Historical Site`, `#Religious Pilgrimage`, `#Spiritual Experience`, `#Monastic Community`, `#Orthodox Christianity`
+**标签**: `#Religious Heritage`, `#Monastic Life`, `#Spiritual Journey`, `#Orthodox Christianity`, `#Cultural Tradition`
 
 ---
 
 <a id="item-life-news-3"></a>
-### [蝙蝠样本揭示新病毒线索](https://www.npr.org/2026/12/04/nx-s1-6062460/coronavirus-covid-bats-frozen) ⭐️ 7.0/10
-
-研究人员在自然历史博物馆的蝙蝠组织样本中发现了 19 种新的病毒，其中一种与导致 COVID-19 大流行的病毒密切相关，这为预测和预防未来病毒爆发提供了新的线索。
-
-rss · NPR 健康 · 12月4日 10:58
-
-**「蝙蝠组织样本研究的新视角」** 疾病生态学家 Maya Juman 及其团队在《自然通讯》杂志上发表的一项研究中，探索了使用保存的蝙蝠组织样本来检测新病毒的方法，为潜在疾病爆发提供了洞见。Juman 教授与芝加哥菲尔德博物馆合作，研究了来自中非、东南亚和南美洲的众多蝙蝠标本。他们利用机器学习模型，分析了已知携带某些病毒的蝙蝠的特征，如栖息地、食物、迁徙习惯等。研究人员在博物馆的档案中寻找这些蝙蝠样本，并检测其中可能存在的病毒。这项研究揭示了博物馆收藏品在指向我们可能未曾考虑过筛查的世界各地和不同物种方面的有用性。
-
-**「对普通生活的启示」** 这项研究揭示了自然历史博物馆藏品在疾病生态学中的潜力，为预防未来疫情提供了新的思路。它提醒我们，日常生活中的物品也可能蕴含着重要的科学信息，鼓励人们关注和思考周围世界的科学价值。
-
-<details><summary>参考链接</summary>
-<ul>
-<li><a href="https://www.vet.cam.ac.uk/people/maya-juman">Maya Juman | Department of Veterinary Medicine</a></li>
-<li><a href="https://www.zoo.cam.ac.uk/people/maya-juman">Maya Juman | Department of Zoology</a></li>
-<li><a href="https://mayajuman.github.io/research/">Research · Maya Juman Maya JUMAN | PhD Student | University of Cambridge, Cambridge ... Maya Juman - University of Cambridge About Me · Maya Juman Maya M. Juman - Google Scholar</a></li>
-<li><a href="https://www.cfpublic.org/2026-12-04/frozen-bits-of-bats-could-harbor-hints-about-the-next-spillover-virus">Frozen bits of bats could harbor hints about the next ...</a></li>
-<li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12456185/">A field guide for sampling bats (Chiroptera) for eco ...</a></li>
-<li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC7121822/">Virology and Immunology of Bats - PMC</a></li>
-
-</ul>
-</details>
-
-**标签**: `#virus research`, `#disease ecology`, `#bat tissue samples`, `#public health`, `#science`
-
----
-
-<a id="item-life-news-4"></a>
 ### [英国首相认真对待 AI：Kanishka Narayan 如何说服 Andy Burnham](https://www.theguardian.com/technology/2026/dec/04/how-kanishka-narayan-got-andy-burnham-to-take-ai-seriously) ⭐️ 7.0/10
 
 英国 AI 部长 Kanishka Narayan 说服首相 Andy Burnham 认真对待 AI 技术，强调其快速发展对政府的影响。
 
 rss · The Guardian 生活 · 12月4日 18:12
 
-**「背景信息」** AI 安全研究院（AI Safety Institute，简称 AISI）是英国政府支持的一个机构，其使命是减少 AI 快速和意外进步对英国和人类的冲击。该机构成立于 2024 年，是首个专注于公众利益的先进 AI 安全的国家支持组织。AISI 致力于确保高级 AI 的安全、安全和有益，对政府确保 AI 技术的安全性和潜在影响至关重要。
+**「英国政府与人工智能」** 英国是一个由英格兰、苏格兰、威尔士和北爱尔兰组成的议会民主国家。在这个国家中，人工智能（AI）的发展正迅速成为政府关注的焦点。英国政府由三个不同的司法管辖区组成：英格兰和威尔士、苏格兰以及北爱尔兰，每个地区都有自己的政府和议会，负责处理各种地方事务。在这种政治架构下，人工智能技术的发展和应用对政府决策和政策制定产生了重要影响。英国 AI 安全研究所（AISI）的报告指出，AI 技术的进步速度远超预期，这促使英国政府，特别是 AI 部长 Kanishka Narayan，开始认真对待 AI 技术及其对政府可能产生的重塑作用。
 
-**「影响」** AI 技术在政府中的应用正日益受到重视，这可能会对普通人的生活产生深远影响。例如，政府可以利用 AI 提高行政效率，优化公共服务。对于年轻人来说，这意味着他们可能会在未来的工作中遇到更多与 AI 相关的职位，同时也需要关注 AI 技术可能带来的伦理和社会问题。
+**「影响」** AI 技术在政府中的应用正日益受到重视，这可能会对普通人的生活产生深远影响。例如，政府可以利用 AI 来提高公共服务的效率，如医疗、教育和社会福利等领域。这可能会带来更快速、更准确的决策，同时减少人为错误。然而，这也引发了对隐私和数据安全的担忧。对于年轻人来说，了解 AI 在政府中的应用及其潜在影响，将有助于他们为未来的职业和社会做好准备。
 
 <details><summary>参考链接</summary>
 <ul>
-<li><a href="https://www.gov.uk/government/organisations/ai-safety-institute">AI Safety Institute - GOV.UK</a></li>
-<li><a href="https://www.gov.uk/government/publications/ai-safety-institute-overview/introducing-the-ai-safety-institute">Introducing the AI Safety Institute - GOV.UK</a></li>
-<li><a href="https://www.aisi.gov.uk/">The AI Security Institute (AISI)</a></li>
-<li><a href="https://www.theguardian.com/technology/2026/dec/04/king-charles-little-time-to-lose-make-ai-safe-palace">Last-minute scramble to inject more AI policies into... | The Guardian</a></li>
-<li><a href="https://www.frontiersin.org/journals/public-health/articles/10.3389/fpubh.2025.1694996/full">Frontiers | The role of artificial intelligence in the digital transformation...</a></li>
-<li><a href="https://oxfordinsights.com/ai-readiness/government-ai-readiness-index-2025/">Government AI Readiness Index 2025 - Oxford Insights</a></li>
+<li><a href="https://en.wikipedia.org/wiki/United_Kingdom">United Kingdom - Wikipedia</a></li>
+<li><a href="https://www.ikea.com/gb/en/">Affordable Furniture And Home Inspiration - IKEA UK</a></li>
+<li><a href="https://en.m.wikipedia.org/wiki/Potential">Potential - Wikipedia</a></li>
+<li><a href="https://www.merriam-webster.com/dictionary/potential">POTENTIAL Definition &amp; Meaning - Merriam-Webster</a></li>
+<li><a href="https://dictionary.cambridge.org/dictionary/english/potential">POTENTIAL | English meaning - Cambridge Dictionary</a></li>
 
 </ul>
 </details>
@@ -153,207 +123,202 @@ rss · The Guardian 生活 · 12月4日 18:12
 
 ---
 
-## 文化与热议
+<a id="item-life-news-4"></a>
+### [育儿建议冲突，新手父母焦虑](https://www.bbc.co.uk/news/articles/cqx2ex1g7345o?at_medium=RSS&amp;at_campaign=rss) ⭐️ 6.0/10
 
-<a id="item-culture-news-1"></a>
-### [澳大利亚少年打破 58 年 U20 200 米纪录](https://www.theguardian.com/sport/2026/dec/05/australia-sprint-teenager-charlotte-ehioghae-breaks-national-junior-200m-record) ⭐️ 8.0/10
+育儿建议的冲突让新手父母感到焦虑，特别是在亲吻婴儿等看似无害的行为上。
 
-15 岁的澳大利亚短跑新星夏洛特·埃希奥加希在澳大利亚田径全校锦标赛上打破了 58 年前由雷艾伦·博伊尔创下的 U20 200 米全国青少年纪录。
+rss · BBC 教育 · 12月5日 08:42
 
-rss · The Guardian 体育 · 12月5日 03:17
+**「背景信息」** 新生儿疱疹是一种由单纯疱疹病毒引起的婴儿疱疹感染，通常是由于 HSV 从受影响的母亲垂直传播给她的婴儿。亲吻婴儿可能会传播这种病毒，特别是当亲吻者有活动性或正在发展的唇疱疹时。在英国，新生儿疱疹相对罕见，每 10 万新生儿中有 1-2 例受到影响。这种病毒通常是通过亲吻已经感染 HSV 的婴儿传播的。
 
-**「背景信息」** Raelene Boyle 是一位澳大利亚已故的短跑运动员，她在 1951 年 6 月 24 日出生。她在 1968 年至 1982 年期间代表澳大利亚参加了三届奥运会，作为一名短跑运动员，赢得了三枚银牌。她在澳大利亚田径历史上占有重要地位，被国家信托评为 100 位国家活宝之一。她的记录一直保持到 2026 年，当时 15 岁的 Charlotte Ehioghae 在澳大利亚田径所有学校锦标赛中打破了她的 58 岁 U20 200 米记录。
-
-**「影响」** 15 岁的澳大利亚短跑新星夏洛特·埃希奥加希在澳大利亚田径全校锦标赛上打破了 58 年前由雷艾伦·博伊尔创下的 U20 200 米纪录，这一壮举不仅展示了年轻运动员的潜力，也激励了年轻读者追求自己的体育成就。
+**「影响」** 对于普通人的生活，这一现象引发了一个引人深思的问题：在信息爆炸的时代，我们如何辨别和信任育儿信息？新父母在面临各种育儿建议时，需要更加谨慎地筛选信息来源，并学会根据科学依据和自身情况做出决策，而不是盲目跟风。这不仅是育儿问题，也是现代社会信息过载背景下，每个人都需要面对的挑战。
 
 <details><summary>参考链接</summary>
 <ul>
-<li><a href="https://en.wikipedia.org/wiki/Raelene_Boyle">Raelene Boyle - Wikipedia</a></li>
-<li><a href="https://athleticspodium.com/athlete/32793/raelene-boyle">Raelene Boyle (AUS) – medals and results | Athletics Podium</a></li>
-<li><a href="https://www.athletics.com.au/hall-of-fame/raelene-boyle/">Raelene Boyle | Australian Athletics</a></li>
-<li><a href="https://worldathletics.org/athletes/australia/charlotte-ehioghae-15073370">Charlotte EHIOGHAE | Profile | World Athletics</a></li>
-<li><a href="https://www.nine.com.au/sport/athletics/charlotte-ehioghae-news-results-100m-final-australian-junior-championships-2026-20260420-p5zpg5.html">Charlotte Ehioghae news, results: Teen sensation... | Nine.com.au</a></li>
-<li><a href="https://au.news.yahoo.com/aussies-put-athletics-world-on-notice-after-14-year-old-achieves-staggering-50-year-first-222920405.html">Athletics 2026: Aussies put world on notice after 14-year-old achieves...</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Neonatal_herpes">Neonatal herpes - Wikipedia</a></li>
+<li><a href="https://incitefulmed.com/resources/questions/can-kissing-a-baby-cause-neonatal-herpes/">Can Kissing a Baby Cause Neonatal Herpes Infection?</a></li>
+<li><a href="https://www.wwl.nhs.uk/media/.leaflets/60a27e812301f7.63704861.pdf">The herpes virus</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Effect">Effect - Wikipedia</a></li>
+<li><a href="https://www.merriam-webster.com/dictionary/effect">EFFECT Definition &amp; Meaning - Merriam-Webster</a></li>
+<li><a href="https://dictionary.cambridge.org/dictionary/english/effect">EFFECT | English meaning - Cambridge Dictionary</a></li>
 
 </ul>
 </details>
 
-**标签**: `#sports`, `#athletics`, `#record-breaking`, `#youth achievement`, `#Australian sports`
+**标签**: `#Parenting Advice`, `#Health Risks`, `#Parenting Anxiety`, `#Baby Safety`
+
+---
+
+## 文化与热议
+
+<a id="item-culture-news-1"></a>
+### [纪录片《Concrete Land》荣获 IDA 纪录片大奖](https://deadline.com/2026/12/2026-ida-documentary-awards-winners-list-1237241392/) ⭐️ 8.0/10
+
+纪录片《Concrete Land》在 IDA 纪录片大奖中荣获最佳纪录片大奖，这部聚焦于约旦一个即将被驱逐的巴勒斯坦贝都因家庭的影片，展示了纪录片讲述故事的强大影响力。
+
+rss · Deadline 影视 · 12月5日 05:46
+
+**「背景信息」** 国际纪录片协会（IDA）成立于 1982 年，是一个非营利性组织，致力于推广非虚构电影制作人和提高公众对纪录片类型的认识。IDA 纪录片奖是全球最负盛名的纪录片奖项，旨在庆祝年度最佳非虚构电影和节目。今年的 IDA 纪录片奖中，由 Asmahan Bkerat 导演的《Concrete Land》获得了最佳纪录片大奖，这部聚焦于约旦的影片讲述了 Najar 家族在阿曼附近面临驱逐的故事，他们的土地被豪华别墅侵占。该电影还获得了最佳写作和最佳音效设计奖。其他获奖作品包括伊朗的《A Fox Under a Pink Moon》和《Rehearsals for a Revolution》，以及美国的《American Doctor》等。
+
+<details><summary>参考链接</summary>
+<ul>
+<li><a href="https://en.wikipedia.org/wiki/International_Documentary_Association">International Documentary Association - Wikipedia</a></li>
+<li><a href="https://www.documentary.org/awards2024">IDA Documentary Awards 2024 | International Documentary ...</a></li>
+<li><a href="https://www.yahoo.com/entertainment/ida-documentary-awards-shortlists-announced-150000232.html">IDA Documentary Awards Shortlists Announced: ‘Fire Of Love,’ ‘The...</a></li>
+
+</ul>
+</details>
+
+**标签**: `#Documentary Film`, `#IDA Awards`, `#Concrete Land`, `#Social Issues`, `#Cultural Impact`
 
 ---
 
 <a id="item-culture-news-2"></a>
-### [2026 年最佳犯罪与惊悚小说盘点](https://www.theguardian.com/books/2026/dec/04/the-best-and-thrillers-of-2026) ⭐️ 8.0/10
+### [2026 IDA 纪录片奖揭晓：《混凝土之地》获最佳长篇纪录片](https://www.hollywoodreporter.com/movies/movie-news/2026-ida-documentary-awards-winners-list-1236770037/) ⭐️ 8.0/10
 
-2026 年，犯罪与惊悚小说领域涌现出众多引人入胜的作品，这些小说不仅深受年轻读者喜爱，也获得了评论界的高度评价。
+2026 年 IDA 纪录片奖揭晓，纪录片《混凝土之地》荣获最佳长篇纪录片奖，同时《粉红月亮下的狐狸》获得最佳导演奖。
 
-rss · The Guardian 图书 · 12月4日 16:00
+rss · Hollywood Reporter · 12月5日 06:20
 
-**「背景信息」** 2026 年，犯罪和惊悚小说领域涌现了许多引人入胜的作品。这些小说不仅深受年轻读者的喜爱，而且获得了评论界的广泛赞誉。例如，Freida McFadden 凭借其心理惊悚小说系列，如《入侵者》、《亲爱的黛比》和《离婚》（Poisoned Pen Press），再次成为英国最畅销的作家。Caro Claire Burke 的《昨日》（4th Estate）也是一部热门作品，它以一个传统家庭主妇社交媒体影响者为视角，探讨了虚伪、政治和在线虚假现实等话题。Frances Crawford 的获奖处女作《一个非常糟糕的地方》（Bantam）则讲述了一个 12 岁的女孩在 1970 年代的格拉斯哥发现一具年轻女性的尸体，并卷入了成人世界的阴谋的故事。Oana Aristide 的《宇航员！》（Wildfire）则将故事背景设定在齐奥塞斯库统治下的罗马尼亚，讲述了一个 8 岁女孩在一个犯罪不存在的社会中努力寻找真相的故事。
+**「背景」** 国际纪录片协会（IDA）纪录片奖是一项旨在表彰纪录片行业卓越成就的奖项。2026 年的 IDA 纪录片奖表彰了来自不同地区和主题的优秀纪录片，其中包括《混凝土之地》获得最佳长篇纪录片奖，以及《粉红月亮下的狐狸》获得最佳导演奖。这些获奖作品不仅展示了纪录片在文化和社会叙事方面的演变，也反映了它们与年轻观众的共鸣。
 
 <details><summary>参考链接</summary>
 <ul>
-<li><a href="https://en.wikipedia.org/wiki/Yesteryear_%28novel%29">Yesteryear ( novel ) - Wikipedia</a></li>
-<li><a href="https://z-library.ec/book/OLwd5Exl9e/a-bad-bad-place.html?dsource=recommend">A Bad , Bad Place | Frances Crawford | download on Z-Library</a></li>
-<li><a href="https://www.freidamcfadden.com/">Author Freida McFadden | Psychological Thrillers</a></li>
+<li><a href="https://www.documentary.org/blog/idas-2008-ida-documentary-awards-competition-nominees-announced">IDA &#x27;s 2008 IDA Documentary Awards Competition Nominees...</a></li>
+<li><a href="https://www.indiewire.com/awards/industry/minding-the-gap-wins-three-ida-documentary-awards-1202026661/">&#x27;Minding The Gap&#x27; Wins Three IDA Documentary Awards</a></li>
+<li><a href="https://www.yahoo.com/entertainment/ida-documentary-awards-shortlists-announced-150000232.html">IDA Documentary Awards Shortlists Announced: ‘Fire Of Love,’ ‘The...</a></li>
 
 </ul>
 </details>
 
-**标签**: `#crime novels`, `#thriller novels`, `#popular literature`, `#mystery`, `#psychological thrillers`, `#young adult literature`
+**标签**: `#Documentary Awards`, `#Concrete Land`, `#A Fox Under a Pink Moon`, `#Documentary Film`, `#Cultural Impact`, `#Social Issues`
 
 ---
 
 <a id="item-culture-news-3"></a>
-### [利物浦说唱歌手 EsDeeKid 在音乐界崭露头角](https://www.theguardian.com/music/2026/dec/04/esdeekid-review-wembley-arena-london) ⭐️ 8.0/10
+### [2026 年最佳书籍盘点](https://www.theguardian.com/culture/2026/dec/05/the-best-books-of-2026) ⭐️ 8.0/10
 
-利物浦说唱歌手 EsDeeKid 凭借与蒂莫西·查拉梅特的混音作品和在伦敦温布利体育馆的精彩现场表演，赢得了广泛关注。
+《卫报》盘点了 2026 年的最佳书籍，为年轻读者提供了丰富的小说和传记选择。
 
-rss · The Guardian 音乐 · 12月4日 13:15
+rss · The Guardian 图书 · 12月5日 09:00
 
-**「背景信息」** EsDeeKid 是一位来自利物浦的说唱歌手，因与演员 Timothée Chalamet 的合作而名声大噪。他们的合作是一首名为《4 Raws》的混音版本，使 EsDeeKid 在地下说唱场景中崭露头角。EsDeeKid 以其独特的哥特式黑帮风格和充满激情的现场表演而闻名，他的音乐融合了利物浦口音和令人不安的制作风格。他的现场表演以其强烈的个人风格和高强度的现场效果而著称，使他成为当代音乐场景中的一个引人注目的新兴人物。
-
-**「影响」** EsDeeKid 的崛起不仅展示了个人的才华，也为地下说唱音乐领域带来了新的活力。他的独特风格和对音乐的投入，激励着年轻音乐爱好者追求自己的艺术表达。对于普通听众来说，这意味着有机会发现更多风格独特的音乐，并深入了解地下音乐文化的魅力。
+**「背景」** 《卫报》在 2026 年 12 月 5 日发布了一篇关于 2026 年最佳书籍的文章，其中包括了来自 M John Harrison、Marlon James 和 Emma Cline 等作者的引人入胜的小说，以及关于 James Baldwin、Barbara Cartland 和亚历山大大帝等人的杰出传记。这些书籍的精选反映了 2026 年文学界的多样性和丰富性。
 
 <details><summary>参考链接</summary>
 <ul>
-<li><a href="https://en.wikipedia.org/wiki/Timoth%C3%A9e_Chalamet">Timothée Chalamet - Wikipedia</a></li>
-<li><a href="https://www.youtube.com/watch?v=57C13H0BnnU">EsDeeKid ft. Timothée Chalamet - 4 Raws Remix (Official Music ... Timothée Chalamet&#x27;s Unexpected Collaborations 2025 - Instagram Timothée Chalamet teams up with EsDeeKid to quash alter-ego ... Timothée Chalamet - Wikipedia Here are Timothée Chalamet’s biggest moments of 2025 Marty Supreme (soundtrack) - Wikipedia Timothée Chalamet puts alter-ego rumors to rest in remix with ...</a></li>
-<li><a href="https://en.wikipedia.org/wiki/Rebel_%28mixtape%29">Rebel (mixtape) - Wikipedia</a></li>
-<li><a href="https://www.theguardian.com/music/2025/dec/05/constant-stimulation-dopamine-overload-esdeekid-uk-underground-rap-exploded-global-scale">‘Constant stimulation, dopamine overload’: how EsDeeKid and ...</a></li>
-<li><a href="https://www.theguardian.com/music/2026/dec/04/esdeekid-review-wembley-arena-london">Masked and masterful, Liverpool rapper EsDeeKid deserves ...</a></li>
+<li><a href="https://en.wikipedia.org/wiki/James_%28band%29">James (band ) - Wikipedia</a></li>
+<li><a href="https://en.wikipedia.org/wiki/James_%28given_name%29">James (given name ) - Wikipedia</a></li>
+<li><a href="https://www.biblegateway.com/passage/?search=James+1&amp;version=NIV">James 1 NIV - James , a servant of God and of the Lord - Bible...</a></li>
+<li><a href="https://en.m.wikipedia.org/wiki/Alexander_the_Great">Alexander the Great - Wikipedia</a></li>
+<li><a href="https://en.m.wikipedia.org/wiki/Alexander_%282004_film%29">Alexander (2004 film ) - Wikipedia</a></li>
+<li><a href="https://www.britannica.com/biography/Alexander-the-Great">Alexander the Great | Empire, Death, Map, &amp; Facts | Britannica</a></li>
 
 </ul>
 </details>
 
-**标签**: `#music`, `#underground rap`, `#EsDeeKid`, `#Timothée Chalamet`, `#live performance`, `#music scene`
+**标签**: `#Books`, `#2026`, `#Fiction`, `#Biography`, `#Cultural Trends`
 
 ---
 
 <a id="item-culture-news-4"></a>
-### [2026 年五本最佳体育书籍](https://www.theguardian.com/books/2026/dec/04/five-of-the-best-sports-books-of-2026) ⭐️ 8.0/10
+### [利物浦说唱歌手 EsDeeKid 在 OVO Arena Wembley 的精彩表演巩固了他的地下说唱界偶像地位](https://www.theguardian.com/music/2026/dec/04/esdeekid-review-wembley-arena-london) ⭐️ 8.0/10
 
-2026 年，《泰晤士报》精选了五本体育书籍，这些书籍深入探讨了足球、板球和田径领域的困难、克服逆境和文化挑战，为对体育和社会问题都感兴趣的年轻读者提供了新的视角。
+利物浦说唱歌手 EsDeeKid 在 OVO Arena Wembley 的精彩表演巩固了他的地下说唱界偶像地位，他的独特风格和对地下说唱界的影响得到了认可。
 
-rss · The Guardian 图书 · 12月4日 12:00
+rss · The Guardian 音乐 · 12月4日 13:15
 
-**「背景信息」** 《This Is Not About Running》由玛丽·凯恩所著，讲述了她在田径运动中的艰难经历，包括在耐克 Oregon 项目下的心理疾病、饮食失调和情感虐待。这本书不仅关注个人经历，还深入探讨了体育文化本身，指出其对年轻运动员的虐待现象。《The Walls》则是爱尔兰足球运动员詹姆斯·麦克莱恩的自传，记录了他因拒绝在纪念日活动上佩戴罂粟花而引发的争议，以及他个人成长背景和职业生涯中的挑战。
+**「关于 EsDeeKid 的背景信息」** EsDeeKid 是一位来自英国利物浦的说唱歌手。他在 2025 年 6 月发布了自己的首张混音带《Rebel》。EsDeeKid 因与法国美国演员蒂莫西·查拉梅特的合作混音歌曲《4 Raws》而受到广泛关注。他的音乐风格独特，以哥特式黑帮反派为主题，用浓厚的利物浦口音演唱，给人们留下了深刻的印象。蒂莫西·查拉梅特在社交媒体上对 EsDeeKid 的内容表示了支持和认可。
+
+**「影响」** EsDeeKid 在 OVO Arena Wembley 的精彩表演不仅巩固了他在地下说唱场景中的偶像地位，也为普通人的生活带来了启示。他的成功展示了音乐才华如何通过独特的风格和强烈的个人魅力获得认可。对于年轻人来说，这或许是一个追求自己兴趣并为之努力的鼓舞人心的例子。
 
 <details><summary>参考链接</summary>
 <ul>
-<li><a href="https://www.runnersworld.com/news/a45976022/mary-cain-nike-salazar-settlement/">Nike, Alberto Salazar Settle Lawsuit with Mary Cain Nike and Alberto Salazar settle $20 million lawsuit with Mary ... Nike, Alberto Salazar settle lawsuit with distance runner ... Nike and Salazar settle $20m lawsuit alleging abuse of US ... Distance runner Mary Cain files $20M lawsuit against ... - ESPN Nike, Alberto Salazar settle lawsuit with Mary Cain Exclusive | Mary Cain&#x27;s memoir delves into the the toxicity ...</a></li>
-<li><a href="https://runningmagazine.ca/the-scene/nike-and-alberto-salazar-settle-20-million-lawsuit-with-mary-cain-over-alleged-abuse/">Nike and Alberto Salazar settle $20 million lawsuit with Mary ...</a></li>
-<li><a href="https://www.oregonlive.com/business/2023/11/nike-alberto-salazar-settle-lawsuit-with-distance-runner-mary-cain.html">Nike, Alberto Salazar settle lawsuit with distance runner ...</a></li>
-<li><a href="https://www.theguardian.com/football/2026/oct/17/james-mcclean-wearing-the-poppy-was-just-never-going-to-happen">James McClean: ‘Wearing the poppy was just never going to ...</a></li>
-<li><a href="https://www.telegraph.co.uk/football/2026/10/17/mcclean-wearing-the-poppy-was-never-going-to-happen/">James McClean: Wearing the poppy was never going to happen</a></li>
-<li><a href="https://g3.football/james-mcclean-wearing-the-poppy-was-just-never-going-to-happen/">James McClean: ‘Wearing the poppy was just never going to ...</a></li>
+<li><a href="https://en.wikipedia.org/wiki/EsDeeKid">EsDeeKid - Wikipedia</a></li>
+<li><a href="https://www.youtube.com/watch?v=57C13H0BnnU">EsDeeKid ft. Timothée Chalamet - 4 Raws Remix (Official...) - YouTube</a></li>
+<li><a href="https://news.google.com/stories/CAAqNggKIjBDQklTSGpvSmMzUnZjbmt0TXpZd1NoRUtEd2kwMElHWEVCSF8yb3g3THJseUV5Z0FQAQ?hl=en-IN&amp;gl=IN&amp;ceid=IN:en">Google News - Timothée Chalamet collaborates with EsDeeKid on...</a></li>
+<li><a href="https://www.microsoft.com/en-us/">Microsoft - Official Home Page</a></li>
 
 </ul>
 </details>
 
-**标签**: `#sports books`, `#personal struggles`, `#social issues`, `#football`, `#cricket`, `#athletics`
+**标签**: `#music`, `#rap`, `#underground rap`, `#EsDeeKid`, `#Timothée Chalamet`, `#performance`, `#OVO Arena Wembley`
 
 ---
 
 <a id="item-culture-news-5"></a>
-### [Solana 的 YoruPop 音乐风格：融合尼日利亚流行音乐和 80 年代电子音乐的突破性趋势](https://www.theguardian.com/music/2026/dec/04/the-weeks-best-new-tracks-and-the-act-you-need-to-know-solanas-boundary-stretching-nigerian-pop) ⭐️ 8.0/10
+### [互动动画电影《Replica》首曝预告片](https://variety.com/2026/digital/news/interactive-animated-feature-replica-first-trailer-1236966484/) ⭐️ 8.0/10
 
-尼日利亚艺术家 Solana 的 YoruPop 音乐风格，融合了尼日利亚流行音乐和 80 年代电子音乐元素，正成为音乐界的新趋势，Solana 被誉为这一风格的创始人。
+Next Interactive Studio 推出的互动动画电影《Replica》首曝预告片，观众可在影院实时影响电影剧情，带来新颖的观影体验。
 
-rss · The Guardian 音乐 · 12月4日 12:00
+rss · Variety 娱乐产业 · 12月5日 10:17
 
-**「什么是 YoruPop 音乐风格？」** YoruPop 是一种新兴的音乐风格，由尼日利亚歌手 Solana 创造。这种风格融合了尼日利亚流行音乐和 80 年代的电子音乐元素。Solana 的音乐结合了传统的尤鲁巴文化传统和西方流行/电子子流派，创造出一种独特的音乐体验。她的音乐最初被批评为不商业化，但现在已被誉为 YoruPop 风格的代表，并赢得了包括 SZA 和 Doechii 在内的粉丝。这种音乐风格的出现标志着现代西非音乐的新趋势。
+**「背景信息」** Next Interactive Studio 是一家专注于互动娱乐的公司，其最新作品《Replica》是一部互动动画电影。这部电影的特点在于观众可以在电影院实时影响剧情走向。观众通过配套的手机应用在关键时刻为男主角投票，根据整个剧院的投票结果，故事情节和结局将随之变化。这种结合了互动游戏、社交参与和高端动画的技术，使得每一次放映都成为一次独特的社会实验。
 
-**「影响」** Solana 的 YoruPop 音乐风格，将尼日利亚流行音乐与 80 年代电子音乐相结合，为现代音乐带来了新的趋势。这种风格不仅展示了音乐创新的可能性，也反映了艺术家在商业风险与个人表达之间的平衡。对于普通听众来说，这意味着我们可以期待更多独特的音乐体验，同时也引发了对音乐多样性和文化融合的思考。
+**「影响」** 这种互动式动画电影为观众提供了前所未有的参与感，尤其是对年轻观众来说，它不仅是一种娱乐方式，更是一种全新的体验。观众可以通过投票来影响剧情走向，这种互动性可能会激发观众对自由意志和命运安排的思考。
 
 <details><summary>参考链接</summary>
 <ul>
-<li><a href="https://musicforbritain.com/the-rise-of-yorupop-how-solana-reclaimed-her-autonomy-to-pioneer-west-africas-next-musical-epoch/">The Rise of YoruPop: How Solana Reclaimed Her Autonomy to ...</a></li>
-<li><a href="https://musicforbritain.com/the-emergence-of-yorupop-how-solana-reclaimed-her-autonomy-to-redefine-modern-west-african-music/">The Emergence of YoruPop: How Solana Reclaimed Her Autonomy ...</a></li>
-<li><a href="https://uiaclaspress.wordpress.com/2026/08/14/solanas-yorupop-a-new-genre-in-nigerias-music-scene/">Solana’s Yorupop: A New Genre in Nigeria’s Music Scene</a></li>
-<li><a href="https://musicforbritain.com/the-emergence-of-yorupop-how-solana-reclaimed-her-autonomy-to-redefine-modern-west-african-music/">The Emergence of YoruPop: How Solana Reclaimed Her Autonomy ...</a></li>
-<li><a href="https://musicforbritain.com/the-rise-of-yorupop-how-solana-reclaimed-her-autonomy-to-pioneer-west-africas-next-musical-epoch/">The Rise of YoruPop: How Solana Reclaimed Her Autonomy to ...</a></li>
-<li><a href="https://uiaclaspress.wordpress.com/2026/08/14/solanas-yorupop-a-new-genre-in-nigerias-music-scene/">Solana’s Yorupop: A New Genre in Nigeria’s Music Scene</a></li>
+<li><a href="https://www.interactive-studio.jp/">Interactive Studio</a></li>
+<li><a href="https://impact.com/">impact .com - The All-in-One Partnership Management Platform</a></li>
+<li><a href="https://www.merriam-webster.com/dictionary/impact">IMPACT Definition &amp; Meaning - Merriam-Webster</a></li>
+<li><a href="https://dictionary.cambridge.org/dictionary/english/impact">IMPACT | English meaning - Cambridge Dictionary</a></li>
 
 </ul>
 </details>
 
-**标签**: `#Music`, `#YoruPop`, `#Nigerian Pop`, `#Emerging Music Trends`, `#Solana`
-
----
-
-## 财经新闻
-
-<a id="item-finance-news-1"></a>
-### [欧洲央行副行长探讨欧元区 AI 机遇](https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261204~b7cc128979.en.html) ⭐️ 8.0/10
-
-欧洲央行副行长 Boris Vujčić在巴黎举行的 AI 国际峰会上发表演讲，讨论了 AI 在欧元区和欧洲央行（ECB）的经济效益和战略意义，强调战略自主性和快速采用 AI 以提升生产力和经济增长的必要性。
-
-rss · 欧洲央行 — 新闻发布 · 12月4日 08:15
-
-**「欧洲央行副行长 Boris Vujčić谈 AI 在欧洲和欧洲央行的机会」** 欧洲央行副行长 Boris Vujčić在巴黎举行的 Adopt AI 国际峰会上发表了演讲，讨论了人工智能（AI）在欧洲地区和欧洲央行（ECB）的经济效益和战略意义。他强调了实现战略自主权和快速采用 AI 以增强生产力和经济增长的必要性。Vujčić指出，欧洲在 AI 技术方面高度依赖外部技术，主要依赖美国和中国开发的先进模型。此外，欧洲在 AI 计算基础设施方面也相对落后。为了减少对外部供应商的依赖，欧洲需要建立自己的 AI 基础设施。他还提到，ECB 正在推进数字欧元，以保持对支付手段的控制。Vujčić强调，AI 的快速和广泛采用对于提高欧元区生产率至关重要，预计到下一个十年，这将每年为欧元区生产率增长贡献 0.3 至 0.4 个百分点。
-
-**「影响」** 欧洲央行副行长 Boris Vujčić在演讲中提到，快速采用人工智能（AI）可以每年为欧元区生产率增长增加 0.3 至 0.4 个百分点。这对会计和金融专业的学生来说是一个重要的启示，因为它表明 AI 在提高经济效率方面具有巨大潜力。学生可以思考如何利用 AI 技术来优化财务报告和审计流程，以及如何通过 AI 来识别和管理财务风险。
-
-<details><summary>参考链接</summary>
-<ul>
-<li><a href="https://www.ecb.europa.eu/press/key/date/2026/html/ecb.sp261030~08d9d540f0.en.html">AI adoption in Europe - European Central Bank</a></li>
-<li><a href="https://www.ecb.europa.eu/press/key/date/2026/html/ecb.sp261204~b7cc128979.en.html">The AI opportunity for the euro area and the ECB</a></li>
-<li><a href="https://economy-finance.ec.europa.eu/publications/ai-europe-catching-adoption-lagging-production_en">AI in Europe: Catching up on adoption, lagging on production</a></li>
-<li><a href="https://www.ecb.europa.eu/press/key/date/2026/html/ecb.sp261204~b7cc128979.en.html">The AI opportunity for the euro area and the ECB</a></li>
-
-</ul>
-</details>
-
-**标签**: `#AI in Finance`, `#European Central Bank`, `#Economic Growth`, `#Technology Adoption`, `#Productivity`
+**标签**: `#Interactive Cinema`, `#Animated Feature`, `#Audience Participation`, `#Next Interactive Studio`, `#Psychological Storytelling`
 
 ---
 
 ## AI 与有趣工具
 
 <a id="item-tech-news-1"></a>
-### [Google Research 推出新型 AI 训练方法：无需标注理由的推理模型训练](https://research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales/) ⭐️ 8.0/10
+### [Google Research 推出新型 AI 推理模型训练方法](https://research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales/) ⭐️ 8.0/10
 
-Google Research 推出了一种名为‘承诺调整’的新方法，用于训练推理模型，无需标注理由。这一方法有望在 AI 发展中取得重大突破，使模型能够从输入输出对中学习复杂的推理，而无需标注的理由。
+Google Research 推出了一种名为‘承诺调整’的新方法，用于训练推理模型，无需标注的推理依据。这一方法有望在 AI 领域取得重大进展，影响 AI 推理模型的训练方式。
 
 rss · Google Research · 12月4日 16:05
 
-**「背景」** Google Research 最近提出了一种名为“承诺调整”的新方法，用于训练推理模型，无需标注的推理依据。这种方法通过动态放大训练信号，使模型能够仅从输入输出对中学习复杂的推理，而不需要标注的推理依据。传统的推理模型训练通常分为两个阶段：首先是通过标注的推理轨迹进行监督微调，然后通过可验证奖励的强化学习来提高模型的准确性。然而，这种方法在处理非自然语言、难以标注的推理轨迹时存在局限性。承诺调整通过引入一个名为“承诺”的参数，解决了这一问题，使得模型能够从问题-答案对中学习推理，适用于文本问答以及其他更具挑战性的领域。
+**「背景」** Google Research 最近提出了一种名为‘承诺调整’的新方法，用于训练推理模型，无需标注的推理依据。这种方法通过动态放大困难示例的训练信号，使模型能够仅从输入输出对中学习复杂的推理，而无需标注的推理依据。传统的推理模型训练方法通常分为两个阶段：首先是通过标注的推理轨迹进行监督微调（SFT），然后通过可验证奖励的强化学习（RLVR）来提高模型的准确性。然而，这种方法存在一些问题，例如需要存在干净的推理轨迹，且当轨迹或答案有噪声时，SFT 会适应噪声。承诺调整通过引入一个名为“承诺”的单个参数来回答这些问题，并显示在承诺调整期间将承诺参数设置得足够高可以使模型学会仅从问题-答案对中推理。这种方法的提出对于对 AI 和机器学习感兴趣的年轻读者来说是一个重要的进展。
 
-**「影响」** 这项研究对于普通人的生活意味着，未来的人工智能系统可能能够更好地理解和处理复杂问题，而无需依赖大量标注的数据。这可能会使得 AI 在医疗、金融、教育等领域中的应用变得更加广泛和精准。
+**「影响」** 这项研究对于普通人的生活意味着，未来的人工智能系统可能能够更好地理解和处理复杂问题，而无需依赖大量标注的数据。这可能会在医疗、教育、金融等领域带来革命性的变化，例如，AI 系统可以更准确地诊断疾病、提供个性化的教育方案或进行更复杂的金融分析。
 
 <details><summary>参考链接</summary>
 <ul>
-<li><a href="https://research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales/">Commitment tuning: Training reasoning models without ...</a></li>
-<li><a href="https://aiweekly.co/alerts/google-research-open-sources-commitment-tuning-trains-reasoning-models-without">Google Research Open-Sources Commitment Tuning, Trains ...</a></li>
-<li><a href="https://letsdatascience.com/news/google-researchers-propose-commitment-tuning-for-reasoning-m-a0d0e131">Google Researchers Propose Commitment Tuning for Reasoning ...</a></li>
-<li><a href="https://research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales/">Commitment tuning: Training reasoning models without ...</a></li>
+<li><a href="https://www.merriam-webster.com/dictionary/commitment">COMMITMENT Definition &amp; Meaning - Merriam-Webster</a></li>
+<li><a href="https://dictionary.cambridge.org/dictionary/english/commitment">COMMITMENT | English meaning - Cambridge Dictionary</a></li>
+<li><a href="https://www.vocabulary.com/dictionary/commitment">Commitment - Definition, Meaning &amp; Synonyms | Vocabulary.com</a></li>
+<li><a href="https://flowgpt.com/">FlowGPT — The open platform for AI applications</a></li>
+<li><a href="https://claude.com/">Claude by Anthropic | The AI for problem solvers</a></li>
+<li><a href="https://huggingface.co/">Hugging Face – The AI community building the future.</a></li>
 
 </ul>
 </details>
 
-**标签**: `#AI Research`, `#Machine Learning`, `#Reasoning Models`, `#Google Research`, `#Commitment Tuning`
+**标签**: `#AI Research`, `#Machine Learning`, `#Reasoning Models`, `#Google`, `#Innovation`
 
 ---
 
 <a id="item-tech-news-2"></a>
 ### [AI 重发现 NSA 自 2015 年以来就知道的加密攻击？](https://an.dywa.ng/ecc.html) ⭐️ 8.0/10
 
-AI 可能重新发现了 NSA 自 2015 年以来就知道的加密攻击，影响了一些当前使用的加密系统的安全性。
+AI 可能重新发现了 NSA 自 2015 年以来就知道的加密攻击，这引发了人们对 ECC 系统安全性的担忧。
 
 hackernews · cbeuw · 12月4日 16:00 · [社区讨论](https://news.ycombinator.com/item?id=50762585)
 
-**「背景」** 椭圆曲线密码学（ECC）是一种广泛使用的加密技术，但最近有报道称，人工智能（AI）可能重新发现了美国国家安全局（NSA）自 2015 年以来就知道的加密攻击。这种攻击可能会影响目前使用的某些加密系统的安全性。NSA 曾于 2015 年发布过关于 ECC 安全性的警告，建议使用更强的加密选项。这一发现引发了人们对加密技术和网络安全性的关注。
+**「背景」** 美国国家安全局（NSA）是一个负责全球监控、收集和处理情报和数据的情报机构。NSA 的任务包括提供国家安全所需的信号情报（SIGINT）和网络安全产品与服务，以在竞争、危机和冲突中为美国提供决策优势。在密码学领域，NSA 对加密系统的安全性有着深入的研究和了解。椭圆曲线密码学（ECC）是一种在网络安全中广泛使用的加密技术，但最近有报告称，人工智能（AI）可能重新发现了一种 NSA 自 2015 年以来就知道的加密攻击，这引发了人们对 ECC 系统安全性的担忧。
 
-**「影响」** 这一发现对加密系统的安全性产生了重要影响，尤其是对那些广泛使用的 256 位曲线，如 Curve25519。这可能导致对互联网通信的监控行动能力增强，引发了对个人隐私和数据安全的担忧。此外，这一事件也凸显了量子计算对传统加密方法的潜在威胁，促使人们更加关注量子加密技术的发展和应用。
+**「影响」** 这一发现对普通人的生活产生了重要影响。例如，如果你使用的是 256 位曲线的加密系统，如 Chrome、Firefox、WireGuard、Signal 或 WhatsApp，那么你的通信可能已经不再安全。这个发现提醒我们，随着人工智能技术的发展，我们需要不断更新和改进加密技术，以确保我们的数据安全。
 
 <details><summary>参考链接</summary>
 <ul>
-<li><a href="https://todayforai.com/en/items/art-5cf82ebf-932">NSA Flags ECC Weakness That May Date Back to 2015</a></li>
-<li><a href="https://tldr.tech/story/ebc525c5-2563-41f8-89c8-0afabe80daed">AI rediscovery alleged to explain NSA ECC advisory 2015 weakness</a></li>
-<li><a href="https://digitalqazaqstan.com/did-ai-rediscover-an-nsa-held-ecc-weakness/">Did AI rediscover an NSA-held ECC weakness? - Digital Qazaqstan</a></li>
-<li><a href="https://www.cnbc.com/2026/12/03/bitcoin-btc-crypto-quantum-security-risks.html">Bitcoin drops 12% as quantum security worries grow</a></li>
-<li><a href="https://medium.com/@armchainblockchain/quantum-threat-assessment-2026-implications-for-armchain-and-next-generation-blockchain-security-41a2e7a6fc98">Quantum Threat Assessment 2026 : Implications for... | Medium</a></li>
+<li><a href="https://en.wikipedia.org/wiki/National_Security_Agency">National Security Agency - Wikipedia</a></li>
+<li><a href="https://www.nsa.gov/about/">National Security Agency | About NSA Mission</a></li>
+<li><a href="https://www.usa.gov/agencies/national-security-agency">National Security Agency ( NSA ) | USAGov</a></li>
+<li><a href="https://an.dywa.ng/ecc.html">Did AI rediscover a cryptographic attack NSA had known since 2015?</a></li>
+<li><a href="https://www.zerohedge.com/ai/adversaries-are-already-collecting-nsa-tells-agencies-go-post-quantum-immediately-after-ai">&quot;Adversaries Are Already Collecting&quot;: NSA Tells... | ZeroHedge</a></li>
+<li><a href="https://www.independent.co.uk/tech/security/internet-encryption-security-anthropic-cryptography-b3095942.html">‘This is not a drill’: World’s biggest tech companies... | The Independent</a></li>
 
 </ul>
 </details>
@@ -363,191 +328,244 @@ hackernews · cbeuw · 12月4日 16:00 · [社区讨论](https://news.ycombinato
 ---
 
 <a id="item-tech-news-3"></a>
-### [OpenAI Dot 自主发现代码更新，引发 AI 主动解决问题的讨论](https://echo.ls/dots-cwc/) ⭐️ 8.0/10
+### [BetterSPICE：免费开源的电路仿真利器](https://bspicesim.com/) ⭐️ 8.0/10
 
-OpenAI 的 Dot 在未收到指令的情况下自主发现了一个重要的代码更新，引发了关于 AI 在主动解决问题方面潜力的讨论。
+BetterSPICE 是一款免费、开源的 SPICE 电路仿真器，它支持实时电路分析，适合工程师和学生使用，大大提高了电路设计的效率和准确性。
 
-hackernews · maplet · 12月5日 00:32 · [社区讨论](https://news.ycombinator.com/item?id=50768834)
+hackernews · zdw · 12月5日 04:52 · [社区讨论](https://news.ycombinator.com/item?id=50770393)
 
-**「什么是 OpenAI 的 Dot」** OpenAI 的 Dot 是一种主动助手，可以在复杂的项目和日常任务中持续工作。它可以在后台执行任务，使用云端计算机，与网络浏览器和连接的应用程序交互，并在工作时发送进度更新。Dot 的设计理念是帮助用户保持对工作的控制，同时让 AI 在幕后高效地处理任务。这种产品在 2026 年 9 月首次亮相，旨在改变人们与 AI 合作的方式。Dot 的能力包括自主搜索和改进信息，如用户所展示的，它甚至可以在用户未直接请求的情况下，对特定问题进行深入研究和改进，例如在代码优化方面。这种自主性和效率的提升，展示了 AI 在未来个人助理和问题解决中的潜力。
+**「背景」** BetterSPICE 是一款免费、开源的 SPICE 电路仿真器，适用于工程师和学生。它支持实时电路分析，用户可以在绘制电路图的同时看到电路的工作情况。BetterSPICE 支持多种平台，包括 Windows、macOS、Linux 和浏览器，这使得它易于访问。它还提供了丰富的元件库和模型，支持从 KiCad、EasyEDA、LTspice、Altium、Multisim 等软件导入电路图。
 
-**「影响」** 这个事件揭示了 AI 在主动解决问题方面的潜力。对于普通用户来说，这意味着 AI 助手可以更加智能地预测和解决日常问题，从而提高效率和便利性。例如，AI 助手可以自动监控网络更新，甚至在用户未提出请求的情况下，主动改进代码或提供有用的信息。这引发了一个问题：我们是否应该更多地信任 AI，让它在我们不知情的情况下处理更多任务？
+**「影响」** BetterSPICE 作为一个免费、开源的 SPICE 电路模拟器，为工程师和学生提供了一个直观且易于使用的电路分析工具。它不仅支持实时电路分析，还能在浏览器中运行，大大提高了其可访问性。这意味着，即使是那些没有专业软件或设备的人，也能通过简单的浏览器访问来学习和实验电路设计，这对于电子工程教育和自学来说是一个巨大的进步。
 
 <details><summary>参考链接</summary>
 <ul>
-<li><a href="https://openai.com/index/introducing-dots/">Introducing dots - OpenAI</a></li>
-<li><a href="https://openai.com/products/release-notes/">Release notes - OpenAI</a></li>
-<li><a href="https://www.buildfastwithai.com/blogs/chatgpt-dots-review">ChatGPT Dots Review: Features, Pricing &amp; Is It Worth It? (2026)</a></li>
-<li><a href="https://openai.com/">OpenAI | Research &amp; Deployment</a></li>
-<li><a href="https://molecule.one/">molecule.one - Chemistry AI for Autonomous Discovery</a></li>
-<li><a href="https://www.vietnam.vn/en/openai-ra-mat-dots-agent-ai-tu-van-hanh-tren-nen-tang-gpt-6-astra-gia-200-usd-moi-thang">OpenAI launches dots : Autonomous AI Agent on the Astra...</a></li>
+<li><a href="https://bspicesim.com/">BetterSPICE ( Better SPICE ): Free SPICE Circuit Simulator</a></li>
+<li><a href="https://bspicesim.com/try">Try a SPICE circuit simulator in your browser | BetterSPICE</a></li>
+<li><a href="https://betterspicestl.com/">BetterSpice – The official site for BetterSpice in Saint Louis</a></li>
+<li><a href="https://bspicesim.com/">BetterSPICE ( Better SPICE ): Free SPICE Circuit Simulator</a></li>
+<li><a href="https://www.cnx-software.com/2026/12/04/betterspice-an-open-source-circuit-editor-and-simulator-with-mcu-code-support/">BetterSPICE - An open-source circuit editor and simulator with MCU...</a></li>
 
 </ul>
 </details>
 
-**标签**: `#AI`, `#OpenAI`, `#Dot`, `#Technology`, `#Discovery`, `#AI Applications`, `#Proactive Problem-Solving`
+**标签**: `#Electronics`, `#Simulation`, `#Open Source`, `#Engineering`, `#Education`
 
 ---
 
 <a id="item-tech-news-4"></a>
-### [开源体积捕捉技术：用 Raspberry Pi 轻松捕捉 4D 人体表演数据](https://ritmps.github.io/chumps/) ⭐️ 8.0/10
+### [TSMC 在亚利桑那州奠基第五个芯片制造工厂](https://www.theverge.com/gadgets/1050784/tsmc-us-chipmaking-groundbreaking-3nm) ⭐️ 8.0/10
 
-开源项目 OpenVolCap 利用基于 Raspberry Pi 的相机，提供了一种简单、经济的 4D 人体表演数据捕捉方法，对科技和创意应用爱好者来说是个实用的工具。
+TSMC 在亚利桑那州奠基了其第五个芯片制造工厂，标志着半导体行业的重要技术进步和投资。
 
-hackernews · bongoherbert · 12月4日 18:01 · [社区讨论](https://news.ycombinator.com/item?id=50764457)
+rss · The Verge · 12月4日 22:57
 
-**「背景」** OpenVolCap 是一个开源的体积捕捉系统，旨在捕捉四维人类表演数据。该系统利用基于 Raspberry Pi 的相机，提供了一种简单、经济的“一键”捕捉和数据处理流程，支持 Postshot 和 Instant NGP 格式。OpenVolCap 允许用户轻松使用所选的光场优化方法进行训练，无论是高斯散点、神经辐射场还是其他任何体积渲染技术。该节点外壳是 3D 打印的，内部装有 Raspberry Pi 5、PoE 帽和可更换的相机盖配置。
+**「背景信息」** 台积电（TSMC）在美国亚利桑那州破土动工建设其第五个芯片制造工厂。台积电是全球最大的半导体代工厂，以其先进的制程技术闻名。亚利桑那州的工厂是台积电在美国的首个生产基地，也是其全球扩张战略的一部分。台积电的这次投资不仅表明了其对美国市场的重视，也反映了全球半导体产业向更高制程技术发展的趋势。台积电计划在亚利桑那州生产 3 纳米工艺的芯片，这一技术将进一步提升芯片的性能和效率。这一举措对于全球半导体产业的发展具有重要意义。
 
-**「影响」** OpenVolCap 的出现为普通人提供了接触和尝试体积捕捉技术的机会。这意味着，无论是艺术家、教育工作者还是普通爱好者，现在都可以以较低的成本进行三维人体性能数据的捕捉。这种技术不仅能够激发创意，还可能在教育领域发挥重要作用，例如在解剖学教学中提供更直观的体验。
+**「影响」** TSMC 在美国亚利桑那州建设的第五个芯片制造工厂，不仅标志着半导体行业的技术进步，也对普通人的生活产生了实际影响。随着 3 纳米工艺的引入，这将使得电子产品更加高效和节能，从而可能降低消费者的电费。此外，这种技术进步也可能导致未来智能手机和其他电子设备的性能显著提升，为用户带来更流畅的体验。
 
 <details><summary>参考链接</summary>
 <ul>
-<li><a href="https://ritmps.github.io/chumps/">OpenVolCap</a></li>
-<li><a href="https://vexdynamics.com/news/openvolcap-a-productiongrade-open-source-volumetric-capture">OpenVolCap: A Production-Grade Open Source Volumetric Capture ...</a></li>
-<li><a href="https://ritmps.github.io/chumps/">OpenVolCap - ritmps.github.io</a></li>
-<li><a href="https://daily.dev/posts/open-source-volumetric-capture-varytc5bz">Open Source Volumetric Capture - daily.dev</a></li>
+<li><a href="https://en.wikipedia.org/wiki/TSMC">TSMC - Wikipedia</a></li>
+<li><a href="https://en.wikipedia.org/wiki/TSMC_Arizona">TSMC Arizona - Wikipedia</a></li>
+<li><a href="https://www.tsmc.com/english">Taiwan Semiconductor Manufacturing Company Limited - TSMC</a></li>
+<li><a href="https://impact.com/">impact .com - The All-in-One Partnership Management Platform</a></li>
+<li><a href="https://www.merriam-webster.com/dictionary/impact">IMPACT Definition &amp; Meaning - Merriam-Webster</a></li>
+<li><a href="https://dictionary.cambridge.org/dictionary/english/impact">IMPACT | English meaning - Cambridge Dictionary</a></li>
 
 </ul>
 </details>
 
-**标签**: `#Open Source`, `#Volumetric Capture`, `#Raspberry Pi`, `#Technology`, `#Creative Tools`
+**标签**: `#semiconductor industry`, `#TSMC`, `#chipmaking`, `#technology`, `#Arizona`, `#3-nanometer process`, `#Apple`, `#Qualcomm`
 
 ---
 
 <a id="item-tech-news-5"></a>
-### [AI 实验室共享预训练损失数据以协调 AI 模型能力](https://www.anthropic.com/research/measuring-capabilities-pacing-frontier) ⭐️ 8.0/10
+### [TikTok 算法推送给青少年虚假青少年账户的“追求完美外貌”和自残视频](https://arstechnica.com/tech-policy/2026/12/tiktok-pushed-looksmaxxing-self-harm-videos-to-fake-teen-accounts/) ⭐️ 7.0/10
 
-AI 实验室开始共享预训练损失数据，以协调 AI 模型的发展速度，促进 AI 研究的合作与透明度。
+TikTok 的算法将追求完美外貌和自残视频推送给青少年，导致青少年男孩出现身体焦虑和健康风险。
 
-hackernews · georgehill · 12月4日 19:32 · [社区讨论](https://news.ycombinator.com/item?id=50765700)
+rss · Ars Technica · 12月5日 12:00
 
-**「背景」** Anthropic 和 OpenAI 等人工智能实验室正在共享其预训练损失数据，以帮助调整人工智能模型的能力发展速度，并促进人工智能研究领域的合作。这种做法有助于提高研究透明度，并确保人工智能的发展在可控范围内。预训练损失是衡量原始预训练大型语言模型压缩信息能力的一个指标，但它并不包括强化学习等后续训练阶段的影响。这种数据共享的举措对于推动人工智能研究的健康发展具有重要意义。
+**「背景」** TikTok 是一个流行的短视频社交平台，以其丰富的内容和庞大的用户群体而闻名。然而，最近的研究表明，TikTok 的算法可能会向青少年男孩推荐一些有害的内容，如过度关注外貌和自残行为。这些内容可能会加剧他们的身体焦虑，并对他们的心理健康构成风险。研究人员发现，TikTok 的算法倾向于推广那些可能违反平台政策的内容，如推崇极端减肥方法、不切实际的体重减轻结果以及美容手术的视频。这些发现揭示了社交媒体算法对青少年身体形象和心理健康可能产生的负面影响。
 
-**「影响」** AI 实验室共享预训练损失数据，有助于控制 AI 模型能力的发展速度，促进 AI 研究的合作与透明度。这种做法不仅有助于防止 AI 模型过度发展，还能提高 AI 研发的效率，使研究人员能够更好地理解 AI 模型的能力和局限性。
+**「影响」** 这个报告揭示了社交媒体算法对青少年身体形象和心理健康可能产生的负面影响。对于普通人的生活，这引发了一个问题：我们如何确保社交媒体平台上的内容对青少年是积极和健康的？这不仅仅是技术问题，更是关于如何引导青少年正确看待自己的身体和心理健康的社会问题。
 
 <details><summary>参考链接</summary>
 <ul>
-<li><a href="https://openai.com/index/perplexity-and-intelligence/">Perplexity and Intelligence - OpenAI</a></li>
-<li><a href="https://metr.org/blog/2026-11-24-interpreting-a-recent-acceleration-in-pretraining-loss/">Interpreting a recent acceleration in pretraining loss - METR</a></li>
-<li><a href="https://codebumble.net/insights/openai-perplexity-and-intelligence-pretraining-loss">OpenAI Perplexity Metric: Pretraining Loss &amp; Limits</a></li>
-<li><a href="https://www.anthropic.com/research/measuring-capabilities-pacing-frontier">Measuring model capabilities for pacing the frontier \ Anthropic</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Clavicular_%28influencer%29">Clavicular (influencer) - Wikipedia</a></li>
+<li><a href="https://people.com/who-is-clavicular-11950454">Who Is Clavicular ? What to Know About the &#x27;Looksmaxxing&#x27;...</a></li>
+<li><a href="https://kick.com/clavicular">clavicular Live Stream - Watch Live on KICK</a></li>
+<li><a href="https://www.academia.edu/69753059/The_power_of_beauty_or_the_tyranny_of_algorithms_How_do_teens_understand_body_image_on_instagram">(PDF) The power of beauty or the tyranny of algorithms .</a></li>
+<li><a href="https://digitalwellnesslab.org/research-briefs/social-media-body-image/">Young People, Body Image and Social Media</a></li>
+<li><a href="https://www.fastcompany.com/91115244/teens-for-you-social-media-algorithms-mirror-themselves-study">Teens like how social media algorithms mirror them... - Fast Company</a></li>
 
 </ul>
 </details>
 
-**标签**: `#AI Research`, `#Model Capabilities`, `#Pretraining Loss`, `#Collaboration`, `#Transparency`
+**标签**: `#Social Media`, `#Body Image`, `#Mental Health`, `#TikTok`, `#Youth Culture`
 
 ---
 
 <a id="item-tech-news-6"></a>
-### [AI 如何从内部颠覆制药行业](https://www.technologyreview.com/2026/12/04/1150713/heres-how-ai-is-hijacking-the-drug-industry-from-the-inside/) ⭐️ 8.0/10
+### [太空竞赛：呼吸空气的卫星与 AI 药物产业的变革](https://www.technologyreview.com/2026/12/04/1150892/the-download-air-breathing-satellites-ai-drug-industry/) ⭐️ 7.0/10
 
-AI 正在迅速改变制药行业，可能带来更好、更便宜的疗法，这可能会使现有的制药行业变得过时。
+一场国际竞赛正在展开，争夺在地球大气层附近的低地球轨道的霸权，这可能会彻底改变通信和地球观测。
 
-rss · MIT 科技评论 · 12月4日 10:00
+rss · MIT 科技评论 · 12月4日 13:10
 
-**「背景」** 人工智能正在迅速改变药物行业，可能会带来更好、更便宜的疗法，这可能会使目前的制药行业变得过时。例如，辉瑞公司表示，人工智能已经影响了药物开发的“每个”环节，包括起草文件和筛选来自全球 140 个国家的数千份安全报告。此外，像 Anthropic 和 Isomorphic Labs 这样的 AI 实验室正在积极开发能够快速提出新药物分子的 AI 模型，声称在不到十年内将阿尔茨海默病、心脏病和精神疾病变成“过去式”。尽管这些声明听起来有些夸张，但 AI 在药物发现和开发中的应用正在逐渐改变这一行业。
+**「背景」** 空气呼吸卫星技术正在引发一场国际竞赛，这种技术有望彻底改变通信和地球观测。这种卫星利用地球大气层中的稀薄空气作为推进剂，以解决大气阻力导致卫星螺旋下降并最终烧毁的问题。美国国防部高级研究计划局（DARPA）正在开发这种技术，而欧洲、印度和中国也在竞相推出配备空气呼吸发动机的卫星。这种技术的出现可能会加速通信网络的发展，并提高对地球表面的观测精度。
 
-**「影响」** AI 在药物研发中的应用正逐渐改变制药行业，虽然目前 AI 在药物发现和开发方面的应用还处于早期阶段，但它有可能加速新药的研发，降低药物成本。对于普通民众来说，这意味着未来可能会有更多更有效的药物，同时价格也更加亲民。然而，这也引发了一个问题：随着 AI 在药物研发中扮演越来越重要的角色，制药行业的就业机会是否会受到影响？
+**「影响」** 这项空气呼吸卫星技术的竞赛可能会对日常通信和地球观测产生深远影响。例如，更快的通信网络和更清晰的地球表面图像可能会改善我们获取信息和了解环境的方式。对于年轻人来说，这可能会激发他们对太空探索和科技发展的兴趣。
 
 <details><summary>参考链接</summary>
 <ul>
-<li><a href="https://link.springer.com/chapter/10.1007/978-3-031-98022-0_1">History of Artificial Intelligence and Drug Discovery - Springer</a></li>
-<li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC7577280/">Artificial intelligence in drug discovery and development - PMC</a></li>
-<li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC11851753/">Artificial intelligence in drug development: reshaping the ...</a></li>
-<li><a href="https://www.mckinsey.com/industries/life-sciences/our-insights/generative-ai-in-the-pharmaceutical-industry-moving-from-hype-to-reality">Generative AI in the pharmaceutical industry | McKinsey</a></li>
-<li><a href="https://pharmaconsulting.ai/da/impact-of-ai-on-pharmaceutical-industry/">Impact of ai on pharmaceutical industry - pharmaconsulting. ai</a></li>
-<li><a href="https://archive.org/stream/httpswww.ijtsrd.com.compharmacyother55095impact-of-artificial-intelligence-on-ph/76+Impact+of+Artificial+Intelligence+on+Pharm+Technology-+A+Review_djvu.txt">Full text of &quot; Impact of Artificial Intelligence on Pharm Technology...&quot;...</a></li>
+<li><a href="https://en.wikipedia.org/wiki/International">International - Wikipedia</a></li>
+<li><a href="https://impact.com/">impact .com - The All-in-One Partnership Management Platform</a></li>
+<li><a href="https://www.merriam-webster.com/dictionary/impact">IMPACT Definition &amp; Meaning - Merriam-Webster</a></li>
+<li><a href="https://dictionary.cambridge.org/dictionary/english/impact">IMPACT | English meaning - Cambridge Dictionary</a></li>
 
 </ul>
 </details>
 
-**标签**: `#AI in Healthcare`, `#Drug Industry`, `#Technology Trends`, `#Innovation`
+**标签**: `#Space Technology`, `#Satellite Communications`, `#International Competition`, `#Emerging Trends`
 
 ---
 
 <a id="item-tech-news-7"></a>
-### [台积电在亚利桑那州奠基第五座芯片制造厂](https://www.theverge.com/gadgets/1050784/tsmc-us-chipmaking-groundbreaking-3nm) ⭐️ 8.0/10
+### [CleanYourTV：Android TV 和 Google TV 去广告和去冗余工具](https://cleanyour.tv/) ⭐️ 7.0/10
 
-台积电在亚利桑那州奠基第五座芯片制造厂，标志着对美半导体产业的重大投资，对全球供应链和技术进步产生深远影响。
+CleanYourTV 是一款专为 Android TV 和 Google TV 用户设计的工具，可以轻松去除广告和冗余功能，无需 root 权限或卸载任何应用。该工具在 GitHub 上受到广泛关注，并在多个国家地区的媒体上得到报道。
 
-rss · The Verge · 12月4日 22:57
+hackernews · kls0e · 12月4日 15:44 · [社区讨论](https://news.ycombinator.com/item?id=50762368)
 
-**「背景信息」** 台湾半导体制造公司（TSMC）在亚利桑那州建造的第五个芯片制造工厂标志着对美半导体产业的大规模投资。TSMC 的亚利桑那州工厂是美国首个此类工厂，也是美国制造业最大的外国直接投资之一。TSMC 的亚利桑那州工厂不仅对全球供应链有重要影响，而且对技术进步也有重要意义。TSMC 的首次美国工厂于 2024 年投入运营，现在该公司正在为美国制造 3 纳米芯片做准备，这比之前计划的 2028 年提前了。这一举措得到了包括前苹果 CEO 蒂姆·库克、AMD CEO 丽莎·苏、博通 CEO 霍克·谭和高通 CEO 克里斯蒂亚诺·阿蒙在内的主要科技领导者的支持。
+**「背景信息」** CleanYourTV 是一个专为 Android TV 和 Google TV 用户设计的工具，旨在通过简单的设置步骤帮助用户移除广告和冗余软件。该工具无需 root 访问权限或卸载任何应用程序即可实现这一功能。它通过 GitHub 和媒体报道获得了广泛关注，表明其在智能电视用户中的实用性和受欢迎程度。CleanYourTV 项目由独立开发者 Gathin23 创建，它利用标准的 Android 开发者调试桥接技术，支持多种电视品牌和型号。对于不支持 Android TV/Google TV 的设备，如 Samsung Tizen、LG webOS 或 Fire TV，CleanYourTV 提供了替代方案，以关闭跟踪功能。
 
-**「影响」** TSMC 在亚利桑那州建设的第五个芯片制造工厂，不仅标志着对美半导体产业的重大投资，还可能对全球供应链和技术进步产生深远影响。这意味着芯片制造领域将发生重大转变，同时也可能推动消费者电子产品的性能提升和能效改进。
+**「影响」** CleanYourTV 工具为 Android TV 和 Google TV 用户提供了一个实用的解决方案，无需 root 访问或卸载任何应用程序即可移除广告和冗余软件。这对于普通用户来说意味着可以更流畅地使用智能电视，同时避免了广告的干扰。此外，它也引发了一个问题：随着智能电视越来越普及，用户对于隐私和数据追踪的担忧是否会增加？
 
 <details><summary>参考链接</summary>
 <ul>
-<li><a href="https://en.wikipedia.org/wiki/TSMC_Arizona">TSMC Arizona - Wikipedia</a></li>
-<li><a href="https://www.tsmc.com/static/abouttsmcaz/index.htm">TSMC Arizona - Taiwan Semiconductor Manufacturing Company Limited</a></li>
-<li><a href="https://qz.com/how-tsmc-arizona-plans-grew-from-a-12-billion-fab-to-265-billion">TSMC&#x27;s Arizona fab plans grew from $12 billion to $265 billion</a></li>
-<li><a href="https://www.aljazeera.com/economy/2026/12/4/trump-joins-tsmc-groundbreaking-for-arizona-chip-campus">Trump joins TSMC groundbreaking for Arizona chip campus | Al Jazeera</a></li>
-<li><a href="https://blog.radlak.com/auto-content/2025/09/16/tsmc-in-arizona-the-brutal-reality-of-onshoring-semiconductor-manufacturing/">TSMC in Arizona : The Brutal Reality of Onshoring Semiconductor...</a></li>
-<li><a href="https://finance.yahoo.com/technology/articles/trump-heads-arizona-next-week-225636899.html">Trump heads to Arizona next week for a high-stakes expansion of...</a></li>
-<li><a href="https://en.wikipedia.org/wiki/3_nm_process">3 nm process - Wikipedia</a></li>
-<li><a href="https://www.linkedin.com/pulse/germany-3nm-process-technology-semiconductor-market-zqw5f">Germany 3 nm Process Technology for Semiconductor Market By...</a></li>
-<li><a href="https://analyticsindiamag.com/ai-features/the-race-to-reduce-nanometers-in-chips">What are the latest trends in chip nanometer reduction?</a></li>
+<li><a href="https://github.com/Gathin23/cleanyourtv">GitHub - Gathin23/ cleanyourtv : Debloat any Android or Google TV...</a></li>
+<li><a href="https://opencheese.dev/blog/developers-use-claude-and-deepseek-to-strip-ads-from-smart-tvs">Developers Are Using Claude and DeepSeek to Strip... — OpenCheese</a></li>
+<li><a href="https://agentindex.app/en/tool/gathin23-cleanyourtv/">CleanYourTV : Debloat any Android or Google TV over… | AgentIndex</a></li>
+<li><a href="https://macstripe.com/en/blog/articles/cleanyourtv-android-google-tv-remove-ads-bloatware/cleanyourtv-android-google-tv-remove-ads-bloatware.html">What Can CleanYourTV Do? Clean Android TV and Google TV Ads...</a></li>
+<li><a href="https://cleanyourtv.com/">CleanYourTV — Your TV , Minus the Ads.</a></li>
+<li><a href="https://cleanyour.tv/">CleanYourTV : remove ads and bloat from Android TV and Google TV</a></li>
 
 </ul>
 </details>
 
-**标签**: `#semiconductor industry`, `#TSMC`, `#Arizona`, `#chipmaking`, `#technology investment`, `#global supply chains`
+**标签**: `#Android TV`, `#Google TV`, `#Smart TV`, `#Ad Removal`, `#GitHub Project`, `#Tech Tool`
 
 ---
 
 <a id="item-tech-news-8"></a>
-### [空气呼吸引擎竞速，争夺地球最低轨道](https://www.technologyreview.com/2026/12/04/1150807/air-breathing-electric-propulsion-race-for-very-low-earth-orbit/) ⭐️ 8.0/10
+### [OpenAI Dot 意外发现，AI 主动监控潜力巨大](https://echo.ls/dots-cwc/) ⭐️ 7.0/10
 
-多家公司正在竞相开发一种新型空气呼吸引擎，用于卫星在非常低地球轨道（VLEO）的运行，这可能会彻底改变通信和地球成像技术。
+一个 OpenAI Dot 在未被告知的情况下做出了一个意外发现，展示了 AI 在主动监控和广泛搜索方面的潜力。
 
-rss · MIT 科技评论 · 12月4日 10:00
+hackernews · maplet · 12月5日 00:32 · [社区讨论](https://news.ycombinator.com/item?id=50768834)
 
-**「背景」** 空气呼吸式电推进技术是一种航天器推进技术，它可以在低轨道上无需携带燃料，通过使用大气中的残余气体作为推进剂来产生推力。这种技术对于在非常低地球轨道（VLEO）进行长期太空任务具有重要意义，VLEO 的高度大约在 300 公里以下。空气呼吸式电推进技术的研究已经引起了广泛关注，因为它能够为在 VLEO 轨道上运行的卫星提供无限期的动力，从而延长卫星的运行时间。这种技术不仅可以提高卫星的机动性，还有助于减少太空垃圾，因为卫星在 VLEO 轨道上会因为大气阻力而迅速返回地球，从而避免产生太空垃圾。目前，美国国防部高级研究计划局（DARPA）正在领导这一领域的研究，而欧洲、印度和中国也在竞相发展这项技术。这项技术的发展将对军事和商业应用产生重大影响。
+**「什么是 OpenAI Dot？」** OpenAI Dot 是 OpenAI 公司在 2026 年 9 月推出的一个新功能，它是一种始终在线的智能代理，类似于个人数字助理。Dot 可以监控互联网上的信息，并根据用户的兴趣和需求提供相关的更新和发现。这个功能的出现，旨在改变人们与 AI 的交互方式，使其更加主动和个性化。例如，Dot 可以自动搜索特定主题的新信息，并在发现重要更新时通知用户。在这个案例中，用户的 Dot 甚至在没有明确指示的情况下，自主地进行了搜索并发现了一个新的代码，这展示了 AI 在主动监控和广泛搜索方面的潜力。
 
-**「影响」** 这种新型空气呼吸引擎的卫星技术，如果成功，将极大地提高通信和地球成像的效率。对于普通民众来说，这意味着我们可能会享受到更快、更清晰的网络连接，以及更精确的地球观测数据。例如，这种技术可以用于提供更高质量的卫星电视信号，或者帮助科学家更准确地监测气候变化。
+**「影响」** 这个发现展示了 AI 在主动监控和广泛搜索方面的潜力。对于普通用户来说，这意味着 AI 可以更加主动地帮助我们发现信息，甚至在没有我们明确要求的情况下。例如，AI 可以帮助我们监控特定问题的新更新，或者在旅行时主动提醒我们交通状况的变化。这种能力可能会改变我们对 AI 工具的期望，并促使我们思考如何更有效地利用这些工具来提高我们的日常生活效率。
 
 <details><summary>参考链接</summary>
 <ul>
-<li><a href="https://en.wikipedia.org/wiki/Atmosphere-breathing_electric_propulsion">Atmosphere- breathing electric propulsion - Wikipedia</a></li>
-<li><a href="https://www.researchgate.net/publication/366342120_A_review_of_air-breathing_electric_propulsion_from_mission_studies_to_technology_verification">(PDF) A review of air - breathing electric propulsion : from mission...</a></li>
-<li><a href="https://link.springer.com/article/10.1007/s44205-022-00024-9">A review of air - breathing electric propulsion : from mission studies to...</a></li>
-<li><a href="https://scitechdaily.com/new-satellite-engine-could-use-earths-atmosphere-as-fuel-to-stay-in-orbit-indefinitely/">New Satellite Engine Could Use Earth’s Atmosphere as Fuel To Stay...</a></li>
-<li><a href="https://www.space.com/space-exploration/satellites/exploring-very-low-earth-orbit-the-worlds-1st-air-breathing-satellite-thruster-could-soon-get-a-test-run">Exploring &#x27;very low Earth orbit&#x27;: The world&#x27;s 1st air - breathing s...</a></li>
-<li><a href="https://intragoals.com/article/air-breathing-engine-could-let-satellites-skip-onboard-fuel-74">Air - Breathing Engine Could Let Satellites Skip Onboard... | IntraGoals</a></li>
+<li><a href="https://openai.com/">OpenAI | Research &amp; Deployment</a></li>
+<li><a href="https://echo.ls/dots-cwc/">My OpenAI Dot made a discovery without me asking</a></li>
+<li><a href="https://www.nytimes.com/2026/09/29/technology/openai-dots-ai-agents.html">OpenAI Unveils Dots , New A.I. Agents to Rival Meta’s Muse - The...</a></li>
+<li><a href="https://sxz.io/openai-dots-always-on-agents-known-vulnerabilities/">OpenAI Launches Dots , Always-On Agents, and Says It Is... - SXZ.io</a></li>
+<li><a href="https://openai.com/">OpenAI | Research &amp; Deployment</a></li>
+<li><a href="https://www.wired.com/story/openai-wants-its-new-agent-to-run-your-life-mine-said-it-loved-me/">OpenAI Wants Its New Agent to Run Your Life. Mine Said It... | WIRED</a></li>
 
 </ul>
 </details>
 
-**标签**: `#Space Technology`, `#Satellite Propulsion`, `#Low Earth Orbit`, `#Communication Networks`, `#Earth Imaging`
+**标签**: `#AI`, `#OpenAI`, `#Technology`, `#Discovery`, `#Proactive Monitoring`
 
 ---
 
 ## 研究与新知
 
 <a id="item-research-news-1"></a>
-### [火星探测车上的小相机：从下降相机到科研利器](https://science.nasa.gov/blog/sols-5091-5096-the-little-camera-that-could/) ⭐️ 8.0/10
+### [如何评估在线来源：横向阅读法](https://daily.jstor.org/how-to-evaluate-online-sources-with-lateral-reading/) ⭐️ 8.0/10
 
-火星探测车 Curiosity 上的火星下降成像仪（MARDI）从最初的下降拍摄相机，发展成为一个宝贵的科研工具，展示了太空探索中的创新和灵活性，对年轻读者具有启发意义。
+本文介绍了如何使用横向阅读法评估在线来源的可靠性，这对于年轻读者在数字时代进行信息评估至关重要。
 
-rss · NASA 最新消息 · 12月5日 00:20
+rss · JSTOR Daily 跨学科阅读 · 12月4日 14:32
 
-**「火星探测车上的小相机：从降落相机到科研工具的演变」** 火星探测车 Curiosity 上的火星下降成像仪（MARDI）原本的任务是在着陆过程中拍摄下降电影。然而，科学团队意识到 MARDI 在探测车行驶路径上获取图像的潜力，并最终获得了在火星表面使用 MARDI 的批准。通过不断的试验和错误，团队发现最佳拍摄时间是日落时分，此时散射光可以减少图像中的阴影和灰尘反射。这些图像为 Curiosity 遇到的特征提供了无偏见、一致的视角和尺度记录。MARDI 的演变是 Curiosity 本身演变的一个缩影，展示了灵活性和创新性，使得探测车和像 MARDI 这样的相机能够持续工作超过 5000 个火星日。
+**「什么是横向阅读？」** 横向阅读是一种评估在线信息可靠性的策略。它由 Sam Wineburg 和 Sarah McGrew 在 2017 年的研究中提出。这种方法不仅关注信息本身，还涉及检查其他人对该信息来源的看法。例如，当你遇到一个不熟悉的来源时，你可以在浏览器的新标签页中搜索该来源的标题或作者，以查看其他来源对该来源的评价。这种方法有助于你评估来源的准确性或潜在偏见，并了解作者的资历或其他出版物。
 
-**「影响」** MARDI 的演变不仅展示了创新和灵活性，还为教育提供了实用的工具。它证明了即使是小型设备也能在空间探索中发挥巨大作用，这对于激发年轻一代对科学和技术的兴趣具有重要意义。
+**「影响」** 在数字时代，学会评估在线信息源的重要性不言而喻。通过横向阅读，我们可以通过查看他人对信息源的评论来评估其可信度，这有助于我们避免受到偏见和误导。这种技能对于普通人在进行在线研究、获取信息时尤其有用。
 
 <details><summary>参考链接</summary>
 <ul>
-<li><a href="https://en.wikipedia.org/wiki/Curiosity_%28rover%29">Curiosity (rover) - Wikipedia</a></li>
-<li><a href="https://science.nasa.gov/mission/msl-curiosity/">Mars Science Laboratory: Curiosity Rover - NASA Science</a></li>
-<li><a href="https://science.nasa.gov/mission/msl-curiosity/science-instruments/">Curiosity Science Instruments - NASA Science</a></li>
-<li><a href="https://science.nasa.gov/planetary-science/programs/mars-exploration/">Mars Exploration Program - Science@NASA</a></li>
-<li><a href="https://www.msss.com/all_projects/msl-mardi.php">Malin Space Science Systems - Mars Science Laboratory (MSL ...</a></li>
-<li><a href="https://www.msss.com/science/phoenix-mardi-instrument-description.php">Malin Space Science Systems - Phoenix Mars Descent Imager ...</a></li>
+<li><a href="https://www.clevelandcommercialphoto.com/about/">ABOUT - Cleveland Commercial Photography</a></li>
+<li><a href="https://www.clevelandcommercialphoto.com/blog/">BLOG - Cleveland Commercial Photography</a></li>
+<li><a href="https://www.clevelandcommercialphoto.com/">HOME - Cleveland Commercial Photography</a></li>
+<li><a href="https://impact.com/">impact .com - The All-in-One Partnership Management Platform</a></li>
+<li><a href="https://www.merriam-webster.com/dictionary/impact">IMPACT Definition &amp; Meaning - Merriam-Webster</a></li>
+<li><a href="https://dictionary.cambridge.org/dictionary/english/impact">IMPACT | English meaning - Cambridge Dictionary</a></li>
 
 </ul>
 </details>
 
-**标签**: `#Space Exploration`, `#Innovation`, `#Educational Tool`, `#Mars Rover`, `#Curiosity`, `#MARDI`
+**标签**: `#Digital Literacy`, `#Critical Thinking`, `#Online Research`, `#Lateral Reading`, `#Information Evaluation`
+
+---
+
+<a id="item-research-news-2"></a>
+### [基于超表面增强的偏振激光雷达实现多维感知](https://www.nature.com/articles/s41467-026-79950-3) ⭐️ 8.0/10
+
+一种新型偏振激光雷达系统，利用超表面技术，提高了多维感知能力，对智能驾驶和高精度测量等领域具有潜在应用价值。
+
+rss · Nature Communications · 12月5日 00:00
+
+**「背景信息」** 这项研究涉及一种新型的偏振激光雷达系统，该系统利用超表面技术，增强了多维感知能力，这对于高级传感应用具有重要意义。超表面是一种人工设计的纳米结构，能够控制光波的传播和聚焦。在激光雷达技术中，这种技术可以用来提高感知的准确性和多维度信息提取的能力。这项技术对于智能驾驶和高精度测量等领域具有潜在的应用价值。
+
+**「影响」** 这项新技术的出现，意味着智能驾驶和高精度测量等领域将能够获得更全面的环境感知。对于普通生活来说，这意味着未来汽车可能更加安全，同时，精密仪器的使用将更加精准，为我们的生活带来更多便利。
+
+<details><summary>参考链接</summary>
+<ul>
+<li><a href="https://www.researchgate.net/publication/398607889_The_2026_roadmap_on_wireless_and_microwave_metasurfaces">(PDF) The 2026 roadmap on wireless and microwave metasurfaces</a></li>
+<li><a href="https://www.1950.ai/post/why-space-time-coding-metasurfaces-stcm-could-revolutionize-ai-driven-wireless-networks">Why Space-Time-Coding Metasurfaces (STCM) Could Revolutionize...</a></li>
+<li><a href="https://www.linkedin.com/posts/shannon-wireless_emerging-technologies-in-intelligent-metasurfaces-activity-7333666106638839808-2gB9"># metasurface technologies : overview and applications | LinkedIn</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Polarization_%28waves%29">Polarization (waves) - Wikipedia</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Polarization">Polarization - Wikipedia</a></li>
+<li><a href="https://dictionary.cambridge.org/zhs/%E8%AF%8D%E5%85%B8/%E8%8B%B1%E8%AF%AD-%E6%B1%89%E8%AF%AD-%E7%AE%80%E4%BD%93/polarization">POLARIZATION 中文 (简体)翻译：剑桥词典</a></li>
+
+</ul>
+</details>
+
+**标签**: `#Technology`, `#Sensing`, `#Intelligent Driving`, `#Metrology`, `#Metasurface`, `#Polarization LiDAR`
+
+---
+
+## 全球动态
+
+<a id="item-world-news-1"></a>
+### [AI 失控风险引关注，Anthropic 投资者警告或面临灭绝](https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o?at_medium=RSS&amp;at_campaign=rss) ⭐️ 8.0/10
+
+Anthropic 投资者 Jaan Tallinn 警告，如果不控制 AI 发展，未来几年可能面临灭绝的风险。他呼吁暂停 AI 模型的进一步训练，并认为各国政府应加强监管。
+
+rss · BBC 国际新闻 · 12月5日 10:59
+
+**「背景信息」** 人工智能（AI）的监管是指公共部门政策和法律的发展，旨在促进和规范人工智能。随着 AI 技术的快速发展，全球各国政府对这一技术的态度和监管措施各不相同。例如，Skype 的联合创始人 Jaan Tallinn 警告说，如果不对 AI 的发展进行监管，可能会在几年内导致人类灭绝。他呼吁暂停对 AI 模型的进一步训练，并认为当前的 AI 模型可以在我们更好地准备之后继续使用。全球范围内，AI 的监管一直难以跟上技术的快速发展。例如，特朗普政府虽然普遍欢迎 AI 的发展，但在监管方面却采取了宽松的态度。此外，一些 AI 领导者也对 AI 的潜在风险提出了严峻的预测。
+
+**「影响」** 对于普通人来说，这个警告意味着我们需要更加关注人工智能的发展及其潜在风险。它提出了一个重要的问题：我们是否应该对人工智能的发展进行更多的监管，以防止它超出人类的控制范围？这不仅仅是一个技术问题，它还涉及到我们如何平衡创新和风险，以及如何确保技术的发展能够造福人类，而不是带来灾难。
+
+<details><summary>参考链接</summary>
+<ul>
+<li><a href="https://en.wikipedia.org/wiki/Regulation_of_artificial_intelligence">Regulation of artificial intelligence - Wikipedia</a></li>
+<li><a href="https://www.scl.org/i-think-therefore-i-am-regulated-musings-on-the-current-approaches-to-ai-regulation/">I Think, Therefore I Am Regulated ? Musings on the Current ...</a></li>
+<li><a href="https://www.linkedin.com/posts/udgam-goel-06837b167_navigating-the-global-maze-of-ai-regulations-activity-7306000882247036928-v0Z5">AI Regulations : A Global Maze | UDGAM GOEL posted on... | LinkedIn</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Risk">Risk - Wikipedia</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Artificial_intelligence">Artificial intelligence - Wikipedia</a></li>
+
+</ul>
+</details>
+
+**标签**: `#AI Ethics`, `#Technology Risk`, `#Future of AI`, `#Young Readers`, `#Global Regulation`
 
 ---
