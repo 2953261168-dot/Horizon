@@ -5,38 +5,38 @@ date: 2026-12-18
 lang: zh
 ---
 
-> 从 4764 条内容中筛选出 20 条重要资讯。
+> 从 4704 条内容中筛选出 20 条重要资讯。
 
 ---
 
 **生活与社会**
-1. [如何帮助安东尼·约书亚在 12 个回合中保持体力与提森·富里对决](#item-life-news-1) ⭐️ 8.0/10
-2. [发现环绕太阳系外行星的“外卫星”：寻找外星生命的潜在新目标](#item-life-news-2) ⭐️ 8.0/10
-3. [美国森林管理局收购塔霍湖大片土地，创环保纪录](#item-life-news-3) ⭐️ 8.0/10
+1. [如何帮助安东尼·约书亚在 12 个回合中保持耐力以对抗提森·富里](#item-life-news-1) ⭐️ 8.0/10
+2. [老年足球：让运动员在晚年继续在场上竞技](#item-life-news-2) ⭐️ 8.0/10
+3. [发现环绕太阳系外行星的“外卫星”：寻找外星生命的潜在新目标](#item-life-news-3) ⭐️ 8.0/10
 
 **文化与热议**
-1. [喜剧演员 Rhod Gilbert 资助 BBC 的 Elis James](#item-culture-news-1) ⭐️ 8.0/10
-2. [千年史诗重现：120 行失落篇章揭示巴比伦毁灭之谜](#item-culture-news-2) ⭐️ 8.0/10
-3. [2026 年：政治意识流流行音乐的崛起](#item-culture-news-3) ⭐️ 8.0/10
-4. [新港店主拒绝从 Banksy 画作中获利](#item-culture-news-4) ⭐️ 8.0/10
-5. [早期宇宙中最接近的黑洞对：距离仅 570 光年](#item-culture-news-5) ⭐️ 8.0/10
+1. [千年史诗重现：120 行失落篇章揭示巴比伦毁灭之谜](#item-culture-news-1) ⭐️ 8.0/10
+2. [2026 年英国最佳电影：第一名——《Minotaur》](#item-culture-news-2) ⭐️ 8.0/10
+3. [新港店主无意快速盈利，希望将 Banksy 画作公开展示](#item-culture-news-3) ⭐️ 8.0/10
+4. [《复仇者联盟：末日》创预售纪录，《沙丘 3》预演票房达 1900 万美元](#item-culture-news-4) ⭐️ 8.0/10
+5. [早期宇宙中最接近的黑洞对：揭示宇宙奥秘的关键](#item-culture-news-5) ⭐️ 8.0/10
 
 **财经新闻**
 1. [美联储研究论文：主要货币政策冲击](#item-finance-news-1) ⭐️ 8.0/10
-2. [欧洲央行加息应对通胀](#item-finance-news-2) ⭐️ 8.0/10
+2. [中国时尚品牌崛起：从国内冠军到全球挑战者](#item-finance-news-2) ⭐️ 7.0/10
+3. [欧洲央行加息应对通胀](#item-finance-news-3) ⭐️ 7.0/10
 
 **AI 与有趣工具**
-1. [Mistral AI 发布 NemoChonks，高效 AI 模型引领新趋势](#item-tech-news-1) ⭐️ 8.0/10
-2. [告别 Electron：Rune v2.6.0 带来更快的桌面和网页应用](#item-tech-news-2) ⭐️ 8.0/10
-3. [全球为何担忧中国对稀土的控制？](#item-tech-news-3) ⭐️ 8.0/10
-4. [MIT 研究：小型设备上训练 AI 模型，保持训练笔记简洁](#item-tech-news-4) ⭐️ 7.0/10
-5. [开发者如何利用 Frontier AI 代理将想法变为模拟：NVIDIA Omniverse 的实践案例](#item-tech-news-5) ⭐️ 7.0/10
-6. [OpenAI 发布全球大选后报告：ChatGPT 助力选举公正](#item-tech-news-6) ⭐️ 7.0/10
-7. [欧洲运营的免费后量子 CA：Magnolia](#item-tech-news-7) ⭐️ 7.0/10
+1. [Thinking Machines 发布实时 AI 模型有限预览](#item-tech-news-1) ⭐️ 8.0/10
+2. [Mistral AI 发布 NemoChonks：高效 AI 模型引领网络安全新篇章](#item-tech-news-2) ⭐️ 8.0/10
+3. [Rune 更新：告别 Electron，速度提升 100 倍](#item-tech-news-3) ⭐️ 8.0/10
+4. [全球为何担忧中国对稀土的控制？](#item-tech-news-4) ⭐️ 8.0/10
+5. [MIT 研究：为小型设备训练 AI 模型，保持训练笔记简洁](#item-tech-news-5) ⭐️ 7.0/10
+6. [开发者如何利用 Frontier AI 代理将想法转化为模拟](#item-tech-news-6) ⭐️ 7.0/10
 
 **研究与新知**
-1. [NASA 领导层讨论月球基地任务控制](#item-research-news-1) ⭐️ 8.0/10
-2. [人类-人工智能决策中的协议陷阱](#item-research-news-2) ⭐️ 8.0/10
+1. [推理语言模型：一个蓝图](#item-research-news-1) ⭐️ 8.0/10
+2. [受聚四氟乙烯启发的自防水半导体在气体传感中的应用](#item-research-news-2) ⭐️ 8.0/10
 
 **全球动态**
 1. [欧盟对 TikTok 罚款 20 亿欧元，因其‘上瘾’设计](#item-world-news-1) ⭐️ 8.0/10
@@ -46,51 +46,77 @@ lang: zh
 ## 生活与社会
 
 <a id="item-life-news-1"></a>
-### [如何帮助安东尼·约书亚在 12 个回合中保持体力与提森·富里对决](https://theconversation.com/how-i-helped-anthony-joshua-build-the-stamina-to-go-12-rounds-with-tyson-fury-299324) ⭐️ 8.0/10
+### [如何帮助安东尼·约书亚在 12 个回合中保持耐力以对抗提森·富里](https://theconversation.com/how-i-helped-anthony-joshua-build-the-stamina-to-go-12-rounds-with-tyson-fury-299324) ⭐️ 8.0/10
 
-体育科学家 Rhys Morris 分享了他在安东尼·约书亚与提森·富里拳击比赛中训练他的经历，强调了耐力和条件训练在高强度运动中的重要性。
+资深运动科学讲师 Rhys Morris 分享了安东尼·约书亚为与提森·富里的拳击比赛做准备的科学训练方法，强调了耐力和恢复力在高强度运动中的重要性。
 
 rss · The Conversation · 12月17日 14:42
 
-**「背景信息」** 安东尼·约书亚是一位著名的职业拳击手，以其单拳的威力而闻名。在准备与提森·富里的比赛时，作为他的运动科学顾问，作者对约书亚在投出 500 拳后的表现感到好奇。在卡迪夫的比赛中，约书亚在第十二回合的铃声响起时已经投出了 521 拳，其中在最后三分钟内投出了 52 拳，比之前的任何一回合都多。约书亚以点数击败富里，成为世界重量级拳击冠军。在训练营中，他们的目标是赋予约书亚在 12 个回合中保持节奏而不牺牲其击倒力量的耐力。文章中详细介绍了如何通过科学训练来提高拳击手的耐力和条件。
+**「背景」** Rhys Morris 是诺丁汉特伦特大学的一名资深讲师，专注于力量与条件训练。他讨论了如何帮助著名拳击手 Anthony Joshua 为与 Tyson Fury 的对决进行训练，强调了耐力和恢复在高强度运动中的重要性。Morris 教授详细介绍了用于训练的方法和科学测量，这对于对体育科学和健身感兴趣的年轻读者来说可能很有趣。
 
-**「对普通人生活的启示」** 这项研究揭示了高强度运动中耐力和训练的重要性，对于普通人来说，它提醒我们在日常生活中也要注重身体耐力的培养。无论是健身爱好者还是普通工作者，通过科学的方法提高自己的耐力和体能，都有助于提高生活质量和工作效率。
+**「对普通人生活的启示」** 这个案例展示了高强度运动中耐力和恢复力的重要性。对于普通人来说，这意味着在锻炼和日常生活中，关注身体的恢复和适当的休息同样重要。例如，如果你在健身房里进行高强度训练，了解何时以及如何让身体恢复可以帮助你避免过度训练和受伤，同时提高运动效果。
 
 <details><summary>参考链接</summary>
 <ul>
-<li><a href="https://en.wikipedia.org/wiki/Tyson_Fury">Tyson Fury - Wikipedia</a></li>
-<li><a href="https://www.youtube.com/watch?v=WZbdNu07c-c">The Story of Tyson Fury | Boxing Career Highlights - YouTube The Best Highlights &amp; Knockouts from Tyson Fury ... - YouTube Top Stories Tyson Fury - Wikipedia Tyson Fury Boxing Stats &amp; Career Highlights Tyson Fury Highlights and Videos - PBC Boxing | FOX Sports Tyson Fury vs Anthony Joshua full fight video highlights Tyson Fury - BoxRec</a></li>
-<li><a href="https://www.youtube.com/watch?v=e6wYpU0OFhI">The Best Highlights &amp; Knockouts from Tyson Fury ... - YouTube Top Stories Tyson Fury - Wikipedia Tyson Fury Boxing Stats &amp; Career Highlights Tyson Fury Highlights and Videos - PBC Boxing | FOX Sports Tyson Fury vs Anthony Joshua full fight video highlights Tyson Fury - BoxRec</a></li>
-<li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12610346/">Critical Narrative Review of the Applications of Near ...</a></li>
-<li><a href="https://www.mdpi.com/1424-8220/25/21/6798">Critical Narrative Review of the Applications of Near ... - MDPI</a></li>
-<li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC11052892/">Muscle Oximetry in Sports Science: An Updated Systematic ...</a></li>
+<li>ANTHONY JOSHUA’S TRAINING ROUTINE AND DIET PLAN – Fortis</li>
+<li>Train Like Heavyweight Champ Anthony Joshua - Best Boxing Workout</li>
+<li>How to Build a Lean, Muscular Physique like Anthony Joshua&#x27;s</li>
+<li><a href="https://en.wikipedia.org/wiki/Anthony_Joshua">Anthony Joshua - Wikipedia</a></li>
+<li><a href="https://www.youtube.com/watch?v=Kb2TS_BbNvg">TYSON FURY vs ANTHONY JOSHUA : THE REAL TRUTH... - YouTube</a></li>
+<li><a href="https://sportshard.com/sportshard-link-5666/">Tyson Fury &#x27; s trainer thinks he knows why Fury didn’t do well against ...</a></li>
 
 </ul>
 </details>
 
-**标签**: `#sports science`, `#boxing`, `#fitness`, `#conditioning`, `#training`
+**标签**: `#sports science`, `#boxing`, `#fitness`, `#training`, `#Anthony Joshua`, `#Tyson Fury`
 
 ---
 
 <a id="item-life-news-2"></a>
+### [老年足球：让运动员在晚年继续在场上竞技](https://www.npr.org/2026/12/17/nx-s1-6078883/walking-soccer-senior-athletes-old-age-movement-aging) ⭐️ 8.0/10
+
+老年足球运动让老年人能够在安全、有趣的环境中继续享受他们热爱的运动，避免了传统足球运动的风险。
+
+rss · NPR 健康 · 12月17日 10:06
+
+**「背景」** “行走足球”是一种专为老年人设计的足球运动，旨在让他们在享受足球乐趣的同时，避免传统足球运动中的风险。这种运动要求球员以快走的方式代替奔跑，球通常保持在地面附近，不允许头球和身体接触。这种运动起源于英国，由约翰·克鲁特大约 15 年前发明，旨在解决老年人的社交孤立问题并鼓励他们保持活跃。行走足球在全球范围内越来越受欢迎，在美国至少有 23 个州可以玩到这项运动。从健康角度来看，行走足球对关节的冲击较小，有助于预防常见的足球伤害，如前交叉韧带撕裂等。
+
+**「影响」** 对于普通人来说，&\#x27;行走足球&\#x27;的出现提供了一个新的视角，即如何通过调整运动方式来适应不同年龄段的需求。这种足球形式不仅降低了运动伤害的风险，还鼓励老年人保持活跃，增强社交互动。它提醒我们，健康的生活方式不应因年龄而受限，而应通过创新和适应性来持续享受运动带来的乐趣。
+
+<details><summary>参考链接</summary>
+<ul>
+<li>Some older players are opting for &quot;walking soccer&quot; to avoid injury</li>
+<li>Introducing Walking Soccer by Ignis Football Club Founded 2020</li>
+<li>Some older players are opting for &quot;walking soccer&quot; to avoid injury</li>
+<li><a href="https://www.health.harvard.edu/exercise-and-fitness/exercise-trend-alert-walking-soccer">Exercise trend alert: Walking soccer - Harvard Health</a></li>
+<li><a href="https://journal.letterly.io/blog/articles/the-benefits-of-walking-soccer/">The Benefits of Walking Soccer - Letterly Journal</a></li>
+
+</ul>
+</details>
+
+**标签**: `#senior sports`, `#health and fitness`, `#soccer`, `#active aging`, `#social engagement`
+
+---
+
+<a id="item-life-news-3"></a>
 ### [发现环绕太阳系外行星的“外卫星”：寻找外星生命的潜在新目标](https://theconversation.com/exomoons-found-orbiting-planets-beyond-the-solar-system-could-be-places-to-look-for-alien-life-but-astronomers-need-to-confidently-detect-them-first-299074) ⭐️ 8.0/10
 
 天文学家在 2026 年 12 月宣布发现了三颗环绕遥远系外行星的“外卫星”，这为寻找外星生命提供了新的目标。
 
 rss · The Conversation · 12月17日 13:48
 
-**「什么是系外卫星？」** 系外卫星，或称为系外月亮，是指围绕太阳系以外的行星运行的卫星。2026 年 12 月，天文学家声称发现了三颗系外卫星，这表明围绕行星运行的卫星并不仅限于我们的太阳系。这些卫星因为可能成为宇宙中生命存在的新目标而备受关注。目前，我们已知只有地球上有生命存在，但围绕其他恒星的行星搜索已经发现了近 6500 颗系外行星，其中一些看起来可能适合生命存在。这一发现为天体生物学家提供了新的研究目标。
+**「什么是系外卫星」** 系外卫星，或称为“系外月亮”，是指围绕太阳系以外的行星运行的卫星。这些卫星的存在为寻找外星生命提供了新的目标。例如，天文学家在 2026 年 12 月声称发现了三颗系外卫星，如果这一发现得到证实，将表明围绕行星运行的卫星并不仅限于我们的太阳系。系外卫星的研究对于理解宇宙中生命的分布具有重要意义。
 
-**「影响」** 天文学家发现环绕遥远系外行星的“系外卫星”，这为寻找外星生命提供了新的目标。这一发现可能意味着，在太阳系之外，存在与地球相似的卫星，它们可能拥有适宜生命存在的条件。这一进展不仅激发了人们对宇宙生命的好奇心，也为未来的太空探索和生命科学研究提供了新的方向。
+**「影响」** 这一发现可能改变我们对寻找外星生命的看法。如果这些围绕遥远行星的卫星确实存在，它们可能成为寻找外星生命的潜在目标。这不仅仅是一个科学问题，它还引发了一个关于生命可能性的哲学问题：如果宇宙中有其他生命形式，它们可能是什么样的？这对我们理解自己在宇宙中的位置有着深远的意义。
 
 <details><summary>参考链接</summary>
 <ul>
-<li><a href="https://en.wikipedia.org/wiki/Exoplanet">Exoplanet - Wikipedia</a></li>
-<li><a href="https://science.nasa.gov/exoplanets/">Exoplanets - NASA Science</a></li>
-<li><a href="https://www.esa.int/articles/about-us/directorates/science/exoplanets/how-to-find-an-exoplanet">How to find an exoplanet</a></li>
-<li><a href="https://en.wikipedia.org/wiki/Exomoon">Exomoon - Wikipedia</a></li>
-<li><a href="https://www.aanda.org/articles/aa/full_html/2026/10/aa61276-26/aa61276-26.html">That’s no moon: Exomoon survival and detection limitations</a></li>
-<li><a href="https://www.emergentmind.com/topics/exomoon">Exomoons : Natural Satellites of Exoplanets</a></li>
+<li>Exoplanet mission timeline - ESA</li>
+<li>The First Evidence of Exoplanets Was Recorded in 1917... A hundred ...</li>
+<li>Exoplanets - Las Cumbres Observatory</li>
+<li>Newly discovered &quot;exomoon&quot; challenges cosmic labels</li>
+<li>Survival of Exomoons Around Exoplanets - IOPscience</li>
+<li>New Exomoon Detection Technique | IFLScience</li>
 
 </ul>
 </details>
@@ -99,162 +125,142 @@ rss · The Conversation · 12月17日 13:48
 
 ---
 
-<a id="item-life-news-3"></a>
-### [美国森林管理局收购塔霍湖大片土地，创环保纪录](https://www.theguardian.com/us-news/2026/dec/17/us-forest-service-lake-tahoe-conservation-deal) ⭐️ 8.0/10
-
-美国森林管理局成功收购了加利福尼亚州塔霍湖附近的一大片土地，这是该地区历史上最大的环保交易之一。此举受到环保倡导者的热烈欢迎，旨在保护这片土地不受房地产开发，支持野生动物栖息地，促进生态恢复和可持续休闲活动。
-
-rss · The Guardian 环境 · 12月17日 14:00
-
-**「背景信息」** 美国森林管理局近期在加利福尼亚州 Lake Tahoe 附近购买了一片广阔的土地，这是该地区历史上最大的保护交易之一。这片土地的面积达到 7,539 英亩，旨在防止房地产开发，支持野生动物栖息地，促进生态恢复和可持续娱乐。这一举措得到了公众土地倡导者的热烈欢迎，他们曾积极游说以保护这片开放空间。此外，加利福尼亚州塔霍湖 conservancy 负责管理 4,700 个州立财产，致力于恢复和提升塔霍湖盆地的自然和娱乐资源。塔霍湖的保育故事也正在激励和指导许多类似的保护项目。
-
-**「影响」** 美国森林管理局购买的这个大片土地，对于保护野生动植物的栖息地以及生态恢复具有重要意义。这不仅有助于维持湖塔霍地区的生态平衡，也为生态旅游和可持续休闲活动提供了支持。对于普通民众来说，这意味着我们有机会在享受自然美景的同时，也能为保护环境做出贡献。
-
-<details><summary>参考链接</summary>
-<ul>
-<li><a href="https://tahoe.ca.gov/">Tahoe Conservancy</a></li>
-<li><a href="https://calmatters.org/environment/2025/03/lake-tahoe-clarity-development/">Lake Tahoe still murky after decades of efforts and billions spent...</a></li>
-<li><a href="https://www.sierrasun.com/opinion/opinion-conservation-partnerships-are-an-opportunity-to-bridge-divides/">Opinion: Conservation partnerships are an... | SierraSun.com</a></li>
-<li><a href="https://www.ser.org/">Society for Ecological Restoration</a></li>
-<li><a href="https://www.researchgate.net/publication/343999181_Ecological_restoration_impact_on_total_terrestrial_water_storage">(PDF) Ecological restoration impact on total terrestrial water storage</a></li>
-<li><a href="https://slingshotcollective.org/5-looking-deeper-why-is-lake-tahoe-clarity-declining/">5 – Looking Deeper – Why is Lake Tahoe clarity declining? – Slingshot</a></li>
-
-</ul>
-</details>
-
-**标签**: `#conservation`, `#environmental protection`, `#land acquisition`, `#ecological restoration`, `#wildlife habitats`
-
----
-
 ## 文化与热议
 
 <a id="item-culture-news-1"></a>
-### [喜剧演员 Rhod Gilbert 资助 BBC 的 Elis James](https://www.bbc.co.uk/news/articles/c8e3969k2r59o?at_medium=RSS&amp;at_campaign=rss) ⭐️ 8.0/10
+### [千年史诗重现：120 行失落篇章揭示巴比伦毁灭之谜](https://www.smithsonianmag.com/smart-news/for-decades-modern-wars-prevented-researchers-from-learning-more-about-this-bloody-3000-year-old-babylonian-epic-poem-they-recovered-120-lost-lines-and-a-plot-twist-for-the-ages-180990078/) ⭐️ 8.0/10
 
-喜剧演员 Rhod Gilbert 在 Elis James 的职业生涯早期资助了他，帮助他还清了透支款，展现了喜剧行业内的互助精神。
+研究人员从 3000 年前的巴比伦史诗《埃拉史诗》中恢复了 120 行失落的内容，揭示了巴比伦被阿兰人和苏特人毁灭的新解读，以及巴比伦守护神对毁灭的命令。
 
-rss · BBC 文化娱乐 · 12月17日 18:31
+rss · Smithsonian 历史与文化 · 12月17日 22:51
 
-**「背景信息」** Rhod Gilbert 是一位来自卡马森的威尔士喜剧演员和电视及广播主持人。他在 2005 年获得了 Perrier 最佳新人奖的提名。Elis James，同样来自卡马森，是一位播客主持人。两人在 Elis James 和 John Robins 的播客上讲述了他们之间的故事。Rhod Gilbert 在 Elis James 的职业生涯早期帮助他解决了透支问题，这显示了喜剧行业内部的支持性社区。Rhod Gilbert 在 2022 年被诊断出患有第四期癌症，但他继续进行喜剧表演，并在 2023 年 10 月接受了第一次清晰的扫描。
+**「背景」** 《埃拉史诗》是一部约 3000 年前的巴比伦史诗诗篇，讲述了愤怒的神明和文明崩溃的故事。这首诗最初是在公元前 2 千年左右创作的，后来在巴比伦和亚述等地流传了数百年。由于历史原因，这首诗的许多部分已经失传。最近，研究人员利用人工智能辅助数据库和重新发现的楔形文字泥板，成功恢复了 120 行失传的文本，揭示了巴比伦被亚兰人和苏特人入侵和摧毁的新解释。这些发现为巴比伦历史和文化提供了新的见解，并展示了古代文学领域的突破性成就。
 
-**「影响」** 这个故事提醒我们，即使在竞争激烈的喜剧行业中，友情和互助也是至关重要的。它鼓励年轻人认识到，在追求梦想的过程中，相互支持和帮助可以带来巨大的力量和改变。
+**「影响」** 这项发现不仅丰富了我们对巴比伦历史的理解，还揭示了古代文明对神权的看法。它提醒我们，即使是最古老的文献也能为我们提供关于人类历史和信仰的新视角。
 
 <details><summary>参考链接</summary>
 <ul>
-<li><a href="https://en.wikipedia.org/wiki/Rhod_Gilbert">Rhod Gilbert - Wikipedia</a></li>
-<li><a href="https://www.theguardian.com/stage/2023/jan/02/rhod-gilbert-cancer-humour-welsh-standup">Rhod Gilbert: ‘I think about my cancer 24/7. But... | The Guardian</a></li>
-<li><a href="https://www.youtube.com/watch?v=oHv__ouJl6w">Rhod Gilbert Explains The MeanIng Behind His Special - YouTube</a></li>
-<li>Elis James and John Robins podcast with Rhod Gilbert - Facebook</li>
-<li>#601 - Rhod Gilbert, Noseballs... - Elis James and John Robins - Apple Podcasts</li>
-<li>Rhod Gilbert defers the Cymru Connection to Elis James - YouTube</li>
+<li><a href="https://en.wikipedia.org/wiki/Epic_of_Gilgamesh">Epic of Gilgamesh - Wikipedia</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Ludlul_b%C4%93l_n%C4%93meqi">Ludlul bēl nēmeqi - Wikipedia</a></li>
+<li><a href="https://www.worldhistory.org/article/225/enuma-elish---the-babylonian-epic-of-creation---fu/">Enuma Elish - The Babylonian Epic of Creation - Full Text For Decades, Modern Wars Prevented Researchers From Learning ... Ludlul bēl nēmeqi - Wikipedia 120 Lost Verses of Ancient Mesopotamian Epic Rewrite the ... Babylonian Literature, Myths and Scholarly Texts Babylonian Epic of Creation | Oxford Classical Dictionary ...</a></li>
+<li>Babylonian religion - Wikipedia</li>
+<li>Babylonian Gods: Myths of Wisdom, Power, and Creation</li>
+<li>The Gods Of Babylon [Chapter I]</li>
+<li>Newly Deciphered Babylonian Verses Reveal How Assyrian Kings Tainted an Ancient Literary Masterpiece | Arkeonews</li>
+<li>Erra (god) - Wikipedia</li>
+<li>(PDF) N.N. May 2026 THE POEM OF ERRA, THE EPIC OF HEALERS | Academia</li>
 
 </ul>
 </details>
 
-**标签**: `#Comedy`, `#Kindness`, `#Resilience`, `#Career`, `#Community`
+**标签**: `#Babylonian Epic`, `#Ancient Literature`, `#Historical Discovery`, `#AI in Archaeology`, `#Cuneiform Tablets`
 
 ---
 
 <a id="item-culture-news-2"></a>
-### [千年史诗重现：120 行失落篇章揭示巴比伦毁灭之谜](https://www.smithsonianmag.com/smart-news/for-decades-modern-wars-prevented-researchers-from-learning-more-about-this-bloody-3000-year-old-babylonian-epic-poem-they-recovered-120-lost-lines-and-a-plot-twist-for-the-ages-180990078/) ⭐️ 8.0/10
+### [2026 年英国最佳电影：第一名——《Minotaur》](https://www.theguardian.com/film/2026/dec/18/best-films-of-2026-in-the-uk-no-1-minotaur) ⭐️ 8.0/10
 
-研究人员从 3000 年前的巴比伦史诗《埃拉史诗》中恢复了 120 行失落的内容，揭示了巴比伦被阿兰人和苏特人毁灭的新解读，以及一个关于巴比伦守护神命令其毁灭的惊人转折。
+2026 年英国最佳电影第一名是《Minotaur》，这部由安德烈·祖亚金采夫执导的剧情片深入探讨了战争对俄罗斯夫妇生活的影响，为年轻读者提供了深刻的文化分析。
 
-rss · Smithsonian 历史与文化 · 12月17日 22:51
+rss · The Guardian 电影 · 12月18日 06:00
 
-**「背景」** 《埃拉史诗》是一部约 3000 年前的巴比伦史诗诗篇，讲述了愤怒的神明和文明崩溃的故事。这首诗最初可能是在公元前 2 千年至公元前 1 千年之间创作的。随着时间的推移，这个故事逐渐失传，写有这首诗的泥板碎片也散失了。最近，研究人员利用人工智能辅助数据库和重新发现的楔形文字泥板，从这部史诗中恢复了 120 行以前未知的内容，揭示了巴比伦在公元前 11 世纪被亚兰人和苏特人入侵和摧毁的新解释。这个情节转折是，巴比伦的守护神竟然下令摧毁自己的城市。这项发现为理解古代历史和文化提供了新的见解，对理解巴比伦人对自身毁灭的看法具有重要意义。
+**「电影《Minotaur》背景」** 《Minotaur》是一部由安德烈·萨金塞夫执导的俄罗斯剧情片，该片深入探讨了战争对一对俄罗斯夫妇生活的影响。导演萨金塞夫以其独特的视角和深刻的主题，将这部影片打造成了一部杰出的作品。影片以 1969 年查布洛的黑色剧情片《不忠的女人》为灵感，融入了果戈里的《死魂灵》和牛头怪的牺牲仪式，展现了俄罗斯中产阶级在战争中的生活状态。影片通过细腻的叙事，揭示了战争对人们心灵深处的创伤，为年轻观众提供了深刻的文化分析。
 
-**「影响」** 这项发现不仅丰富了我们对古代巴比伦文化的理解，还揭示了巴比伦毁灭的新视角。它提醒我们，即使是古代文献，也可能隐藏着关于历史和宗教的新见解，这些见解可能会颠覆我们已有的认知。
+**「影响」** 电影《Minotaur》通过展现战争对俄罗斯夫妇生活的影响，为年轻读者提供了深刻的文化分析。这部电影不仅揭示了战争带来的破坏和创伤，还探讨了普通人在战争背景下的心理变化和社会适应。对于年轻观众来说，这不仅仅是一部电影，更是一次对战争与和平、个人与社会关系的深刻反思。
 
 <details><summary>参考链接</summary>
 <ul>
-<li><a href="https://en.wikipedia.org/wiki/Marduk">Marduk - Wikipedia</a></li>
-<li><a href="https://www.sott.net/article/509982-Erra-Epic-The-Babylonian-counterpart-to-the-Iliad">Erra Epic : The Babylonian counterpart to the Iliad... — Sott.net</a></li>
-<li><a href="https://nypost.com/2026/12/17/science/ai-restoration-of-the-3000-year-old-erra-epic-reveals-divine-plan-of-destruction/">AI restoration of the 3,000-year-old Erra Epic reveals divine plan of...</a></li>
-<li><a href="https://en.wikipedia.org/wiki/Erra_%28god%29">Erra (god) - Wikipedia</a></li>
-<li><a href="https://www.sott.net/article/509982-Erra-Epic-The-Babylonian-counterpart-to-the-Iliad">Erra Epic : The Babylonian counterpart to the Iliad — Secret History</a></li>
-<li><a href="https://phys.org/news/2026-12-babylonian-erra-epic-previously-unknown.html">Babylonian Erra Epic : 120 previously unknown lines discovered</a></li>
+<li>Andrey Zvyagintsev Movies List | Rotten Tomatoes | Rotten Tomatoes</li>
+<li>Andrey Zvyagintsev – Movies, Bio and Lists on MUBI</li>
+<li>Andrey Zvyagintsev - IMDb</li>
+<li><a href="https://en.wikipedia.org/wiki/Andrey_Zvyagintsev">Andrey Zvyagintsev - Wikipedia</a></li>
+<li><a href="https://www.nytimes.com/2026/11/14/movies/andrey-zvyagintsev-minotaur.html">In ‘ Minotaur ,’ Andrey Zvyagintsev Confronts the Costs of Putin’s War...</a></li>
+<li><a href="https://www.hollywoodreporter.com/movies/movie-news/andrey-zvyagintsev-on-minotaur-russian-corruption-and-war-1236602181/">Andrey Zvyagintsev on &#x27; Minotaur ,&#x27; Russian Corruption, War and Exile</a></li>
 
 </ul>
 </details>
 
-**标签**: `#Ancient History`, `#Babylonian Epic`, `#AI in Archaeology`, `#Historical Discovery`, `#Cultural Insight`
+**标签**: `#Film`, `#Drama`, `#War Impact`, `#Cultural Analysis`, `#Russian Cinema`
 
 ---
 
 <a id="item-culture-news-3"></a>
-### [2026 年：政治意识流流行音乐的崛起](https://www.theguardian.com/music/2026/dec/17/2026-politics-pop-music) ⭐️ 8.0/10
+### [新港店主无意快速盈利，希望将 Banksy 画作公开展示](https://www.bbc.co.uk/news/articles/cqvg22nj7dd0o?at_medium=RSS&amp;at_campaign=rss) ⭐️ 8.0/10
 
-2026 年，流行音乐艺术家如 Olivia Rodrigo、Bad Bunny 和 Billie Eilish 利用他们的平台发声，关注政治问题，反映了年轻艺术家文化上的转变。
-
-rss · The Guardian 音乐 · 12月17日 17:20
-
-**「背景」** 2026 年，流行音乐艺术家如 Olivia Rodrigo、Bad Bunny 和 Billie Eilish 开始利用他们的平台来讨论政治问题，这反映了年轻艺术家文化上的重大转变。Olivia Rodrigo 在音乐会上表达了对政治立场的支持，Bad Bunny 在格莱美颁奖典礼上对 ICE 表示了批评，而 Billie Eilish 在颁奖典礼上引用了反 ICE 示威中的口号。这些艺术家通过他们的音乐和公共言论，将政治议题带入公众视野，引发了人们对社会问题的关注。
-
-<details><summary>参考链接</summary>
-<ul>
-<li><a href="https://thepolypost.com/opinion/2026/09/15/olivia-rodrigo-sets-standard-for-pop-daisy-chain-fields-makes-political-statement/">Olivia Rodrigo sets standard for pop - The Poly Post</a></li>
-<li><a href="https://www.tiktok.com/discover/olivia-rodrigo-political-stance">Olivia Rodrigo Political Stance | TikTok</a></li>
-<li><a href="https://www.foxnews.com/media/olivia-rodrigo-calls-women-focused-festival-one-hundred-percent-political">Olivia Rodrigo calls Daisy Chain Fields festival ‘one... | Fox News</a></li>
-<li><a href="https://www.usatoday.com/story/entertainment/celebrities/2026/02/01/bad-bunny-grammys-full-speech/88469022007/">Bad Bunny says &#x27;ICE Out&#x27; during Grammys speech — Read his ...</a></li>
-<li><a href="https://www.rollingstone.com/music/music-news/bad-bunny-grammys-speech-ice-out-1235509295/">Bad Bunny Condemns ICE, Calls for Love Over Hate at 2026 ...</a></li>
-<li><a href="https://www.businessinsider.com/bad-bunny-grammys-album-of-the-year-wins-political-meaning-2026-2">Bad Bunny&#x27;s 2026 Grammy Wins Are Inherently Political ...</a></li>
-<li><a href="https://www.theguardian.com/music/2026/dec/17/2026-politics-pop-music">Neutrality is a cop-out: why 2026 was the year for ...</a></li>
-<li><a href="https://www.thewrap.com/culture-lifestyle/culture/billie-eilish-political-statements-anti-ice-grammys-billionaires-elon-musk/">Billie Eilish Defends Political Activism and Anti-ICE Statements</a></li>
-<li><a href="https://www.usmagazine.com/celebrity-news/news/what-did-billie-eilish-say-during-her-speech-at-the-2026-grammy-awards/">What Did Billie Eilish Say During Her Speech at the 2026 ...</a></li>
-
-</ul>
-</details>
-
-**标签**: `#politics`, `#pop music`, `#social activism`, `#music industry`, `#2026 trends`
-
----
-
-<a id="item-culture-news-4"></a>
-### [新港店主拒绝从 Banksy 画作中获利](https://www.bbc.co.uk/news/articles/cqvg22nj7dd0o?at_medium=RSS&amp;at_campaign=rss) ⭐️ 8.0/10
-
-新港一家商店的店主决定不利用其墙上确认的 Banksy 画作来获利，而是希望将其保持对公众开放。
+新港一家商店的店主无意从 Banksy 的画作中快速盈利，他希望尽可能长时间地向公众展示这幅作品，引发了关于街头艺术价值和真实性的辩论。
 
 rss · BBC 文化娱乐 · 12月17日 17:45
 
-**「背景信息」** Banksy 是一位匿名英国街头艺术家、政治活动家和电影导演。自 1990 年代以来活跃，他的讽刺性街头艺术和颠覆性的警句结合了黑暗幽默和独特的喷漆技术。他的作品通常包含社会、政治和人文信息，以讽刺和幽默的方式表达。街头艺术在中国越来越受到重视，尤其是在年轻人中，它不仅是一种艺术形式，更是一种文化现象。在 Newport 的这家商店墙上出现的 Banksy 作品，以及店主决定不从中获利，反映了这种文化消费的转变。
+**「背景信息」** Banksy 是一位来自英国布里斯托尔的匿名街头艺术家、政治活动家和电影导演。他的作品以讽刺、颠覆、黑色幽默和讽刺手法为特点，传达了深刻的社会、政治和人文信息。Banksy 的作品通常在公共场所展示，他从未公开确认过自己的身份。他的艺术风格以涂鸦为主，但也涉及装置和表演艺术。Banksy 的作品在全球范围内广受欢迎，经常引发人们对社会和政治问题的思考。
 
-**「影响」** 这个事件揭示了街头艺术对社区的影响。它不仅激发了人们的兴趣和讨论，还可能对当地经济产生积极影响。例如，当 Banksy 的作品出现在 Newport 的一家商店墙上时，吸引了大量游客，为当地商家带来了额外收入。这表明街头艺术可以成为城市文化的一部分，提升社区形象，并促进当地经济发展。
+**「影响」** 这个事件引发了对街头艺术价值和真实性的讨论。它提醒我们，街头艺术不仅仅是艺术品，它还承载着社会信息和社区情感。对于年轻人来说，这可以激发他们对艺术和社会问题的兴趣，并鼓励他们在自己的社区中创造和参与艺术项目。
 
 <details><summary>参考链接</summary>
 <ul>
 <li><a href="https://en.wikipedia.org/wiki/Banksy">Banksy - Wikipedia</a></li>
-<li><a href="https://www.theartstory.org/artist/banksy/">Banksy Street Art , Bio, Ideas | TheArtStory</a></li>
-<li><a href="https://www.canvasprintsaustralia.net.au/the-banksy-effect-on-neighborhoods-the-impact-of-his-artwork/">The Banksy Effect on Neighbourhoods: The Impact of His Artwork</a></li>
-<li><a href="https://maddoxgallery.com/blogs/news/the-banksy-effect-how-banksy-legitimised-street-art">The Banksy Effect - A Look at Banksy&#x27;s Impact on Society ...</a></li>
-<li><a href="https://www.canvasprintsaustralia.net.au/banksys-prints-and-the-power-of-public-art-impact-on-communities/">Banksy&#x27;s Prints and the Power of Public Art</a></li>
+<li><a href="https://www.theartstory.org/artist/banksy/">Banksy Street Art, Bio, Ideas | TheArtStory</a></li>
+<li><a href="https://www.britannica.com/biography/Banksy">Banksy | Identity, Art, Auction, Shredded Painting, &amp; Facts ... BANKSY SUMMARY TIMELINE Banksy: Biography, Artist, Graffiti and Street Art, Identity The Story Behind Banksy - Smithsonian Magazine Banksy – Smarthistory</a></li>
+<li>Banksy: Taking the Creative World by Storm | by Larisa Laborin - Medium</li>
+<li>RIP the Banksy We Once Knew: The Lost Battle Against Capitalism and ...</li>
+<li>Banksy: Works, Meaning and Street Art | KUADROS</li>
+<li><a href="https://caringmagazine.org/create-beauty-spread-good/">10 best public art projects for community good - Caring Magazine</a></li>
+<li><a href="https://www.creativecatalyzers.org/15-community-art-projects-that-bring-neighborhoods-together/">15 Community Art Projects That Bring Neighborhoods Together</a></li>
+<li><a href="https://makerjawn.org/culture-in-action/art-as-civic-engagement-projects-that-breathe-life-into-public-spaces/">Art as Civic Engagement: Projects That Breathe Life into ...</a></li>
 
 </ul>
 </details>
 
-**标签**: `#Banksy`, `#Street Art`, `#Cultural Shifts`, `#Public Art`, `#Newport`
+**标签**: `#Banksy`, `#Street Art`, `#Cultural Phenomenon`, `#Community Engagement`, `#Art Debate`
+
+---
+
+<a id="item-culture-news-4"></a>
+### [《复仇者联盟：末日》创预售纪录，《沙丘 3》预演票房达 1900 万美元](https://deadline.com/2026/12/box-office-avengers-doomsday-dune-3-1237254065/) ⭐️ 8.0/10
+
+《复仇者联盟：末日》在美打破预售夜纪录，预演票房超过 7200 万美元，而《沙丘 3》预演票房也达到 1900 万美元，显示出强劲的票房趋势。
+
+rss · Deadline 影视 · 12月18日 04:48
+
+**「电影市场动态」** 《复仇者联盟：末日之战》在北美票房创下了新的预售记录，首映之夜票房超过 7200 万美元，成为有史以来首映之夜票房最高的电影之一。这部电影由俄罗斯兄弟执导，是漫威电影宇宙的一部分。与此同时，《沙丘 3》也在预售中取得了 1900 万美元的成绩，显示出强劲的市场趋势。这两部电影都受到了观众的热烈欢迎，预计将在全球范围内取得巨大成功。
+
+**「影响」** 《复仇者联盟：末日》和《沙丘 3》的预售票房成绩惊人，分别达到了 7200 万美元和 1900 万美元，这反映出观众对这两部电影的极大兴趣。对于普通观众来说，这意味着我们可能会见证这两部电影的票房纪录被打破，同时也预示着未来几周内这两部电影可能会成为热门话题。
+
+<details><summary>参考链接</summary>
+<ul>
+<li>Doomsday North America Box Office: How Much It Needs To Hit $2B ...</li>
+<li>Avengers: Doomsday – BIGGEST Movie Ever? Can It Earn 3 Billion ...</li>
+<li><a href="https://en.wikipedia.org/wiki/Dune:_Part_Three">Dune : Part Three - Wikipedia</a></li>
+<li><a href="https://deadline.com/2026/12/box-office-dune-part-three-1237252966/">Box Office : &#x27; Dune : Part Three &#x27; Previews Ringing Up $17M+ U.S.</a></li>
+<li><a href="https://www.sacnilk.com/quicknews/Dune_Part_Three_2026_Box_Office_Collection_Day_1">Dune : Part Three Box Office Collection Day 1 | Sacnilk</a></li>
+<li>Enjoying movies alone and fond memories of sci-fi with family</li>
+<li>Avengers: Doomsday vs Dune: Part Three in Premium Screen Crunch</li>
+<li>Avengers: Doomsday, Dune: Part Three &amp; Jumanji 3 Represent New ...</li>
+
+</ul>
+</details>
+
+**标签**: `#Box Office`, `#Avengers: Doomsday`, `#Dune 3`, `#Record-Breaking`, `#Preview Night`, `#Cinema`
 
 ---
 
 <a id="item-culture-news-5"></a>
-### [早期宇宙中最接近的黑洞对：距离仅 570 光年](https://www.smithsonianmag.com/smart-news/two-supermassive-black-holes-from-the-early-cosmos-are-just-570-light-years-apart-making-them-the-closest-known-duo-of-their-time-180990073/) ⭐️ 8.0/10
+### [早期宇宙中最接近的黑洞对：揭示宇宙奥秘的关键](https://www.smithsonianmag.com/smart-news/two-supermassive-black-holes-from-the-early-cosmos-are-just-570-light-years-apart-making-them-the-closest-known-duo-of-their-time-180990073/) ⭐️ 8.0/10
 
-天文学家发现了早期宇宙中最接近的黑洞对，距离仅 570 光年，为理解黑洞的成长和星系的形成提供了宝贵信息。
+科学家发现了早期宇宙中最接近的黑洞对，这对黑洞相距仅 570 光年，为理解黑洞的成长和星系的形成提供了宝贵信息。
 
 rss · Smithsonian 历史与文化 · 12月17日 19:51
 
-**「宇宙早期超级黑洞的发现背景」** 在宇宙早期，大约在大爆炸后的 20 亿年，天文学家发现了两个超级黑洞，它们相距仅 570 光年。这个发现为我们提供了关于这些神秘物体如何成长以及星系形成的宝贵见解。这两个黑洞位于遥远的系统 MG B2016+112 中，它们的光线花费了 11.8 亿年才到达地球。这一发现得益于一种罕见的天文对齐，即引力透镜效应，它使得远处的天体在地球上看起来更大。这个系统被认为是一个“宇宙的礼物”，因为它提供了研究早期宇宙的宝贵机会。此外，这个发现有助于解决关于黑洞如何增长以及星系如何形成的长期谜团。
+**「宇宙早期超级黑洞的发现背景」** 在宇宙早期，大约在大爆炸后的 20 亿年，天文学家发现了两个超级黑洞，它们相距仅 570 光年。这个发现为我们提供了关于这些神秘物体如何成长以及星系形成的宝贵见解。这两个黑洞位于遥远的系统 MG B2016+112 中，它们的光线花费了 11.8 亿年才到达地球。这一发现得益于一种罕见的天文对齐，即引力透镜效应，它使得远处的天体在地球上看起来更大。这个系统对于研究宇宙早期星系的形成和演化具有重要意义。
 
-**「影响」** 这个发现对于理解宇宙早期超级黑洞的成长和星系的形成具有重要意义。它揭示了黑洞如何通过并吞物质来增长，以及它们在星系演化中的作用。对于普通读者来说，这个发现引发了一个有趣的问题：我们如何通过研究宇宙早期的事件来更好地理解我们所在的星系和宇宙的演化。
+**「影响」** 这一发现对于普通人的生活意味着，我们可以通过研究早期宇宙中的超大质量黑洞，更好地理解星系的形成和演化。它揭示了黑洞增长的可能途径，为探索宇宙的奥秘提供了新的线索。
 
 <details><summary>参考链接</summary>
 <ul>
 <li><a href="https://en.wikipedia.org/wiki/Galaxy_formation_and_evolution">Galaxy formation and evolution - Wikipedia</a></li>
-<li><a href="https://imagine.gsfc.nasa.gov/educators/galaxies/imagine/formation.html">The Hidden Lives of Galaxies - Formation of Galaxies</a></li>
-<li><a href="https://www.space.com/how-galaxies-form">How galaxies form: Theories, variants and growth | Space</a></li>
-<li><a href="https://www.britannica.com/science/gravitational-lens">Gravitational lens | Black Holes, Quasars &amp; Galaxies | Britannica</a></li>
-<li>Rule-breaking supermassive black hole discovered in the early universe - Phys.org</li>
-<li>Black hole - Wikipedia</li>
+<li><a href="https://brainly.com/question/37961463">[FREE] What happened sometime after the first five minutes of the Big ...</a></li>
+<li><a href="https://brainly.ph/question/30702933">What caused the aggregation of matter and the formation ... - Brainly.ph</a></li>
+<li>Gravitational Lensing - Edge.org</li>
+<li><a href="https://www.nature.com/articles/s41586-024-07052-5">A small and vigorous black hole in the early Universe | Nature</a></li>
 
 </ul>
 </details>
@@ -268,22 +274,22 @@ rss · Smithsonian 历史与文化 · 12月17日 19:51
 <a id="item-finance-news-1"></a>
 ### [美联储研究论文：主要货币政策冲击](https://www.federalreserve.gov/econres/feds/the-main-monetary-policy-shock.htm) ⭐️ 8.0/10
 
-美联储发布了一篇研究论文，提出了一种新的方法来识别主要货币政策冲击及其在过去 30 年对经济的影响。这项研究对理解宏观经济波动具有重要意义。
+美联储发布了一篇研究论文，提出了一种新的方法来识别主要货币政策冲击及其在过去 30 年对经济的影响。
 
 rss · 美联储 FEDS 经济金融工作论文 · 12月17日 16:58
 
-**「背景信息」** 美联储的《主要货币政策冲击》研究论文提出了一种新的方法来识别主要货币政策冲击及其在过去 30 年对经济的影响。这项研究通过结合两种标准的高频收益率曲线意外和 Boehm 和 Kroner（2024）的非收益率冲击，解释了过去 30 年非微不足道的商业周期变化。这种方法与以往的研究结果不同，它揭示了货币政策对经济的影响，这对会计和金融专业的学生来说具有重要意义。
+**「背景信息」** 美联储的《主要货币政策冲击》研究论文提出了一种新的方法来识别主要货币政策冲击及其在过去 30 年中对经济的影响。这项研究通过结合两种标准的高频收益率曲线意外和 Boehm 和 Kroner（2024）的非收益率冲击，解释了非微不足道的商业周期变化。这种方法与以往的研究结果不同，它揭示了货币政策对经济的影响，这对会计和金融专业的学生来说具有重要意义。
 
-**「影响」** 这项研究对于会计和金融专业的学生来说具有重要意义，因为它提供了一种新的方法来识别主要的货币政策冲击及其对经济的影响。了解这些冲击如何影响经济波动，可以帮助学生更好地理解宏观经济，从而在他们的职业发展中做出更明智的决策。例如，了解货币政策如何影响利率、通货膨胀和汇率，对于评估公司的财务状况和制定投资策略至关重要。
+**「影响」** 这项研究对于会计和金融专业的学生来说具有重要意义，因为它提供了一种新的方法来识别主要的货币政策冲击及其对经济的影响。这一发现可以帮助我们更好地理解宏观经济波动，对于评估企业财务状况和制定投资策略具有实际意义。例如，了解货币政策如何影响利率、通货膨胀和汇率，有助于会计和金融专业人士在财务报表分析和风险评估中做出更准确的判断。
 
 <details><summary>参考链接</summary>
 <ul>
-<li>Federal Reserve Monetary Policy Timeline - FRASER | FRASER | St. Louis Fed</li>
-<li>Monetary Policy - Federal Reserve History</li>
-<li>Open Market Operations - Federal Reserve Board</li>
-<li><a href="https://www.academia.edu/figures/50931147/table-2-the-impact-of-monetary-policy-on-economic-growth-and">Table 2 - from The Impact of Monetary Policy on Economic</a></li>
-<li><a href="https://wseas.com/journals/articles.php?id=10633">The Impact of Monetary Policy Shocks on the Macroeconomic...</a></li>
-<li><a href="https://ideas.repec.org/a/bla/obuest/v83y2021i5p1029-1065.html">Disentangling the Effects of Uncertainty, Monetary Policy and...</a></li>
+<li>U.S. Monetary Policy: An Introduction - San Francisco Fed</li>
+<li>A Historical Analysis of Monetary Policy Rules | NBER</li>
+<li>[PDF] Monetary Policy History - Ramapo College</li>
+<li><a href="https://www.sciencedirect.com/science/article/pii/S0165176524001174">The impact of monetary policy shocks — Do not rule out ...</a></li>
+<li><a href="https://www.frbsf.org/wp-content/uploads/wp2020-01.pdf">The Long-Run Effects of Monetary Policy</a></li>
+<li><a href="https://onlinelibrary.wiley.com/doi/full/10.1111/1475-4932.12801">Revisiting the Macroeconomic Effects of Monetary Policy Shocks</a></li>
 
 </ul>
 </details>
@@ -293,24 +299,51 @@ rss · 美联储 FEDS 经济金融工作论文 · 12月17日 16:58
 ---
 
 <a id="item-finance-news-2"></a>
-### [欧洲央行加息应对通胀](https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html) ⭐️ 8.0/10
+### [中国时尚品牌崛起：从国内冠军到全球挑战者](https://www.mckinsey.com/cn/our-insights/our-insights/chinese-fashion-brands-rise-from-domestic-champions-to-global-challengers) ⭐️ 7.0/10
 
-欧洲央行决定将关键利率上调 25 个基点，以应对持续的能源冲击和预计的短期高通胀率。
+中国时尚品牌正成为全球舞台上的强劲竞争对手，从消费者市场转变为国际时尚公司的竞争来源。
+
+rss · 麦肯锡洞察 · 12月18日 00:00
+
+**「背景信息」** 中国作为一个古老的纺织品生产国，拥有 4000 多年的服装和纺织品历史。从最早的丝绸编织证据来看，中国早在公元前 2850 年就已经开始。随着时间的推移，中国的时尚产业经历了巨大的变化。自 2015 年以来，中国的快时尚行业发生了显著变化，如优衣库等品牌崛起，成为行业领导者。这些变化不仅体现在国内市场，也反映在国际舞台上，中国时尚品牌正逐渐成为全球时尚公司的新竞争对手。
+
+**「影响」** 中国时尚品牌正在全球舞台上崭露头角，这为普通消费者带来了更多选择和更丰富的购物体验。随着中国品牌在国际市场的崛起，消费者可以期待更多创新和多样化的产品，同时也有助于推动全球时尚产业的竞争和创新。
+
+<details><summary>参考链接</summary>
+<ul>
+<li>China&#x27;s Rise as a Global Textile Powerhouse - Medium</li>
+<li>A lot in China&#x27;s fast fashion industry has changed since 2015, Uniqlo ...</li>
+<li>How has the standard Chinese fashion changed throughout history?</li>
+<li>China Ultra-Fast Fashion: Growth, Challenges, and Global Impact</li>
+<li>Chinese Brands Are Challenging Western Rivals – And Investor Assumptions | IBKR Campus US</li>
+<li>From domestic success to global expansion: Key insights on China’s fashion market</li>
+
+</ul>
+</details>
+
+**标签**: `#Fashion Industry`, `#Chinese Brands`, `#Global Competition`, `#Consumer Shifts`, `#Emerging Markets`
+
+---
+
+<a id="item-finance-news-3"></a>
+### [欧洲央行加息应对通胀](https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html) ⭐️ 7.0/10
+
+欧洲央行为应对近期通胀压力，决定将关键利率上调 25 个基点，预计短期内通胀率将上升，并承诺在中期内将通胀稳定在 2%的目标水平。
 
 rss · 欧洲央行 — 新闻发布 · 12月17日 13:15
 
-**「欧洲央行简介」** 欧洲央行（ECB）是欧元区的中央银行，也是欧盟的七个主要机构之一。它是世界上最重要的中央银行之一，管理着一个总资产接近 7 万亿欧元的系统。欧洲央行的成立是为了建立一个经济和货币联盟，包括在欧洲的自由资本流动、一个共同的货币当局以及欧元区国家的单一货币政策。自 1988 年决定建立经济和货币联盟以来，欧洲央行已经建立了历史档案，以保存其机构记忆、支持透明度并增强对经济和货币联盟、欧洲银行体系（ESCB）和欧元体系历史的了解。
+**「欧洲央行简介」** 欧洲央行（European Central Bank，简称 ECB）是欧元区的中央银行，成立于 1999 年，旨在保障和维持价格稳定。它由欧元区成员国共同组成，负责制定欧元区的货币政策。欧洲央行通过调整利率、管理货币供应和执行支付系统等手段来实现其目标。此外，欧洲央行还负责监督欧元区的金融稳定，并与其他国家的中央银行进行合作。
 
-**「影响」** 欧洲央行提高利率以应对通货膨胀，这对会计和金融专业的学生来说具有重要意义。这一决策将影响企业的融资成本，进而影响财务报表中的利息费用和债务风险。学生需要关注利率变化对企业现金流和财务状况的影响，以及这些变化如何反映在财务报表的披露中。
+**「影响」** 对于会计和金融专业的学生来说，欧洲央行提高关键利率以应对通货膨胀的决定，揭示了通货膨胀对财务报表的影响，特别是在评估债务风险和现金流方面。这一决策强调了理解宏观经济政策对财务状况的影响的重要性。
 
 <details><summary>参考链接</summary>
 <ul>
 <li><a href="https://en.wikipedia.org/wiki/European_Central_Bank">European Central Bank - Wikipedia</a></li>
 <li><a href="https://www.ecb.europa.eu/ecb/history-arts-culture/history/html/index.en.html">History - European Central Bank</a></li>
 <li><a href="https://www.ecb.europa.eu/ecb/history-arts-culture/archives/html/index.en.html">The historical archives of the ECB - European Central Bank</a></li>
-<li><a href="https://en.wikipedia.org/wiki/European_Central_Bank">European Central Bank - Wikipedia</a></li>
-<li><a href="https://www.theguardian.com/business/2026/sep/10/ecb-raises-interest-rates-to-25-amid-warning-iran-war-is-fuelling-inflation">ECB raises interest rates to 2.5% and warns Iran war... | The Guardian</a></li>
-<li><a href="https://www.cnbc.com/2026/10/29/european-central-bank-interest-rates.html">European Central Bank keeps key interest rate on hold at 2.5%</a></li>
+<li><a href="https://www.ecb.europa.eu/press/economic-bulletin/focus/2023/html/ecb.ebbox202303_06~b2bdff5cda.en.html">A model-based assessment of the macroeconomic impact of the ...</a></li>
+<li><a href="https://www.sciencedirect.com/science/article/pii/S0014292126001546">ECB communication and its impact on financial markets</a></li>
+<li><a href="https://www.suerf.org/publications/suerf-policy-notes-and-briefs/the-transmission-of-monetary-policy-financial-conditions-and-credit-dynamics/">The transmission of monetary policy: financial conditions and ...</a></li>
 
 </ul>
 </details>
@@ -322,246 +355,217 @@ rss · 欧洲央行 — 新闻发布 · 12月17日 13:15
 ## AI 与有趣工具
 
 <a id="item-tech-news-1"></a>
-### [Mistral AI 发布 NemoChonks，高效 AI 模型引领新趋势](https://mistral.ai/news/mistral-5/) ⭐️ 8.0/10
+### [Thinking Machines 发布实时 AI 模型有限预览](https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/) ⭐️ 8.0/10
 
-Mistral AI 发布了 NemoChonks，包括 Mistral 5 Nano 和 Flash，这是两款超高效的开放 AI 模型，与 NVIDIA 合作开发，旨在提供高性能的同时降低成本，尤其适用于网络安全领域。
+人工智能公司 Thinking Machines Lab 发布了其实时 AI 模型 Inkling Interaction 的有限预览，该模型能够实时听、说并协助完成任务。
 
-hackernews · terramex · 12月17日 18:33 · [社区讨论](https://news.ycombinator.com/item?id=50940325)
+rss · TechCrunch · 12月18日 01:32
 
-**「背景信息」** Mistral AI 是一家专注于人工智能领域的公司，致力于开发高效、可扩展的 AI 模型。NVIDIA 是全球领先的高性能计算解决方案提供商，以其 GPU 技术闻名。Nemotron Coalition 是一个由多个 AI 研究机构组成的联盟，旨在共同开发前沿的 AI 模型。Mistral AI 与 NVIDIA 和 Nemotron Coalition 的合作，旨在通过开发更高效、性能更强的 AI 模型，推动 AI 技术的发展和应用。
+**「背景信息」** Thinking Machines Lab（TML）是一家美国人工智能（AI）初创公司，由前 OpenAI 首席技术官 Mira Murati 创立。他们的旗舰产品是 Inkling，一个开放权重的大型语言模型。TML 致力于构建一个未来，让每个人都能获得知识和工具，使 AI 满足他们的独特需求和目标。虽然 AI 能力有了显著进步，但仍然存在一些关键差距。
 
-**「影响」** Mistral AI 与 NVIDIA 合作推出的 Mistral 5 Nano 和 Flash 模型，在保持高性能的同时大幅降低了成本，这对于普通用户来说意味着更易获取的 AI 服务。这些模型在网络安全领域的应用尤其引人注目，能够高效拒绝恶意任务，为普通用户提供了强大的网络安全保障。
+**「影响」** Thinking Machines Lab 推出的 Inkling Interaction 实时 AI 模型，能够实时听、说、协助完成任务，对于对 AI 和科技感兴趣的年轻读者来说，这一技术进步具有潜在的实际应用价值。例如，它可以帮助学生更有效地学习，通过实时互动和辅助完成复杂的任务，提高学习效率。
 
 <details><summary>参考链接</summary>
 <ul>
-<li><a href="https://www.nvidia.com/en-us/data-center/products/dsx/">AI Factory Design, Simulation, and Operations | NVIDIA DSX ...</a></li>
-<li><a href="https://docs.nvidia.com/dsx">NVIDIA DSX™ | NVIDIA DSX Documentation</a></li>
-<li><a href="https://en.wikipedia.org/wiki/Nemotron">Nemotron - Wikipedia</a></li>
-<li><a href="https://mistral.ai/news/mistral-ai-and-nvidia-partner-to-accelerate-open-frontier-models/">Mistral AI partners with NVIDIA to accelerate open frontier... | Mistral AI</a></li>
-<li><a href="https://headsupai.io/updates/nvidia-launches-nemotron-coalition-build-open-frontier-models-with-eight">NVIDIA Launches Nemotron Coalition to Build Open Frontier Models...</a></li>
-<li><a href="https://mistral.ai/news/mistral-5/">Mistral 5. Nano and Flash</a></li>
-<li><a href="https://artificialanalysis.ai/articles/mistral-5-flash-and-nano">Mistral 5 Flash scores 40 on the Intelligence Index, the ...</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Thinking_Machines_Lab">Thinking Machines Lab - Wikipedia</a></li>
+<li><a href="https://thinkingmachines.ai/">Thinking Machines Lab</a></li>
+<li><a href="https://www.frontiersin.org/journals/education/articles/10.3389/feduc.2024.1379796/full">Frontiers | Exploring the impact of ChatGPT: conversational AI in...</a></li>
 
 </ul>
 </details>
 
-**标签**: `#AI Innovation`, `#Cybersecurity`, `#NVIDIA Collaboration`, `#Mistral AI`, `#AI Workloads`
+**标签**: `#AI Technology`, `#Real-Time AI`, `#Innovation`, `#Technology News`, `#Educational AI`
 
 ---
 
 <a id="item-tech-news-2"></a>
-### [告别 Electron：Rune v2.6.0 带来更快的桌面和网页应用](https://opencode.ai/changelog/v2.6.0) ⭐️ 8.0/10
+### [Mistral AI 发布 NemoChonks：高效 AI 模型引领网络安全新篇章](https://mistral.ai/news/mistral-5/) ⭐️ 8.0/10
 
-Rune 的 v2.6.0 更新提供了一种比 Electron 更快、更高效的桌面和网页应用解决方案，特别关注内存使用和开发者工具。
+Mistral AI 推出 NemoChonks——Mistral 5 Nano 和 Flash，两款超高效的开源模型，在网络安全领域展现出前沿性能，与 NVIDIA 合作开发。
 
-hackernews · wondersky · 12月17日 15:01 · [社区讨论](https://news.ycombinator.com/item?id=50936753)
+hackernews · terramex · 12月17日 18:33 · [社区讨论](https://news.ycombinator.com/item?id=50940325)
 
-**「背景」** Rune 是一个开源的桌面和 Web 应用程序框架，它旨在提供比 Electron 更高效、更快速的解决方案。Electron 是一个流行的前端框架，常用于构建跨平台的桌面应用程序，但其内存使用和性能一直受到批评。Rune 的 v2.6.0 更新引入了使用 Rust 语言编写的原生桌面和 Web 功能，这显著提高了性能和效率。Rune 的这一更新对于中国的年轻开发者和技术爱好者来说是一个重要的里程碑，因为它代表了在开发工具和内存使用方面的创新。
+**「背景信息」** Mistral AI 是一家专注于人工智能领域的公司，致力于开发高效、前沿的 AI 模型。NVIDIA 是全球知名的图形处理单元（GPU）制造商，在 AI 领域有着广泛的应用。Nemotron Coalition 是一个致力于推动 AI 安全研究的组织。Mistral AI 与 NVIDIA 和 Nemotron Coalition 合作开发的 Mistral 5 Nano 和 Flash 模型，在网络安全领域表现出色，具有高效能和低成本的特点。
 
-**「影响」** Rune 的 v2.6.0 更新为开发者提供了比 Electron 更快的性能和更高效的内存使用，这对于中国的年轻开发者和科技爱好者来说是一个重要的进步。这种改进不仅意味着开发效率的提升，还可能促使更多开发者关注内存使用效率，从而推动软件开发的可持续性。
+**「影响」** Mistral AI 与 NVIDIA 合作推出的 NemoChonks——Mistral 5 Nano 和 Flash，这些超高效的开放模型在网络安全领域表现出色，对普通用户来说，这意味着更安全的数据保护。这些模型能够以更低的成本和更小的体积提供强大的网络安全功能，这对于个人和企业来说都是一个重要的进步。
 
 <details><summary>参考链接</summary>
 <ul>
-<li><a href="https://opencode.ai/changelog/v2.6.0">Goodbye Electron: Native Desktop and Web on Rune | OpenCode</a></li>
-<li><a href="https://github.com/rune/rune/releases">Releases · rune/rune · GitHub</a></li>
-<li><a href="https://docs.rune.build/">Rune: The development environment for pros</a></li>
-<li><a href="https://github.com/unstablebuild/rune">GitHub - unstablebuild/rune: a fast, GPU-accelerated, full ...</a></li>
+<li>Microsoft Commits Billions for &#x27;Shared&#x27; GPUs With Europe&#x27;s Mistral</li>
+<li>NVIDIA &amp; Mistral AI Partner Up, Collab Will Accelerate New Family of ...</li>
+<li>NVIDIA Partners With Mistral AI to Accelerate New Family of ... - Reddit</li>
+<li>Mistral AI publicly releases Large 4, targets cybersecurity users</li>
+<li>Watch out AI fans - cybercriminals are using jailbroken Mistral and Grok ...</li>
+<li>AI In Cybersecurity – Risks and Rewards - Cyber Defense Magazine</li>
 
 </ul>
 </details>
 
-**标签**: `#Technology`, `#Software Development`, `#Performance Improvement`, `#Rust`, `#Electron`, `#Open Source`
+**标签**: `#AI`, `#Cybersecurity`, `#Innovation`, `#NVIDIA`, `#Mistral AI`
 
 ---
 
 <a id="item-tech-news-3"></a>
-### [全球为何担忧中国对稀土的控制？](https://www.technologyreview.com/2026/12/17/1153529/rare-earth-metals-china/) ⭐️ 8.0/10
+### [Rune 更新：告别 Electron，速度提升 100 倍](https://opencode.ai/changelog/v2.6.0) ⭐️ 8.0/10
 
-全球对稀土金属的担忧集中在中国的控制上，这些金属是现代技术中芯片和电机的关键成分。中国控制了大部分稀土金属的加工和提炼，并开始限制其出口，引发全球关注。
+Rune 软件的 v2.6.0 版本更新，采用 Rust 语言替代 Electron，实现了速度提升 100 倍，资源使用减少，受到中国年轻开发者的关注。
 
-rss · MIT 科技评论 · 12月17日 11:00
+hackernews · wondersky · 12月17日 15:01 · [社区讨论](https://news.ycombinator.com/item?id=50936753)
 
-**「背景」** 稀土金属在现代技术中扮演着至关重要的角色，例如芯片和电动机。中国在全球稀土金属市场占据主导地位，控制着大部分的提炼和加工产业。这种控制力使得中国能够对稀土金属的出口实施限制，这引起了全球的担忧。例如，中国已经减少了某些稀土金属，如镝的出口，这对依赖这些材料的国家和行业产生了影响。目前，全球各国正在寻找替代方案，同时努力改善与中国的政治关系，以确保稀土金属的稳定供应。
+**「背景」** Rune 是一款开源的集成开发环境（IDE），它以其高性能和资源使用效率而受到开发者的关注。在最新的 v2.6.0 更新中，Rune 宣布将不再使用 Electron，而是转向使用 Rust 语言，这一变化旨在显著提高性能并减少资源消耗。这一决策对于中国年轻开发者来说尤为重要，因为他们对于开发工具的速度和效率有着极高的要求。Rune 的这一更新在 Steam 社区中引起了广泛的讨论，许多开发者对其性能提升和资源优化表示赞赏。此外，Rune 的更新还包括了自动压缩匹配官方提供商、默认子代理层级提升、重新设计的侧边栏和导航布局等新功能，这些都有助于提升用户体验。
 
-**「影响」** 这一事件揭示了全球供应链在科技世界中的重要性，以及单一国家在控制关键供应链时可能带来的影响。对于普通人来说，这意味着我们需要更加关注科技产品的来源和供应链的稳定性，以确保我们的日常生活不受国际政治波动的影响。
+**「影响」** 对于普通用户来说，Rune 的 v2.6.0 更新意味着更快的应用程序加载速度和更低的资源消耗。这对于内存使用越来越受到重视的年轻开发者来说是一个好消息。例如，如果一个开发者正在创建一个需要快速响应的桌面应用程序，使用 Rune 代替 Electron 可以显著提高性能，同时减少对系统资源的占用。这可能会鼓励更多的开发者探索使用 Rust 语言，因为它在性能和内存效率方面提供了优势。
 
 <details><summary>参考链接</summary>
 <ul>
-<li><a href="https://www.technologyreview.com/2026/12/17/1153529/rare-earth-metals-china/">Why is the world so worried about China ’ s control of rare earths ?</a></li>
-<li><a href="https://www.linkedin.com/posts/anmolgupta2296_rareearths-geopolitics-ev-activity-7335846277080879106-wXpR">China &#x27; s grip on rare earths alarms automakers and tech... | LinkedIn</a></li>
-<li><a href="https://www.youtube.com/watch?v=wYfe7ARFab8">The China rare earths problem isn&#x27;t as bad as we think. - YouTube</a></li>
-<li><a href="https://www.csis.org/analysis/rare-earth-export-restrictions-one-year-later">Rare Earth Export Restrictions One Year Later - CSIS</a></li>
-<li><a href="https://www.china-briefing.com/news/chinas-rare-earth-export-controls-impacts-on-businesses">China&#x27;s Rare Earth Export Controls - Impact on Businesses and ...</a></li>
-<li><a href="https://www.csis.org/analysis/consequences-chinas-new-rare-earths-export-restrictions">The Consequences of China’s New Rare Earths Export Restrictions</a></li>
+<li><a href="https://steamcommunity.com/app/3343500/">Rune - Steam Community</a></li>
+<li><a href="https://steamdb.info/app/3343500/patchnotes/">Rune Patches and Updates · SteamDB Windows 11 26H2 quietly shipped with a major performance ... How to Install Updated Renderers for Rune Release Notes | Rune Launcher</a></li>
+<li><a href="https://www.windowslatest.com/2026/10/05/windows-11-26h2-quietly-shipped-with-a-major-performance-boost-and-heres-why/">Windows 11 26H2 quietly shipped with a major performance ...</a></li>
+<li><a href="https://windowsforum.com/news/opencode-2-6-drops-electron-for-rust-plugin-breakage-and-windows-wsl-fixes.457410/">OpenCode 2.6 Drops Electron for Rust: Plugin Breakage and ...</a></li>
+<li><a href="https://www.besthub.dev/articles/opencode-replaces-electron-with-rust-10-100x-speedup-native-gpu-browser-via-webgpu-345d87ff0c0f">OpenCode Replaces Electron with Rust: 10-100x Speedup, Native ...</a></li>
+<li><a href="https://explorineer.com/en/trends/opencode-rune-claimed-to-be-10-100x-lighter-moves-away-from--350788">&quot;OpenCode Rune,&quot; claimed to be 10–100x lighter, moves away ...</a></li>
 
 </ul>
 </details>
 
-**标签**: `#Global Politics`, `#Technology`, `#Rare Earth Metals`, `#China`, `#International Relations`
+**标签**: `#Technology`, `#Development`, `#Performance`, `#Rust`, `#Electron`, `#Software Update`
 
 ---
 
 <a id="item-tech-news-4"></a>
-### [MIT 研究：小型设备上训练 AI 模型，保持训练笔记简洁](https://news.mit.edu/2026/to-adapt-ai-model-to-small-device-keep-training-notes-concise-1217) ⭐️ 7.0/10
+### [全球为何担忧中国对稀土的控制？](https://www.technologyreview.com/2026/12/17/1153529/rare-earth-metals-china/) ⭐️ 8.0/10
 
-MIT 和哈佛的研究表明，为了在小型设备上高效训练 AI 模型，保持训练笔记的简洁至关重要，因为传统方法可能导致内存使用过多。
+全球对稀土资源的担忧集中在中国的控制上，这些资源对于现代科技至关重要，影响国际政治格局。
 
-rss · MIT News — AI · 12月17日 21:00
+rss · MIT 科技评论 · 12月17日 11:00
 
-**「背景」** 在麻省理工学院（MIT）和哈佛大学的研究中，为了在小型设备上高效训练人工智能（AI）模型，研究人员发现，保持训练笔记的简洁至关重要。这是因为传统的训练方法可能会导致内存使用过度。研究人员开发了一种名为“低内存激活秩子空间”（LARS）的方法，这种方法可以将模型在训练过程中的详细计算汇总成更简洁的形式，从而减少内存占用。LARS 方法在 GPU 上可以减少 77%的内存占用，在 CPU 上可以减少 53%的内存占用。这种方法对于在智能手机或健康可穿戴设备等小型设备上实现实时响应的 AI 模型尤其有用。
+**「背景」** 稀土元素，如镧系金属，是制造芯片和电机等高科技产品不可或缺的原料。中国在全球稀土市场占据主导地位，控制了大部分稀土元素的提炼和加工。这种控制力不仅对科技产业至关重要，也引起了国际政治的广泛关注。中国近年来开始利用其在稀土市场的主导地位，通过限制出口来影响国际政治关系。例如，中国曾因外交争端而停止向日本出口稀土。随着中国对稀土出口的控制日益严格，全球各国正努力寻找替代方案，以减少对中国的依赖。
 
-**「影响」** 这项研究对于普通人的生活有着实际的意义。例如，如果你的智能手表需要分析几分钟的心率数据，而内存有限，那么这种新的训练方法可以帮助手表直接在本地处理数据，而不需要依赖云端。此外，这种更高效的训练方法对于机器人处理周围环境也有潜在的帮助，因为它可以在本地进行数据处理，而不需要依赖云服务。这意味着，未来的智能设备可能会更加节能和高效。
+**「影响」** 这次事件对普通人的生活产生了重要影响。它揭示了全球供应链的脆弱性，特别是在高科技产品中使用的稀土元素方面。由于中国控制了这些关键材料的供应，其他国家的科技公司可能会面临供应短缺的问题，这可能导致产品价格上涨或生产延误。此外，这也引发了对地缘政治竞争的关注，因为国家之间为了获取这些资源而展开竞争。对于消费者来说，这意味着他们可能需要为依赖这些元素的产品支付更多，同时也可能面临产品可用性的问题。
 
 <details><summary>参考链接</summary>
 <ul>
-<li><a href="https://www.geeksforgeeks.org/artificial-intelligence/what-is-parameter-efficient-fine-tuning-peft/">What is Parameter-Efficient Fine-Tuning (PEFT)? - GeeksforGeeks</a></li>
-<li><a href="https://www.ibm.com/think/topics/parameter-efficient-fine-tuning">What is parameter-efficient fine-tuning (PEFT)? - IBM</a></li>
-<li><a href="https://arxiv.org/html/2410.19878v3">Parameter-Efficient Fine-Tuning in Large Models: A Survey of ...</a></li>
-<li><a href="https://en.wikipedia.org/wiki/MIT_Computer_Science_and_Artificial_Intelligence_Laboratory">MIT Computer Science and Artificial Intelligence Laboratory - Wikipedia</a></li>
-<li><a href="https://arxiv.org/html/2604.22783">Parameter Efficiency Is Not Memory Efficiency: Rethinking Fine-Tuning...</a></li>
-<li><a href="https://techxplore.com/news/2026-11-shorter-ai-memory-demands-small.html">Shorter AI training notes reduce memory demands on small devices</a></li>
-<li><a href="https://en.wikipedia.org/wiki/Least-angle_regression">Least-angle regression - Wikipedia</a></li>
-<li><a href="https://arxiv.org/html/2411.00007v1">LARS: Light Augmented Reality System for Swarm - arXiv.org</a></li>
-<li><a href="https://www.researchgate.net/publication/387601706_Analysis_of_Climate_Change_Scenarios_Using_the_LARS-WG_8_Model_Based_on_Precipitation_and_Temperature_Trends">Analysis of Climate Change Scenarios Using the LARS-WG 8 ...</a></li>
+<li>How China came to rule the world of rare earth elements</li>
+<li>Understanding China&#x27;s Global Rare Earth Power Leverage—CKGSB Knowledge</li>
+<li>China’s Rare Earth Elements: What Businesses Need to Know</li>
+<li><a href="https://anderseninstitute.org/chinas-export-control-architecture-and-its-use-of-critical-minerals-as-strategic-pressure-points/">China ’ s Export Controls : Critical Minerals and Strategic Pressure...</a></li>
+<li><a href="https://www.thegeostrata.com/post/china-s-monopoly-over-rare-earth-elements">China &#x27; s Monopoly over Rare Earth Elements</a></li>
+<li><a href="https://www.academia.edu/44305923/RARE_EARTHs_CHINAs_POSITION">(PDF) RARE EARTHs : CHINA &#x27; s POSITION</a></li>
 
 </ul>
 </details>
 
-**标签**: `#AI Development`, `#Technology`, `#MIT Research`, `#AI Efficiency`, `#Parameter-Efficient Fine-Tuning`
+**标签**: `#Geopolitics`, `#Technology`, `#Rare Earths`, `#Global Economy`, `#Environmental Impact`
 
 ---
 
 <a id="item-tech-news-5"></a>
-### [开发者如何利用 Frontier AI 代理将想法变为模拟：NVIDIA Omniverse 的实践案例](https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents/) ⭐️ 7.0/10
+### [MIT 研究：为小型设备训练 AI 模型，保持训练笔记简洁](https://news.mit.edu/2026/to-adapt-ai-model-to-small-device-keep-training-notes-concise-1217) ⭐️ 7.0/10
 
-开发者正使用 NVIDIA 的 Omniverse 和前沿 AI 模型创建模拟，例如一位高中生利用这些工具打造了一个机器人合唱团，展示了 AI 在模拟领域的实际应用。
+MIT 研究人员提出，为了在小型设备上训练 AI 模型，如智能手机，保持训练笔记简洁可以减少内存使用。
 
-rss · NVIDIA 官方博客 · 12月17日 17:00
+rss · MIT News — AI · 12月17日 21:00
 
-**「什么是 NVIDIA Omniverse？」** NVIDIA Omniverse 是一个由 NVIDIA 开发的平台，它允许开发者创建和共享复杂的虚拟世界和模拟。这个平台通过提供一套工具和库，使得开发者能够构建交互式的 3D 模拟，这些模拟可以用于各种目的，如游戏开发、电影制作、教育和研究。Omniverse 支持多种设计工具的集成，目前已有 12 个连接器，并且还有 40 个连接器正在开发中。这个平台的关键特性之一是它能够加速物理、渲染和传感器模拟，这对于创建逼真的虚拟环境至关重要。
+**「背景」** 在麻省理工学院（MIT）计算机科学与人工智能实验室（CSAIL）和哈佛大学的研究人员提出，为了在小型设备上训练人工智能模型，例如智能手机，需要保持训练笔记的简洁性，以减少内存使用。这项研究关注的是在计算能力有限的设备上运行人工智能模型的挑战，例如智能手机或健康可穿戴设备。由于这些设备内存有限，直接在这些设备上训练模型可能会导致内存不足错误。为了提高训练效率，工程师们通常使用一种称为“参数高效微调”（PEFT）的技术，它只调整模型参数的一小部分，即捕获数据学习模式时使用的值。然而，根据 MIT CSAIL 的研究，问题在于模型在训练过程中会记录下所有的“心理笔记”。为了解决这个问题，CSAIL 的工程师开发了一种名为“低内存激活秩子空间”（LARS）的方法，该方法将详细的信息汇总得更加简洁，而不是存储每个计算。这种方法在 GPU 上仅使用 LLM 内存足迹的 77%，在 CPU 上使用约 53%，与最顶尖的 PEFT 技术相比。LARS 方法可能有助于在小型设备上分析长上下文，例如在健身手表上分析心率。此外，这种方法在节省内存的同时，还能降低能耗，使其成为一种更可持续的 LLM 微调方法。
 
-**「影响」** 这项技术使得开发者能够通过 AI 代理创建逼真的模拟，这对于教育和研究领域尤其有用。例如，学生可以模拟复杂的物理现象，而不必在现实世界中实际操作，这有助于他们更好地理解抽象概念。此外，这种模拟技术还可以用于设计测试，以预测产品在实际使用中的表现，从而节省时间和成本。
+**「影响」** 这项研究对于普通用户来说意味着，随着智能手机等小型设备计算能力的限制，我们可以期待更智能的本地应用。例如，健身手表可以更有效地分析心率，而不必依赖云端处理。这种更高效的训练方法还可能帮助机器人更好地理解周围环境，从而在本地处理信息，减少对云服务的依赖。
 
 <details><summary>参考链接</summary>
 <ul>
-<li><a href="https://analyticsindiamag.com/global-tech/everything-you-need-to-know-about-nvidia-omniverse">Everything You Need To Know About NVIDIA Omniverse</a></li>
-<li><a href="https://www.frontiersin.org/journals/computer-science/articles/10.3389/fcomp.2024.1423129/full">Frontiers | A systemic survey of the Omniverse platform and ...</a></li>
-<li><a href="https://developer.nvidia.com/blog/rapidly-create-real-time-physics-digital-twins-with-nvidia-omniverse-blueprints/">Rapidly Create Real-Time Physics Digital Twins with NVIDIA ... Integrate Physical AI Capabilities into Existing Apps with ... Simulation — Omniverse Workflows - Nvidia Develop Physical AI Applications | NVIDIA Omniverse Simulation — Omniverse Extensions - Nvidia Into the Omniverse: Manufacturing’s Simulation-First Era Has ...</a></li>
-<li><a href="https://docs.omniverse.nvidia.com/workflows/latest/simulation.html">Simulation — Omniverse Workflows - Nvidia</a></li>
+<li>GitHub - huggingface/peft: 🤗 PEFT: State-of-the-art Parameter-Efficient Fine-Tuning. · GitHub</li>
+<li>Parameter-Efficient Fine-Tuning using 🤗 PEFT</li>
+<li>What is parameter-efficient fine-tuning (PEFT)? | IBM</li>
+<li><a href="https://arxiv.org/html/2604.22783v2">Activation-Efficient Fine-Tuning via Sequence-Compressed Low ...</a></li>
+<li><a href="https://arxiv.org/abs/2604.22783v2">[2604.22783v2] Activation-Efficient Fine-Tuning via Sequence ...</a></li>
+<li><a href="https://techxplore.com/news/2026-11-shorter-ai-memory-demands-small.html">Shorter AI training notes reduce memory demands on small devices</a></li>
 
 </ul>
 </details>
 
-**标签**: `#AI in Simulation`, `#NVIDIA Omniverse`, `#Frontier AI Models`, `#Robotics`, `#Educational Project`
+**标签**: `#AI`, `#Technology`, `#Machine Learning`, `#Efficiency`, `#Small Devices`
 
 ---
 
 <a id="item-tech-news-6"></a>
-### [OpenAI 发布全球大选后报告：ChatGPT 助力选举公正](https://openai.com/index/global-post-election-report) ⭐️ 7.0/10
+### [开发者如何利用 Frontier AI 代理将想法转化为模拟](https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents/) ⭐️ 7.0/10
 
-OpenAI 发布全球大选后报告，指出 ChatGPT 在 2026 年大选周期中的影响，以及公司为支持选举公正所做的努力。
+开发者正在使用 NVIDIA 的 Omniverse 平台和 AI 代理来创建模拟，例如一位高中生开发者利用这些工具制作了一个机器人合唱团的模拟项目。
 
-rss · OpenAI 官方博客 · 12月17日 17:00
+rss · NVIDIA 官方博客 · 12月17日 17:00
 
-**「背景信息」** OpenAI 发布的全球选举后报告揭示了技术，特别是 ChatGPT，在 2026 年选举周期中的影响，以及该公司支持选举正直的努力。报告指出，自两年前选民投票以来，ChatGPT 的每周活跃用户增加了约 10 亿。前沿模型在推理和编码方面的改进，以及新的工具集成和代理工作流程，改变了人们探索、创造和构建的方式。OpenAI 的团队在技术不断演变的 2026 年选举周期中为世界各地的民主国家做好了多方面的准备。选举准备是行业、政府和民间社会共同的责任，OpenAI 致力于提供见解，以帮助合作伙伴、行业同行、监管机构和公众共同确保选举的安全和参与。报告突出了今年观察到的显著趋势和从我们的方法中得出的见解。
+**「背景信息」** NVIDIA 是一家总部位于加利福尼亚州圣克拉拉的美国跨国科技公司，专注于开发图形处理单元、系统芯片和应用编程接口，用于游戏、数据科学、高性能计算等领域。NVIDIA 的 Omniverse 平台是一个集合了库和微服务的平台，用于构建工业数字孪生和机器人仿真应用程序。Omniverse 平台通过提供 GPU 加速的物理、渲染和传感器仿真功能，帮助开发者创建复杂的模拟环境。在这个平台上，开发者可以利用前沿的 AI 模型，如 GPT-6 Astra，通过自然语言指令来指导 AI 代理，从而实现模拟场景的构建和调整。
 
-**「影响」** OpenAI 的全球选举后报告揭示了 ChatGPT 在 2026 年选举周期中的影响，以及该公司在支持选举诚信方面的努力。ChatGPT 的每周活跃用户数量增加了约 10 亿，这表明技术，尤其是 ChatGPT，在选举过程中的作用日益重要。对于普通民众来说，这意味着在获取准确、中立和可追溯的选举信息方面有了新的工具，同时也提醒了我们在技术日益普及的今天，保护选举诚信的重要性。
+**「影响」** 通过使用 NVIDIA 的 Omniverse 平台和 AI 代理，开发者能够将创意转化为模拟，这不仅为技术爱好者提供了学习和实践的机会，而且展示了 AI 在模拟开发中的潜力。例如，一位高中生开发者利用这些工具创建了一个机器人合唱团的模拟，这表明 AI 技术正逐渐走进普通人的生活，为日常生活中的创新提供了新的可能性。
 
 <details><summary>参考链接</summary>
 <ul>
-<li><a href="https://en.wikipedia.org/wiki/2026_United_States_elections">2026 United States elections - Wikipedia</a></li>
-<li><a href="https://apnews.com/projects/elections-2026/">2026 Midterm Election Results: Senate, House and... | AP News</a></li>
-<li><a href="https://www.cnn.com/election/2026">Election 2026 : Results, news and analysis | CNN Politics</a></li>
-<li><a href="https://openai.com/index/election-safeguards-2026/">Election information and safeguards in 2026 - OpenAI</a></li>
-<li><a href="https://openai.com/index/global-post-election-report/">Global post-election report - OpenAI</a></li>
-<li><a href="https://www.politico.com/news/2026/10/28/openai-election-war-room-interference-01137690">OpenAI launching election war room to track interference efforts</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Nvidia">Nvidia - Wikipedia</a></li>
+<li><a href="https://www.nvidia.com/en-us/omniverse/">Develop Physical AI Applications | NVIDIA Omniverse</a></li>
+<li><a href="https://www.leadtek.com/eng/omniverse/">Omniverse Platform - Leadtek</a></li>
+<li><a href="https://www.nvidia.com/en-us/omniverse/">Develop Physical AI Applications | NVIDIA Omniverse</a></li>
+<li><a href="https://www.frontiersin.org/journals/computer-science/articles/10.3389/fcomp.2024.1423129/pdf">A systemic survey of the Omniverse platform and its applications in...</a></li>
+<li><a href="https://300mind.studio/blog/how-nvidia-omniverse-is-transforming-multi-site-enterprise-workflows/">How NVIDIA Omniverse Transforms Multi-Site Enterprise... | 300Mind</a></li>
 
 </ul>
 </details>
 
-**标签**: `#technology in elections`, `#ChatGPT`, `#OpenAI`, `#election preparedness`, `#democracy`
-
----
-
-<a id="item-tech-news-7"></a>
-### [欧洲运营的免费后量子 CA：Magnolia](https://blog.magnolia-ca.eu/hello/) ⭐️ 7.0/10
-
-欧洲新推出的免费后量子认证机构 Magnolia，旨在通过 ACME 协议提供 Merkle Tree 证书，无需额外注册，为全球网站提供安全认证服务。
-
-hackernews · toomuchtodo · 12月17日 20:30 · [社区讨论](https://news.ycombinator.com/item?id=50942178)
-
-**「背景」** Magnolia 是一个由欧洲的 Geomys 公司运营的免费后量子认证机构。它旨在通过 ACME 协议提供全球性的 Merkle 树证书，而无需单独注册。这种证书旨在使网络上的身份验证迁移到后量子签名成为可能，尽管它们的大小几乎令人难以置信。Merkle 树证书是一种新一代的 X.509 证书，旨在使迁移变得实用。Magnolia 的开发团队由 WebPKI 和互联网基础设施领域的资深人士组成，包括 Merkle 树证书规范的共同作者和 Go 加密标准库的维护者。此外，Magnolia 的运营符合欧洲法律和运营框架，旨在提高网络公共基础设施的弹性和可靠性。
-
-**「影响」** Magnolia 的推出可能会对网络安全和互联网基础设施产生重要影响。它通过提供免费的量子后加密证书，有助于加速全球网络安全向量子后加密算法的过渡。这对于保护网站免受未来量子计算机的潜在威胁至关重要。对于普通用户来说，这意味着更安全的在线体验，尤其是在处理敏感信息时。此外，Magnolia 的欧洲运营位置可能会增加网络基础设施的弹性和可靠性，减少对单一地区的依赖。
-
-<details><summary>参考链接</summary>
-<ul>
-<li>Post-Quantum Cryptography: A Digital Armor - National Security Agency</li>
-<li>Quantum frontiers may be closer than they appear - Google Blog</li>
-<li>The Post-Quantum Cryptography Timeline Just Broke - Communications of the ACM -</li>
-<li>Data Centers in Upper Mag Megasite: Potential Impact and Concerns - Facebook</li>
-<li>[PDF] 16800 Magnolia St. - The City of Fountain Valley</li>
-<li>An Open Letter to the Coastal Commission on Magnolia Tank Farm - Surfrider Foundation</li>
-
-</ul>
-</details>
-
-**标签**: `#Cybersecurity`, `#Post-Quantum Cryptography`, `#Merkle Tree Certificates`, `#ACME Protocol`, `#Internet Infrastructure`
+**标签**: `#AI in Simulation`, `#NVIDIA Omniverse`, `#Developer Projects`, `#Technology Education`
 
 ---
 
 ## 研究与新知
 
 <a id="item-research-news-1"></a>
-### [NASA 领导层讨论月球基地任务控制](https://www.nasa.gov/news-release/nasa-leaders-gene-kranz-to-discuss-moon-base-mission-control/) ⭐️ 8.0/10
+### [推理语言模型：一个蓝图](https://arxiv.org/abs/2501.11223) ⭐️ 8.0/10
 
-NASA 领导层和前阿波罗任务指挥官 Gene Kranz 将讨论月球基地任务控制，为即将到来的 Artemis 计划提供支持。
+研究人员提出了一份关于推理语言模型（RLMs）的全面蓝图，旨在解决可访问性和可扩展性问题，简化其实施过程。
 
-rss · NASA 最新消息 · 12月17日 23:11
+rss · arXiv AI 预印本 · 12月18日 05:00
 
-**「背景信息」** NASA 的阿波罗计划飞行指挥官吉恩·克兰兹将与其他 NASA 领导人一起讨论月球基地任务控制。这次讨论将在 12 月 21 日通过 NASA 的休斯顿约翰逊航天中心进行，旨在分享支持月球基地和阿尔忒弥斯计划的愿景。随着 NASA 准备将阿尔忒弥斯宇航员送往月球基地——人类首个永久性月球前哨站，他们在地球上的支持对任务运营至关重要。讨论将涉及 NASA 局长贾里德·艾萨克曼、现任和前任飞行操作团队成员以及月球基地领导层。这次活动将在多个平台上进行直播。
+**「背景」** 推理语言模型（RLMs）是一种结合了强化学习、搜索启发式和大型语言模型（LLMs）的先进技术，如 OpenAI 的 o1 和 o3、DeepSeek-R1 和阿里巴巴的 QwQ。这些模型通过扩展 LLMs 的推理能力，重新定义了 AI 的问题解决能力。然而，由于成本高昂、性质专有和架构复杂，它们在可访问性和可扩展性方面存在挑战。为了解决这些问题，研究人员提出了一份全面的蓝图，该蓝图将 RLM 组件组织成一个模块化框架，该框架基于对所有 RLM 工作的调查和分析。这个框架包含了多种推理结构、推理策略、强化学习概念、监督方案和其他相关概念，并提供详细的数学公式和算法规范，以简化 RLM 的实施。
 
-**「影响」** 这次 NASA 领导层的讨论对于普通人的生活有着重要的启示。它不仅展示了人类在太空探索方面的巨大进步，也让我们思考未来科技如何改变我们的生活方式。例如，月球基地的建设可能会促进相关技术的发展，从而在日常生活中得到应用，比如提高通信技术、能源利用等。
+**「影响」** 这项关于推理语言模型（RLMs）的蓝图，为普通用户提供了深入了解和利用高级推理能力的途径。它通过简化 RLM 的实现，降低了设计和实验的门槛，使得更多的人能够接触到这种技术。这对于那些希望探索人工智能在解决问题中的应用的人来说，是一个重要的里程碑。
 
 <details><summary>参考链接</summary>
 <ul>
-<li><a href="https://www.nasa.gov/humans-in-space/artemis/">Moon to Mars | NASA &#x27;s Artemis Program - NASA</a></li>
-<li><a href="https://www.space.com/artemis-program.html">NASA &#x27;s Artemis program : Everything you need to know | Space</a></li>
-<li><a href="https://share.america.gov/what-lies-ahead-for-artemis-and-moon/">What lies ahead for Artemis and the moon ? - ShareAmerica</a></li>
-<li><a href="https://www.nasa.gov/humans-in-space/artemis/">Moon to Mars | NASA &#x27;s Artemis Program - NASA</a></li>
-<li><a href="https://www.space.com/astronomy/moon/artemis-moon-base-will-cover-hundreds-of-square-miles-with-hopping-drones-and-new-lunar-rovers-nasa-says">Artemis moon base will cover &#x27;hundreds of square miles&#x27; with... | Spac...</a></li>
-<li><a href="https://www.scienceabc.com/nature/universe/why-should-we-build-a-lunar-base-station">Moon Base : Why Should We Build A Base Station On The Moon ?</a></li>
+<li>Efficient Reasoning in Large Language Models: A Deep Dive ...</li>
+<li>What Are Large Reasoning Models (LRMs)? - Medium</li>
+<li>An Empirical Analysis of Deliberative and Adaptive Reasoning over ...</li>
+<li>rtemis.llm</li>
+<li>RAG Made LLMs Smarter. RLM Might Make Them Actually Intelligent.</li>
+<li>Reinforcement Learning based Personalization of LLMs</li>
 
 </ul>
 </details>
 
-**标签**: `#NASA`, `#Moon Base`, `#Artemis Programs`, `#Space Exploration`, `#Mission Control`, `#Technology`
+**标签**: `#Artificial Intelligence`, `#Machine Learning`, `#Reasoning Language Models`, `#RLMs`, `#Modular Framework`, `#Accessibility`, `#Scalability`
 
 ---
 
 <a id="item-research-news-2"></a>
-### [人类-人工智能决策中的协议陷阱](https://arxiv.org/abs/2612.17588) ⭐️ 8.0/10
+### [受聚四氟乙烯启发的自防水半导体在气体传感中的应用](https://www.nature.com/articles/s41467-026-80656-9) ⭐️ 8.0/10
 
-一项研究发现，在大量招聘过程中，人类专家与算法筛选器之间过度的协议会导致所选候选人的预期质量下降。
+一种受聚四氟乙烯启发的自防水半导体在气体传感领域展现出巨大潜力，为该领域带来了显著的进步。
 
-rss · arXiv 社会与计算预印本 · 12月17日 05:00
+rss · Nature Communications · 12月18日 00:00
 
-**「研究背景」** 在高量招聘过程中，许多公司采用两阶段流程，即算法筛选器先筛选候选人，然后由人类专家评估筛选出的候选人并做出最终选择。在这种情况下，筛选器通常被训练来重现专家的决定，并根据与专家的同意程度进行评估。这种逻辑是，如果专家被认为是对候选人质量的良好判断者，那么筛选器与专家之间的高度一致必须是有益的，或者至少不会对整体选择质量造成危害。然而，这项研究表明，当筛选器与专家之间存在过度一致时，与随机筛选相比，筛选器可能会降低所选候选人池的预期质量，即使筛选器和专家都能很好地预测候选人的质量。
+**「背景」** 聚四氟乙烯（PTFE）是一种由四氟乙烯合成的合成氟聚合物，因其耐热和化学惰性而具有多种应用。这种材料在工业中非常受欢迎，例如在烹饪器具和多种工业应用中。在最新的研究中，科学家们受到 PTFE 的启发，设计了一种新型的抗湿半导体材料，这种材料在气体传感应用中显示出巨大的潜力。这种半导体材料名为 Cd-NTP（NTP = p-硝基噻吩），其结构中的硝基苯（传感功能团）沿 Cd-S 骨架的对称排列，使得净偶极矩降至 0.07 德拜，从而提供了 136°的水接触角。这种抗湿性能超过了目前最先进的单组分材料和商用设备。
 
-**「影响」** 这项研究表明，在大量招聘过程中，人类专家与算法筛选器之间过度的协议可能会导致选出的候选人的预期质量下降。这意味着，如果算法筛选器仅仅是为了与人类专家的意见一致而进行筛选，那么它可能会忽视一些优秀的候选人，从而降低整体招聘质量。这对于普通人在求职时是一个重要的启示，意味着他们可能需要更加关注自己的独特性和优势，而不仅仅是与现有招聘算法的偏好相匹配。
+**「影响」** 这项研究为开发具有抗湿性能的半导体开辟了新的途径，这对于气体传感技术具有重要意义。它可能使得未来的气体传感器更加稳定和可靠，从而在环境保护、健康监测等领域发挥重要作用。
 
 <details><summary>参考链接</summary>
 <ul>
-<li><a href="https://www.fountain.com/posts/how-is-high-volume-hiring-different">How is high volume hiring different? - Fountain</a></li>
-<li><a href="https://www.youtube.com/watch?v=X7j8F16eSqs">How to make smart decisions more easily - YouTube</a></li>
-<li><a href="https://eric.ed.gov/?id=EJ1071389">EJ1071389 - A Contingency Model for Ethical Decision - Making by...</a></li>
-<li><a href="https://arxiv.org/html/2603.22152">More Isn’t Always Better: Balancing Decision Accuracy and Conformity...</a></li>
-<li><a href="https://research.mental-momentum.ai/r/how-algorithmic-bias-affects-hiring-5b8q1q">How Algorithmic Bias Affects Hiring , Loans, and Policing</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Polytetrafluoroethylene">Polytetrafluoroethylene - Wikipedia</a></li>
+<li><a href="https://www.roechling.com/sg/industrial/ptfe">PTFE - Polytetrafluoroethylene | Röchling SG</a></li>
+<li><a href="https://www.china-yfm.com/blog/guide-to-polytetrafluoroethylene-teflon/">Understanding Polytetrafluoroethylene Teflon: Uses and Safety...</a></li>
+<li>Comprehensive review on gas sensors: Unveiling recent developments and addressing challenges - ScienceDirect</li>
+<li>State-of-the-Art advances and challenges in wearable gas sensors for emerging applications: Innovations and future prospects - ScienceDirect</li>
+<li>Designing State-of-the-Art Gas Sensors: From Fundamentals to Applications - PubMed</li>
 
 </ul>
 </details>
 
-**标签**: `#Artificial Intelligence`, `#Human-AI Interaction`, `#Decision-Making`, `#Hiring Processes`, `#Technology Impact`
+**标签**: `#semiconductor`, `#gas sensing`, `#technology`, `#innovation`, `#research`
 
 ---
 
@@ -570,26 +574,25 @@ rss · arXiv 社会与计算预印本 · 12月17日 05:00
 <a id="item-world-news-1"></a>
 ### [欧盟对 TikTok 罚款 20 亿欧元，因其‘上瘾’设计](https://www.npr.org/2026/12/17/g-s1-160040/eu-fines-tiktok) ⭐️ 8.0/10
 
-欧盟对 TikTok 处以 20 亿欧元罚款，因其设计导致用户过度使用，特别是青少年用户。TikTok 被要求改变其设计，以保护年轻用户。
+欧盟对 TikTok 处以 20 亿欧元的罚款，因其设计导致用户过度使用，特别是青少年用户。
 
 rss · NPR 文化与新闻 · 12月17日 22:09
 
-**「背景」** TikTok 是一家广受欢迎的视频分享平台，以其独特的短视频和社交功能吸引了大量用户，尤其是青少年。然而，欧盟数字监管机构近日对 TikTok 处以 19 亿欧元（约合 20 亿美元）的罚款，原因是该平台的设计过于“上瘾”，对年轻用户尤其有害。欧盟的调查发现，TikTok 未能评估其设计对 1.89 亿欧盟用户（特别是青少年和易受伤害的成年人）所构成的“严重风险”。
+**「背景信息」** 欧盟对 TikTok 处以 19 亿欧元（约合 20 亿美元）的罚款，原因是该平台的设计过于“上瘾”，并要求进行改变以保护年轻用户。TikTok 的这种设计被认为对欧盟 27 个成员国中的 1.89 亿用户构成了“严重风险”，尤其是青少年和易受伤害的成年人。这项调查发现，TikTok 未能评估其视频分享平台的设计对用户可能造成的风险。根据研究，过度或强迫使用 TikTok 可能导致用户自我控制能力下降、注意力不集中和睡眠不足。此外，据称，近三分之一的青少年用户在 TikTok 上花费的时间远超过他们原本打算的时间，这导致他们睡眠不足，因为他们通常在夜间登录。
 
-**「影响」** 这项罚款对普通人的生活意味着，社交媒体平台的设计可能对青少年的健康构成威胁。这引发了一个问题：我们如何平衡使用社交媒体的便利性和保护青少年免受其潜在负面影响的需要？
+**「影响」** 这项罚款对普通人的生活意味着，社交媒体平台的设计可能不再以增加用户使用时间为首要目标。对于年轻人来说，这意味着他们可能需要更多的时间来关注自己的健康和睡眠，而不是被社交媒体平台所吸引。这也引发了一个问题：社交媒体平台应该如何平衡用户吸引力和用户健康。
 
 <details><summary>参考链接</summary>
 <ul>
-<li><a href="https://apnews.com/article/tiktok-fine-minors-children-social-media-8a224c67496fa130378b600b42e48e3f">TikTok hit with $2 billion fine for breaching EU digital ...</a></li>
-<li><a href="https://techcrunch.com/2026/12/17/tiktok-fined-2b-by-eu-over-harmful-impact-of-its-addictive-design/">TikTok fined $2B by EU over harmful impact of its ‘addictive ...</a></li>
-<li><a href="https://people.com/tiktok-fined-2b-by-european-union-for-addictive-app-design-12389240">TikTok Fined $2B by European Union for ‘Addictive Design’</a></li>
-<li><a href="https://www.theguardian.com/technology/2026/dec/17/tiktok-record-eu-fine-impact-app-social-media-european-commission">TikTok hit with record €1.9bn EU fine over impact of... | The Guardian</a></li>
-<li><a href="https://www.dw.com/en/eu-hits-tiktok-with-record-fine-over-addictive-design/a-80254730">EU hits TikTok with record fine over addictive design</a></li>
-<li><a href="https://www.france24.com/en/europe/20261217-eu-fines-tiktok-record-1-9-billion-euros-over-harmful-addictive-design">EU fines TikTok record €1.9 billion over &#x27;harmful&#x27; addictive... - Fran...</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Digital_Services_Act">Digital Services Act - Wikipedia</a></li>
+<li><a href="https://link.springer.com/chapter/10.1007/978-981-95-9226-5_2">A Brief History of EU Digital Law and Policy ... - Springer</a></li>
+<li><a href="https://www.consilium.europa.eu/en/policies/a-digital-future-for-europe/timeline-digital-europe/">Timeline - Digital Europe - Consilium</a></li>
+<li>TikTok fined $2 billion as EU targets features that keep users scrolling</li>
+<li><a href="https://www.zerohedge.com/technology/eu-slaps-tiktok-record-2b-fine-over-addictive-features-targeting-youth">EU Slaps TikTok With Record $2B Fine Over &quot;Addictive...&quot; | ZeroHedge</a></li>
 
 </ul>
 </details>
 
-**标签**: `#EU fine`, `#TikTok`, `#social media regulation`, `#digital ethics`, `#child safety`, `#platform design`
+**标签**: `#EU fine`, `#TikTok`, `#social media regulation`, `#digital well-being`, `#youth privacy`
 
 ---

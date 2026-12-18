@@ -5,38 +5,38 @@ date: 2026-12-18
 lang: en
 ---
 
-> From 4764 items, 20 important content pieces were selected
+> From 4704 items, 20 important content pieces were selected
 
 ---
 
 **Life &amp; Society**
-1. [Inside the Science of Boxing: Anthony Joshua&\#x27;s Stamina Strategy](#item-life-news-1) ⭐️ 8.0/10
-2. [Astronomers Detect Exomoons in Search for Alien Life](#item-life-news-2) ⭐️ 8.0/10
-3. [US Forest Service Buys Vast Lake Tahoe Plot in Landmark Conservation Deal](#item-life-news-3) ⭐️ 8.0/10
+1. [Inside the Science of Anthony Joshua&\#x27;s Boxing Training](#item-life-news-1) ⭐️ 8.0/10
+2. [Walking Soccer: A Game for All Ages](#item-life-news-2) ⭐️ 8.0/10
+3. [Astronomers Detect Exomoons in Search for Alien Life](#item-life-news-3) ⭐️ 8.0/10
 
 **Culture &amp; Conversation**
-1. [Comedian Rhod Gilbert&\#x27;s Kindness to BBC&\#x27;s Elis James](#item-culture-news-1) ⭐️ 8.0/10
-2. [Ancient Babylonian Epic Poem Unveiled: Lost Lines and a Shocking Plot Twist](#item-culture-news-2) ⭐️ 8.0/10
-3. [2026: Politically Aware Pop Music Makes a Mark](#item-culture-news-3) ⭐️ 8.0/10
-4. [Shop Owner Keeps Banksy Artwork Accessible](#item-culture-news-4) ⭐️ 8.0/10
+1. [Ancient Babylonian Epic Poem Unveiled: Lost Lines and a Shocking Plot Twist](#item-culture-news-1) ⭐️ 8.0/10
+2. [Best films of 2026 in the UK: No 1 – Minotaur](#item-culture-news-2) ⭐️ 8.0/10
+3. [Newport Shop Owner Keeps Banksy Artwork Accessible](#item-culture-news-3) ⭐️ 8.0/10
+4. [‘Avengers: Doomsday’ and ‘Dune 3’ Break Box Office Records](#item-culture-news-4) ⭐️ 8.0/10
 5. [Astronomers Discover the Closest Pair of Supermassive Black Holes from the Early Universe](#item-culture-news-5) ⭐️ 8.0/10
 
 **Financial News**
-1. [FEDS Paper: The Main Monetary Policy Shock](#item-finance-news-1) ⭐️ 8.0/10
-2. [European Central Bank Raises Interest Rates to Combat Inflation](#item-finance-news-2) ⭐️ 8.0/10
+1. [New Research Identifies Key Monetary Policy Shocks](#item-finance-news-1) ⭐️ 8.0/10
+2. [China&\#x27;s Fashion Brands Gain Global Traction](#item-finance-news-2) ⭐️ 7.0/10
+3. [European Central Bank Raises Interest Rates to Combat Inflation](#item-finance-news-3) ⭐️ 7.0/10
 
 **Technology News**
-1. [Mistral AI Launches Ultra-Efficient AI Models for Cyber Defense](#item-tech-news-1) ⭐️ 8.0/10
-2. [Rune&\#x27;s v2.6.0 Update: A Faster, More Efficient Alternative to Electron](#item-tech-news-2) ⭐️ 8.0/10
-3. [The Global Concern Over China&\#x27;s Control of Rare Earths](#item-tech-news-3) ⭐️ 8.0/10
-4. [Efficient AI Training on Small Devices: The Role of Concise Training Notes](#item-tech-news-4) ⭐️ 7.0/10
-5. [High School Developer Brings Robot Choir to Life with AI Simulations](#item-tech-news-5) ⭐️ 7.0/10
-6. [OpenAI&\#x27;s Global Post-Election Report: The Role of ChatGPT in 2026 Elections](#item-tech-news-6) ⭐️ 7.0/10
-7. [Magnolia: Europe&\#x27;s Free Post-Quantum CA for Global Security](#item-tech-news-7) ⭐️ 7.0/10
+1. [Thinking Machines&\#x27; Real-Time AI Model Inkling Interaction Now in Limited Preview](#item-tech-news-1) ⭐️ 8.0/10
+2. [Mistral AI Launches Ultra-Efficient AI Models for Cyber Defense](#item-tech-news-2) ⭐️ 8.0/10
+3. [Rune&\#x27;s v2.6.0 Update: A Faster, Leaner Alternative to Electron](#item-tech-news-3) ⭐️ 8.0/10
+4. [Why is the world so worried about China’s control of rare earths?](#item-tech-news-4) ⭐️ 8.0/10
+5. [Efficient AI Training on Small Devices: MIT&\#x27;s Concise Notes Technique](#item-tech-news-5) ⭐️ 7.0/10
+6. [Transforming Ideas into Simulations with AI Agents](#item-tech-news-6) ⭐️ 7.0/10
 
 **Research &amp; Ideas**
-1. [NASA Leaders Discuss Future of Moon Base Mission Control](#item-research-news-1) ⭐️ 8.0/10
-2. [The Agreement Trap in Human-AI Decision-Making](#item-research-news-2) ⭐️ 8.0/10
+1. [Reasoning Language Models: A Blueprint](#item-research-news-1) ⭐️ 8.0/10
+2. [Innovative Moisture-Resistant Semiconductor for Gas Sensing](#item-research-news-2) ⭐️ 8.0/10
 
 **World News**
 1. [EU Fines TikTok $2 Billion Over &\#x27;Addictive&\#x27; Design](#item-world-news-1) ⭐️ 8.0/10
@@ -46,51 +46,78 @@ lang: en
 ## Life &amp; Society
 
 <a id="item-life-news-1"></a>
-### [Inside the Science of Boxing: Anthony Joshua&\#x27;s Stamina Strategy](https://theconversation.com/how-i-helped-anthony-joshua-build-the-stamina-to-go-12-rounds-with-tyson-fury-299324) ⭐️ 8.0/10
+### [Inside the Science of Anthony Joshua&\#x27;s Boxing Training](https://theconversation.com/how-i-helped-anthony-joshua-build-the-stamina-to-go-12-rounds-with-tyson-fury-299324) ⭐️ 8.0/10
 
-Discover how sport scientist Rhys Morris helped Anthony Joshua build the stamina to go 12 rounds in his boxing match against Tyson Fury, emphasizing the crucial role of conditioning and fitness in high-intensity sports.
+Senior Lecturer Rhys Morris reveals the science behind Anthony Joshua&\#x27;s training for his boxing match against Tyson Fury, emphasizing the importance of stamina and recovery in high-intensity sports.
 
 rss · The Conversation · Dec 17, 14:42
 
-**「Understanding Anthony Joshua&\#x27;s Training with Tyson Fury」** Anthony Joshua, a renowned professional boxer, is known for his powerful punches. In preparation for his historic match against Tyson Fury, Joshua underwent rigorous training, focusing on stamina and conditioning. This training involved scientific methods to measure his body&\#x27;s oxygen usage, strength, and power. The training camp in Marbella, Spain, included long runs and intense exercise bike sessions to build endurance. The goal was to ensure Joshua could maintain his pace and recover between rounds, a crucial factor in a boxing match lasting 12 rounds. This approach highlights the importance of scientific training in high-intensity sports like boxing.
+**「Understanding Anthony Joshua&\#x27;s Training Methodology」** Anthony Joshua, a renowned heavyweight boxer, is known for his powerful punches. To prepare for his historic match against Tyson Fury, he underwent a rigorous training program designed by Rhys Morris, a Senior Lecturer in Strength &amp; Conditioning at Nottingham Trent University. This program focused on enhancing Joshua&\#x27;s stamina and recovery, crucial for enduring a 12-round boxing match. The training involved scientific measurements such as oxygen usage, heart rate, and muscle recovery, as well as physical exercises like long runs and sprinting on exercise bikes. The goal was to maintain his knockout power while being able to sustain a high pace over the entire match.
 
-**「The Real Impact of Training on Boxing Performance」** The story of Anthony Joshua&\#x27;s training for his match against Tyson Fury highlights the critical role of stamina and conditioning in high-intensity sports like boxing. It reveals that while punches thrown might be a significant statistic, the true measure of a fighter&\#x27;s performance lies in their ability to maintain intensity and recover quickly. This insight is particularly relevant for young readers interested in sports science, as it showcases the importance of physiological monitoring and tailored training programs in enhancing athletic performance.
+**「Impact on Ordinary Life」** The training methods used by Rhys Morris to help Anthony Joshua prepare for his boxing match against Tyson Fury can offer insights into the importance of endurance and recovery in high-intensity activities. This is particularly relevant for athletes and fitness enthusiasts who aim to improve their performance and endurance. The concept of monitoring heart rate, blood lactate levels, and muscle oxygen levels during training can be applied to various sports and fitness routines, helping individuals to understand their bodies&\#x27; responses to exercise and adjust their training accordingly.
 
 <details><summary>References</summary>
 <ul>
-<li><a href="https://en.wikipedia.org/wiki/Tyson_Fury">Tyson Fury - Wikipedia</a></li>
-<li><a href="https://www.youtube.com/watch?v=WZbdNu07c-c">The Story of Tyson Fury | Boxing Career Highlights - YouTube The Best Highlights &amp; Knockouts from Tyson Fury ... - YouTube Top Stories Tyson Fury - Wikipedia Tyson Fury Boxing Stats &amp; Career Highlights Tyson Fury Highlights and Videos - PBC Boxing | FOX Sports Tyson Fury vs Anthony Joshua full fight video highlights Tyson Fury - BoxRec</a></li>
-<li><a href="https://www.youtube.com/watch?v=e6wYpU0OFhI">The Best Highlights &amp; Knockouts from Tyson Fury ... - YouTube Top Stories Tyson Fury - Wikipedia Tyson Fury Boxing Stats &amp; Career Highlights Tyson Fury Highlights and Videos - PBC Boxing | FOX Sports Tyson Fury vs Anthony Joshua full fight video highlights Tyson Fury - BoxRec</a></li>
-<li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12610346/">Critical Narrative Review of the Applications of Near ...</a></li>
-<li><a href="https://www.mdpi.com/1424-8220/25/21/6798">Critical Narrative Review of the Applications of Near ... - MDPI</a></li>
-<li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC11052892/">Muscle Oximetry in Sports Science: An Updated Systematic ...</a></li>
+<li>ANTHONY JOSHUA’S TRAINING ROUTINE AND DIET PLAN – Fortis</li>
+<li>Train Like Heavyweight Champ Anthony Joshua - Best Boxing Workout</li>
+<li>How to Build a Lean, Muscular Physique like Anthony Joshua&#x27;s</li>
+<li><a href="https://en.wikipedia.org/wiki/Anthony_Joshua">Anthony Joshua - Wikipedia</a></li>
+<li><a href="https://www.youtube.com/watch?v=Kb2TS_BbNvg">TYSON FURY vs ANTHONY JOSHUA : THE REAL TRUTH... - YouTube</a></li>
+<li><a href="https://sportshard.com/sportshard-link-5666/">Tyson Fury &#x27; s trainer thinks he knows why Fury didn’t do well against ...</a></li>
 
 </ul>
 </details>
 
-**Tags**: `#sports science`, `#boxing`, `#fitness`, `#conditioning`, `#training`
+**Tags**: `#sports science`, `#boxing`, `#fitness`, `#training`, `#Anthony Joshua`, `#Tyson Fury`
 
 ---
 
 <a id="item-life-news-2"></a>
+### [Walking Soccer: A Game for All Ages](https://www.npr.org/2026/12/17/nx-s1-6078883/walking-soccer-senior-athletes-old-age-movement-aging) ⭐️ 8.0/10
+
+Walking soccer is a modified version of soccer designed for older adults, allowing them to stay active and enjoy the sport without the risks of running or contact.
+
+rss · NPR 健康 · Dec 17, 10:06
+
+**「What is Walking Soccer?」** Walking soccer is a modified version of traditional soccer designed for older adults. It was invented to address the physical limitations and health risks associated with running and contact in the sport. In walking soccer, players are required to walk instead of run, and the ball is kept close to the ground to avoid headers. This low-impact version of the game is played on a smaller pitch and has no contact, making it safer for older players. It was created by John Croot in England about 15 years ago, with the aim of encouraging seniors to stay active and combat social isolation. Walking soccer has gained popularity globally and is now played in at least 23 states across the United States, offering a safe and enjoyable way for older adults to remain active and engaged in the sport they love.
+
+**「Impact on Ordinary Life」** Walking soccer offers a practical solution for older adults to maintain physical activity and social interaction, addressing the challenge of staying active without the risk of injury. This adaptation of soccer promotes health and well-being by reducing joint impact and preventing common soccer injuries. It also serves as a social platform, fostering community and connection among players of diverse ages. For individuals looking to integrate regular exercise into their lifestyle, walking soccer provides a safe and enjoyable option.
+
+<details><summary>References</summary>
+<ul>
+<li>Some older players are opting for &quot;walking soccer&quot; to avoid injury</li>
+<li>Introducing Walking Soccer by Ignis Football Club Founded 2020</li>
+<li>Some older players are opting for &quot;walking soccer&quot; to avoid injury</li>
+<li><a href="https://www.health.harvard.edu/exercise-and-fitness/exercise-trend-alert-walking-soccer">Exercise trend alert: Walking soccer - Harvard Health</a></li>
+<li><a href="https://journal.letterly.io/blog/articles/the-benefits-of-walking-soccer/">The Benefits of Walking Soccer - Letterly Journal</a></li>
+<li><a href="https://www.japaninsides.com/walking-soccer-grows-popular-among-japanese-seniors-seeking-gentle-exercise-54849">Walking Soccer Grows Popular Among Japanese Seniors Seeking...</a></li>
+
+</ul>
+</details>
+
+**Tags**: `#senior sports`, `#health and fitness`, `#soccer`, `#active aging`, `#social engagement`
+
+---
+
+<a id="item-life-news-3"></a>
 ### [Astronomers Detect Exomoons in Search for Alien Life](https://theconversation.com/exomoons-found-orbiting-planets-beyond-the-solar-system-could-be-places-to-look-for-alien-life-but-astronomers-need-to-confidently-detect-them-first-299074) ⭐️ 8.0/10
 
 Astronomers have detected three exomoons orbiting distant exoplanets, expanding the search for alien life beyond our solar system.
 
 rss · The Conversation · Dec 17, 13:48
 
-**「Understanding Exoplanets and Exomoons」** An exoplanet is a planet that orbits a star outside our solar system. The discovery of exoplanets has been a significant achievement in astronomy, revealing that many stars have planets. Exomoons, on the other hand, are moons that orbit these exoplanets. The detection of exomoons is a relatively new field, and it has been challenging due to the vast distances and the faint signals they emit. The James Webb Space Telescope has been instrumental in this search, allowing astronomers to observe exoplanets and their potential moons. The concept of exomoons is intriguing because they could potentially host life, given the right conditions. This field of study is still in its infancy, with many discoveries yet to be made.
+**「Understanding Exomoons and Their Potential for Hosting Life」** Exomoons, or moons orbiting planets outside our solar system, have become a focus of interest in the field of astrobiology. These celestial bodies are of particular interest because they could potentially host life. The discovery of exomoons orbiting distant exoplanets is a significant development in the search for alien life. While we know of only one place that hosts biology—Earth—we have identified nearly 6,500 exoplanets, some of which appear to have conditions suitable for life. The detection of exomoons, such as those found orbiting the planet STORM 58, offers new targets in this search. These exomoons are particularly intriguing because they do not fit the typical patterns seen in our solar system, suggesting a diverse range of environments that could potentially support life. The challenge lies in detecting and confirming these exomoons, as they are elusive and difficult to observe. However, the potential they hold for astrobiological research makes them a compelling area of study.
 
-**「Implications for Ordinary Life」** The discovery of exomoons orbiting distant planets opens up a new frontier in the search for alien life. This could inspire young people to pursue careers in astronomy and astrobiology, fostering a deeper interest in space exploration and the natural sciences. It also raises the intriguing possibility that life might exist in more diverse forms and environments than we currently understand, challenging our perceptions of what is possible in the universe.
+**「Implications for Ordinary Life」** The discovery of exomoons orbiting distant planets could inspire a new wave of curiosity and imagination in young people about space and the possibility of life beyond Earth. It might lead to a greater interest in science and astronomy, encouraging more individuals to explore the cosmos and consider the vastness and mysteries of the universe.
 
 <details><summary>References</summary>
 <ul>
-<li><a href="https://en.wikipedia.org/wiki/Exoplanet">Exoplanet - Wikipedia</a></li>
-<li><a href="https://science.nasa.gov/exoplanets/">Exoplanets - NASA Science</a></li>
-<li><a href="https://www.esa.int/articles/about-us/directorates/science/exoplanets/how-to-find-an-exoplanet">How to find an exoplanet</a></li>
-<li><a href="https://en.wikipedia.org/wiki/Exomoon">Exomoon - Wikipedia</a></li>
-<li><a href="https://www.aanda.org/articles/aa/full_html/2026/10/aa61276-26/aa61276-26.html">That’s no moon: Exomoon survival and detection limitations</a></li>
-<li><a href="https://www.emergentmind.com/topics/exomoon">Exomoons : Natural Satellites of Exoplanets</a></li>
+<li>Exoplanet mission timeline - ESA</li>
+<li>The First Evidence of Exoplanets Was Recorded in 1917... A hundred ...</li>
+<li>Exoplanets - Las Cumbres Observatory</li>
+<li>Newly discovered &quot;exomoon&quot; challenges cosmic labels</li>
+<li>Survival of Exomoons Around Exoplanets - IOPscience</li>
+<li>New Exomoon Detection Technique | IFLScience</li>
 
 </ul>
 </details>
@@ -99,160 +126,142 @@ rss · The Conversation · Dec 17, 13:48
 
 ---
 
-<a id="item-life-news-3"></a>
-### [US Forest Service Buys Vast Lake Tahoe Plot in Landmark Conservation Deal](https://www.theguardian.com/us-news/2026/dec/17/us-forest-service-lake-tahoe-conservation-deal) ⭐️ 8.0/10
-
-The US Forest Service has acquired a significant plot near Lake Tahoe, preventing development and supporting wildlife habitats, marking a major conservation achievement.
-
-rss · The Guardian 环境 · Dec 17, 14:00
-
-**「Understanding the Lake Tahoe Conservation Deal」** The Lake Tahoe Basin, located in California, has been a focal point for environmental conservation efforts. The California Tahoe Conservancy, an organization dedicated to restoring and enhancing the natural and recreational resources of the area, manages over 4,700 state properties within this region. Despite decades of efforts and billions spent, Lake Tahoe still faces challenges such as water clarity issues and development pressures. This context highlights the significance of the recent acquisition by the US Forest Service. The deal, one of the largest conservation efforts in the area&\#x27;s history, involves the purchase of a vast plot of land near Lake Tahoe. This acquisition aims to prevent real estate development, support wildlife habitats, and promote ecological restoration and sustainable recreation. The Lake Tahoe Basin&\#x27;s conservation story is a testament to the ongoing efforts to balance development and environmental protection, serving as an inspiration for similar initiatives across the United States.
-
-**「Impact on Ordinary Life」** The acquisition of the Lake Tahoe plot by the US Forest Service has a direct impact on ordinary life by preserving open spaces and wildlife habitats. This not only protects the natural beauty of the area but also ensures a healthier environment for future generations. It raises awareness about the importance of conservation efforts and encourages communities to engage in sustainable practices, potentially leading to a broader shift towards environmental stewardship.
-
-<details><summary>References</summary>
-<ul>
-<li><a href="https://tahoe.ca.gov/">Tahoe Conservancy</a></li>
-<li><a href="https://calmatters.org/environment/2025/03/lake-tahoe-clarity-development/">Lake Tahoe still murky after decades of efforts and billions spent...</a></li>
-<li><a href="https://www.sierrasun.com/opinion/opinion-conservation-partnerships-are-an-opportunity-to-bridge-divides/">Opinion: Conservation partnerships are an... | SierraSun.com</a></li>
-<li><a href="https://www.ser.org/">Society for Ecological Restoration</a></li>
-<li><a href="https://www.researchgate.net/publication/343999181_Ecological_restoration_impact_on_total_terrestrial_water_storage">(PDF) Ecological restoration impact on total terrestrial water storage</a></li>
-<li><a href="https://slingshotcollective.org/5-looking-deeper-why-is-lake-tahoe-clarity-declining/">5 – Looking Deeper – Why is Lake Tahoe clarity declining? – Slingshot</a></li>
-
-</ul>
-</details>
-
-**Tags**: `#conservation`, `#environmental protection`, `#land acquisition`, `#ecological restoration`, `#wildlife habitats`
-
----
-
 ## Culture &amp; Conversation
 
 <a id="item-culture-news-1"></a>
-### [Comedian Rhod Gilbert&\#x27;s Kindness to BBC&\#x27;s Elis James](https://www.bbc.co.uk/news/articles/c8e3969k2r59o?at_medium=RSS&amp;at_campaign=rss) ⭐️ 8.0/10
-
-Comedian Rhod Gilbert generously paid off BBC&\#x27;s Elis James&\#x27;s overdraft early in his career, showcasing a supportive community within the comedy industry.
-
-rss · BBC 文化娱乐 · Dec 17, 18:31
-
-**「About Rhod Gilbert」** Rhod Gilbert is a renowned Welsh comedian and television and radio presenter. Born on October 18, 1968, Gilbert has made a significant impact in the comedy industry. He was nominated for the Perrier Best Newcomer Award in 2005, highlighting his early success and talent. Gilbert&\#x27;s journey in comedy has been marked by his ability to connect with audiences and share personal stories, often touching on themes of resilience and personal growth. His experiences, both on and off stage, have contributed to his unique style and popularity among fans.
-
-**「The Impact of Rhod Gilbert&\#x27;s Kindness」** This story of Rhod Gilbert paying off Elis James&\#x27;s overdraft serves as a powerful reminder of the supportive community within the comedy industry. It highlights the importance of mentorship and kindness, especially in the face of career struggles. For young adults, it raises questions about how they can support and uplift others in their communities, fostering a sense of solidarity and mutual support.
-
-<details><summary>References</summary>
-<ul>
-<li><a href="https://en.wikipedia.org/wiki/Rhod_Gilbert">Rhod Gilbert - Wikipedia</a></li>
-<li><a href="https://www.theguardian.com/stage/2023/jan/02/rhod-gilbert-cancer-humour-welsh-standup">Rhod Gilbert: ‘I think about my cancer 24/7. But... | The Guardian</a></li>
-<li><a href="https://www.youtube.com/watch?v=oHv__ouJl6w">Rhod Gilbert Explains The MeanIng Behind His Special - YouTube</a></li>
-<li>Elis James and John Robins podcast with Rhod Gilbert - Facebook</li>
-
-</ul>
-</details>
-
-**Tags**: `#Comedy`, `#Kindness`, `#Resilience`, `#Career`, `#Community`
-
----
-
-<a id="item-culture-news-2"></a>
 ### [Ancient Babylonian Epic Poem Unveiled: Lost Lines and a Shocking Plot Twist](https://www.smithsonianmag.com/smart-news/for-decades-modern-wars-prevented-researchers-from-learning-more-about-this-bloody-3000-year-old-babylonian-epic-poem-they-recovered-120-lost-lines-and-a-plot-twist-for-the-ages-180990078/) ⭐️ 8.0/10
 
 Researchers have uncovered 120 lost lines from the 3,000-year-old Babylonian epic poem, the Erra Epic, revealing a surprising twist: Babylon&\#x27;s own patron god ordered its destruction.
 
 rss · Smithsonian 历史与文化 · Dec 17, 22:51
 
-**「Understanding the Erra Epic」** The Erra Epic is an ancient Babylonian poem, believed to be composed around the turn of the second to the first millennium B.C.E. It is a dramatic narrative that revolves around the gods Marduk and Erra, and it is considered the Babylonian counterpart to Homer&\#x27;s Iliad. The poem was initially composed on clay tablets and has been a subject of study for researchers, though it has been fragmented over time. The recent discovery of 120 lost lines from the poem, thanks to AI-assisted database technology, has provided new insights into the story of Babylon&\#x27;s destruction and the role of its patron god, Marduk. This finding is significant as it offers a deeper understanding of ancient Babylonian history and culture.
+**「Understanding the Erra Epic」** The Erra Epic is an ancient Babylonian poem, believed to have been composed around the turn of the second to the first millennium BCE. It is a dramatic narrative that revolves around the gods Marduk and Erra, and it is unique in that it names its author, Kabti-ilī-Marduk. The poem, which deals with the turmoil following the collapse of the Late Bronze Age, is often compared to Homer&\#x27;s Iliad as a Babylonian counterpart. The discovery of 120 previously unknown lines from the epic has provided new insights into Babylonian history and culture, particularly regarding the fall of Babylon and the role of their gods. This discovery was made possible through the use of AI-assisted databases and the examination of cuneiform tablets, some of which were excavated in Iraq and had remained unexamined for decades due to wars in the region.
 
-**「Impact on Ordinary Life」** The discovery of 120 lost lines from the Erra Epic offers a glimpse into the ancient Babylonians&\#x27; understanding of their own destruction. This finding challenges previous interpretations and reveals a new perspective on the role of gods in historical events. It raises questions about how ancient cultures perceived and explained natural and human-made disasters, and how these perceptions might influence our understanding of history and the role of divine will in human affairs.
+**「Impact on Ordinary Life」** The discovery of the lost lines from the Erra Epic not only enriches our understanding of ancient Babylonian history and religion but also highlights the power of technology in preserving and interpreting ancient texts. This breakthrough could inspire modern educators and researchers to explore the potential of AI and digital tools in uncovering hidden knowledge from the past, potentially leading to new insights in various historical and cultural fields.
 
 <details><summary>References</summary>
 <ul>
-<li><a href="https://en.wikipedia.org/wiki/Marduk">Marduk - Wikipedia</a></li>
-<li><a href="https://www.sott.net/article/509982-Erra-Epic-The-Babylonian-counterpart-to-the-Iliad">Erra Epic : The Babylonian counterpart to the Iliad... — Sott.net</a></li>
-<li><a href="https://nypost.com/2026/12/17/science/ai-restoration-of-the-3000-year-old-erra-epic-reveals-divine-plan-of-destruction/">AI restoration of the 3,000-year-old Erra Epic reveals divine plan of...</a></li>
-<li><a href="https://en.wikipedia.org/wiki/Erra_%28god%29">Erra (god) - Wikipedia</a></li>
-<li><a href="https://www.sott.net/article/509982-Erra-Epic-The-Babylonian-counterpart-to-the-Iliad">Erra Epic : The Babylonian counterpart to the Iliad — Secret History</a></li>
-<li><a href="https://phys.org/news/2026-12-babylonian-erra-epic-previously-unknown.html">Babylonian Erra Epic : 120 previously unknown lines discovered</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Epic_of_Gilgamesh">Epic of Gilgamesh - Wikipedia</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Ludlul_b%C4%93l_n%C4%93meqi">Ludlul bēl nēmeqi - Wikipedia</a></li>
+<li><a href="https://www.worldhistory.org/article/225/enuma-elish---the-babylonian-epic-of-creation---fu/">Enuma Elish - The Babylonian Epic of Creation - Full Text For Decades, Modern Wars Prevented Researchers From Learning ... Ludlul bēl nēmeqi - Wikipedia 120 Lost Verses of Ancient Mesopotamian Epic Rewrite the ... Babylonian Literature, Myths and Scholarly Texts Babylonian Epic of Creation | Oxford Classical Dictionary ...</a></li>
+<li>Babylonian religion - Wikipedia</li>
+<li>Babylonian Gods: Myths of Wisdom, Power, and Creation</li>
+<li>The Gods Of Babylon [Chapter I]</li>
+<li>Newly Deciphered Babylonian Verses Reveal How Assyrian Kings Tainted an Ancient Literary Masterpiece | Arkeonews</li>
+<li>Erra (god) - Wikipedia</li>
+<li>(PDF) N.N. May 2026 THE POEM OF ERRA, THE EPIC OF HEALERS | Academia</li>
 
 </ul>
 </details>
 
-**Tags**: `#Ancient History`, `#Babylonian Epic`, `#AI in Archaeology`, `#Historical Discovery`, `#Cultural Insight`
+**Tags**: `#Babylonian Epic`, `#Ancient Literature`, `#Historical Discovery`, `#AI in Archaeology`, `#Cuneiform Tablets`
+
+---
+
+<a id="item-culture-news-2"></a>
+### [Best films of 2026 in the UK: No 1 – Minotaur](https://www.theguardian.com/film/2026/dec/18/best-films-of-2026-in-the-uk-no-1-minotaur) ⭐️ 8.0/10
+
+The film &\#x27;Minotaur&\#x27; tops the list of best films in the UK for 2026, offering a profound and culturally significant exploration of war&\#x27;s impact on a Russian couple&\#x27;s life.
+
+rss · The Guardian 电影 · Dec 18, 06:00
+
+**「About the Film &\#x27;Minotaur&\#x27;」** Minotaur is a drama film directed by Andrey Zvyagintsev, a renowned filmmaker known for his deep and introspective works. The film delves into the profound impact of war on a Russian couple&\#x27;s life, offering a cultural and thematic analysis that resonates particularly with young audiences. Set against the backdrop of Russia&\#x27;s ongoing conflict, Minotaur provides a glimpse into the lives of ordinary citizens, far from the political arena, who are affected by the violence and uncertainty of war.
+
+**「Impact on Ordinary Life」** The film &\#x27;Minotaur&\#x27; offers a profound look into the personal impact of war on a Russian couple, reflecting the broader societal effects of conflict. This portrayal can serve as a powerful reminder for young viewers about the real-life consequences of war, encouraging a deeper understanding of the human cost beyond the headlines.
+
+<details><summary>References</summary>
+<ul>
+<li>Andrey Zvyagintsev Movies List | Rotten Tomatoes | Rotten Tomatoes</li>
+<li>Andrey Zvyagintsev – Movies, Bio and Lists on MUBI</li>
+<li>Andrey Zvyagintsev - IMDb</li>
+<li><a href="https://en.wikipedia.org/wiki/Andrey_Zvyagintsev">Andrey Zvyagintsev - Wikipedia</a></li>
+<li><a href="https://www.nytimes.com/2026/11/14/movies/andrey-zvyagintsev-minotaur.html">In ‘ Minotaur ,’ Andrey Zvyagintsev Confronts the Costs of Putin’s War...</a></li>
+<li><a href="https://www.hollywoodreporter.com/movies/movie-news/andrey-zvyagintsev-on-minotaur-russian-corruption-and-war-1236602181/">Andrey Zvyagintsev on &#x27; Minotaur ,&#x27; Russian Corruption, War and Exile</a></li>
+
+</ul>
+</details>
+
+**Tags**: `#Film`, `#Drama`, `#War Impact`, `#Cultural Analysis`, `#Russian Cinema`
 
 ---
 
 <a id="item-culture-news-3"></a>
-### [2026: Politically Aware Pop Music Makes a Mark](https://www.theguardian.com/music/2026/dec/17/2026-politics-pop-music) ⭐️ 8.0/10
+### [Newport Shop Owner Keeps Banksy Artwork Accessible](https://www.bbc.co.uk/news/articles/cqvg22nj7dd0o?at_medium=RSS&amp;at_campaign=rss) ⭐️ 8.0/10
 
-In 2026, pop music artists like Olivia Rodrigo, Bad Bunny, and Billie Eilish used their fame to address political issues, signaling a cultural shift among young artists towards social activism.
-
-rss · The Guardian 音乐 · Dec 17, 17:20
-
-**「Understanding the Rise of Politically Aware Pop Music in 2026」** In 2026, pop music artists like Olivia Rodrigo, Bad Bunny, and Billie Eilish began using their platforms to address political issues, marking a significant cultural shift. Olivia Rodrigo has been known for her political stance since 2021, as seen in her support for Democratic gubernatorial candidate Amy Acton and her political statements at events like the Daisy Chain Fields festival. Bad Bunny, during the 2026 Grammy Awards, made a powerful speech against ICE and for love over hate, reflecting the intersection of art and politics. Similarly, Billie Eilish has been vocal about her political views, defending her statements against the Trump administration and ICE. This trend of politically aware pop music shows a genuine connection to societal concerns among young artists.
-
-<details><summary>References</summary>
-<ul>
-<li><a href="https://thepolypost.com/opinion/2026/09/15/olivia-rodrigo-sets-standard-for-pop-daisy-chain-fields-makes-political-statement/">Olivia Rodrigo sets standard for pop - The Poly Post</a></li>
-<li><a href="https://www.tiktok.com/discover/olivia-rodrigo-political-stance">Olivia Rodrigo Political Stance | TikTok</a></li>
-<li><a href="https://www.foxnews.com/media/olivia-rodrigo-calls-women-focused-festival-one-hundred-percent-political">Olivia Rodrigo calls Daisy Chain Fields festival ‘one... | Fox News</a></li>
-<li><a href="https://www.usatoday.com/story/entertainment/celebrities/2026/02/01/bad-bunny-grammys-full-speech/88469022007/">Bad Bunny says &#x27;ICE Out&#x27; during Grammys speech — Read his ...</a></li>
-<li><a href="https://www.rollingstone.com/music/music-news/bad-bunny-grammys-speech-ice-out-1235509295/">Bad Bunny Condemns ICE, Calls for Love Over Hate at 2026 ...</a></li>
-<li><a href="https://www.businessinsider.com/bad-bunny-grammys-album-of-the-year-wins-political-meaning-2026-2">Bad Bunny&#x27;s 2026 Grammy Wins Are Inherently Political ...</a></li>
-<li><a href="https://www.theguardian.com/music/2026/dec/17/2026-politics-pop-music">Neutrality is a cop-out: why 2026 was the year for ...</a></li>
-<li><a href="https://www.thewrap.com/culture-lifestyle/culture/billie-eilish-political-statements-anti-ice-grammys-billionaires-elon-musk/">Billie Eilish Defends Political Activism and Anti-ICE Statements</a></li>
-<li><a href="https://www.usmagazine.com/celebrity-news/news/what-did-billie-eilish-say-during-her-speech-at-the-2026-grammy-awards/">What Did Billie Eilish Say During Her Speech at the 2026 ...</a></li>
-
-</ul>
-</details>
-
-**Tags**: `#politics`, `#pop music`, `#social activism`, `#music industry`, `#2026 trends`
-
----
-
-<a id="item-culture-news-4"></a>
-### [Shop Owner Keeps Banksy Artwork Accessible](https://www.bbc.co.uk/news/articles/cqvg22nj7dd0o?at_medium=RSS&amp;at_campaign=rss) ⭐️ 8.0/10
-
-A Newport shop owner chooses not to profit from a confirmed Banksy artwork on his wall, aiming to keep it accessible to the public.
+A Newport shop owner is refusing to profit from a confirmed Banksy artwork on his wall, aiming to keep it accessible to the public, sparking a debate on the value and authenticity of street art.
 
 rss · BBC 文化娱乐 · Dec 17, 17:45
 
-**「Understanding Banksy and Street Art」** Banksy is a renowned street artist known for his satirical and subversive artwork, which often addresses social and political issues. His identity remains a mystery, and he has been active since the 1990s. Banksy&\#x27;s work is characterized by its distinctive stencilling technique and dark humor, making it instantly recognizable. Street art, like Banksy&\#x27;s, has gained significant cultural significance, reflecting the creativity and commentary of urban communities. This form of public art can spark conversations and debates about the role of art in society and its ability to challenge norms.
+**「Understanding Banksy and Street Art」** Banksy is a renowned street artist known for his anonymous identity and his impactful, often political artwork. He began his career as a freehand graffiti artist and later adopted stenciling to speed up his work. Banksy&\#x27;s art is characterized by its use of satire, subversion, dark humor, and irony, delivering powerful social, political, and humanist messages to the public. His work is celebrated for its ability to challenge the authority of political and art institutions. This background is crucial in understanding the significance of Banksy&\#x27;s artwork appearing on a shop wall in Newport and the subsequent debate over its value and authenticity.
 
-**「The Lasting Impact of Street Art」** The story of the Newport shop owner choosing not to profit from the confirmed Banksy artwork highlights the evolving cultural significance of street art. It raises a question about how public art can foster community engagement and cultural appreciation, rather than becoming a mere commodity. This reflects a broader shift in how people value and interact with street art, emphasizing its role in public spaces and its potential to spark meaningful conversations.
+**「The Power of Public Art」** The story of the Banksy artwork in Newport highlights the transformative power of public art. It not only brings communities together but also sparks conversations about the value and authenticity of street art. This event encourages us to consider how public spaces can be used to express creativity and foster community engagement.
 
 <details><summary>References</summary>
 <ul>
 <li><a href="https://en.wikipedia.org/wiki/Banksy">Banksy - Wikipedia</a></li>
-<li><a href="https://www.theartstory.org/artist/banksy/">Banksy Street Art , Bio, Ideas | TheArtStory</a></li>
-<li><a href="https://www.canvasprintsaustralia.net.au/the-banksy-effect-on-neighborhoods-the-impact-of-his-artwork/">The Banksy Effect on Neighbourhoods: The Impact of His Artwork</a></li>
-<li><a href="https://maddoxgallery.com/blogs/news/the-banksy-effect-how-banksy-legitimised-street-art">The Banksy Effect - A Look at Banksy&#x27;s Impact on Society ...</a></li>
-<li><a href="https://www.canvasprintsaustralia.net.au/banksys-prints-and-the-power-of-public-art-impact-on-communities/">Banksy&#x27;s Prints and the Power of Public Art</a></li>
+<li><a href="https://www.theartstory.org/artist/banksy/">Banksy Street Art, Bio, Ideas | TheArtStory</a></li>
+<li><a href="https://www.britannica.com/biography/Banksy">Banksy | Identity, Art, Auction, Shredded Painting, &amp; Facts ... BANKSY SUMMARY TIMELINE Banksy: Biography, Artist, Graffiti and Street Art, Identity The Story Behind Banksy - Smithsonian Magazine Banksy – Smarthistory</a></li>
+<li>Banksy: Taking the Creative World by Storm | by Larisa Laborin - Medium</li>
+<li>RIP the Banksy We Once Knew: The Lost Battle Against Capitalism and ...</li>
+<li>Banksy: Works, Meaning and Street Art | KUADROS</li>
+<li><a href="https://caringmagazine.org/create-beauty-spread-good/">10 best public art projects for community good - Caring Magazine</a></li>
+<li><a href="https://www.creativecatalyzers.org/15-community-art-projects-that-bring-neighborhoods-together/">15 Community Art Projects That Bring Neighborhoods Together</a></li>
+<li><a href="https://makerjawn.org/culture-in-action/art-as-civic-engagement-projects-that-breathe-life-into-public-spaces/">Art as Civic Engagement: Projects That Breathe Life into ...</a></li>
 
 </ul>
 </details>
 
-**Tags**: `#Banksy`, `#Street Art`, `#Cultural Shifts`, `#Public Art`, `#Newport`
+**Tags**: `#Banksy`, `#Street Art`, `#Cultural Phenomenon`, `#Community Engagement`, `#Art Debate`
+
+---
+
+<a id="item-culture-news-4"></a>
+### [‘Avengers: Doomsday’ and ‘Dune 3’ Break Box Office Records](https://deadline.com/2026/12/box-office-avengers-doomsday-dune-3-1237254065/) ⭐️ 8.0/10
+
+‘Avengers: Doomsday’ shattered the preview night record with over $72 million in the U.S., while ‘Dune 3’ also achieved impressive $19 million+ in previews, highlighting strong box office trends.
+
+rss · Deadline 影视 · Dec 18, 04:48
+
+**「Understanding the Box Office Success of &\#x27;Avengers: Doomsday&\#x27; and &\#x27;Dune 3&\#x27;」** The box office success of &\#x27;Avengers: Doomsday&\#x27; and &\#x27;Dune 3&\#x27; can be attributed to their impressive preview night performances. &\#x27;Avengers: Doomsday&\#x27;, directed by the Russo Brothers, shattered the previous preview night record with over $72 million in the U.S., surpassing the previous record held by &\#x27;Spider-Man: Brand New Day&\#x27;. This achievement is significant as it indicates a strong audience interest and potential cultural impact. The movie is set to be released across 4,020 theaters, including 1,500 premium large format screens and 250 motion screens. Meanwhile, &\#x27;Dune 3&\#x27;, directed by Denis Villeneuve, has also performed well with its week-long previews, accumulating over $19 million. Both movies have received positive audience scores on Rotten Tomatoes, further contributing to their box office success. &\#x27;Dune 3&\#x27; is expected to open to $100 million at the overseas box office, with China set to open on December 31st.
+
+**「Impact on Moviegoers」** The record-breaking preview nights of &\#x27;Avengers: Doomsday&\#x27; and &\#x27;Dune 3&\#x27; indicate a strong interest in these films among moviegoers. This could lead to longer lines and higher ticket prices, as theaters maximize their revenue from these popular movies. For fans, this means a potentially more crowded cinema experience, but also the chance to see two highly anticipated films in the same weekend.
+
+<details><summary>References</summary>
+<ul>
+<li>Doomsday North America Box Office: How Much It Needs To Hit $2B ...</li>
+<li>Avengers: Doomsday – BIGGEST Movie Ever? Can It Earn 3 Billion ...</li>
+<li><a href="https://en.wikipedia.org/wiki/Dune:_Part_Three">Dune : Part Three - Wikipedia</a></li>
+<li><a href="https://deadline.com/2026/12/box-office-dune-part-three-1237252966/">Box Office : &#x27; Dune : Part Three &#x27; Previews Ringing Up $17M+ U.S.</a></li>
+<li><a href="https://www.sacnilk.com/quicknews/Dune_Part_Three_2026_Box_Office_Collection_Day_1">Dune : Part Three Box Office Collection Day 1 | Sacnilk</a></li>
+<li>Enjoying movies alone and fond memories of sci-fi with family</li>
+<li>Avengers: Doomsday vs Dune: Part Three in Premium Screen Crunch</li>
+<li>Avengers: Doomsday, Dune: Part Three &amp; Jumanji 3 Represent New ...</li>
+
+</ul>
+</details>
+
+**Tags**: `#Box Office`, `#Avengers: Doomsday`, `#Dune 3`, `#Record-Breaking`, `#Preview Night`, `#Cinema`
 
 ---
 
 <a id="item-culture-news-5"></a>
 ### [Astronomers Discover the Closest Pair of Supermassive Black Holes from the Early Universe](https://www.smithsonianmag.com/smart-news/two-supermassive-black-holes-from-the-early-cosmos-are-just-570-light-years-apart-making-them-the-closest-known-duo-of-their-time-180990073/) ⭐️ 8.0/10
 
-Astronomers have found the closest pair of supermassive black holes from the early universe, existing just two billion years after the Big Bang. This discovery, made possible by rare astronomical alignment, provides valuable insights into the growth of these black holes and the formation of galaxies.
+Astronomers have discovered the closest pair of supermassive black holes from the early cosmos, existing just 570 light-years apart. This discovery, made possible by rare astronomical alignment, provides valuable insights into the growth of these black holes and the formation of galaxies.
 
 rss · Smithsonian 历史与文化 · Dec 17, 19:51
 
-**「Understanding the Formation of Galaxies」** Galaxies, the vast collections of stars, planets, and other celestial bodies, are formed through a complex process that scientists are still studying. According to the theory of structure formation, galaxies are believed to have originated from tiny quantum fluctuations in the aftermath of the Big Bang. These fluctuations led to the formation of clumps of matter, which then attracted more matter through gravity, eventually growing into the galaxies we see today. The process involves various stages, including the initial clumping of matter, the formation of stars, and the development of the galaxies&\#x27; structures. This ongoing research helps us understand the evolution of galaxies and the universe itself.
+**「Understanding the Early Universe: Supermassive Black Holes and Galaxy Formation」** Supermassive black holes, like those recently discovered by astronomers, are key to understanding the early stages of the universe and galaxy formation. According to the Lambda-CDM model, the universe began with tiny quantum fluctuations that led to the formation of galaxies. This process, known as galaxy formation and evolution, is thought to have started around 400-500 million years after the Big Bang. The interplay between gravity and the distribution of matter in the early universe was crucial in the aggregation of matter and the formation of stars and galaxies. The discovery of two supermassive black holes, existing just two billion years after the Big Bang, provides valuable insights into how these mysterious objects grow and how galaxies are shaped.
 
-**「Implications for Ordinary Life」** The discovery of the closest known pair of supermassive black holes from the early cosmos offers a glimpse into the early stages of galaxy formation. This finding could potentially change our understanding of how galaxies and black holes evolve. For ordinary life, this means that the mysteries of the universe, once confined to the realm of astrophysics, might one day offer insights into our own existence and the cosmos we inhabit.
+**「Implications for Ordinary Life」** The discovery of the closest known pair of supermassive black holes from the early cosmos offers a glimpse into the early stages of galaxy formation. This finding could potentially change our understanding of how galaxies and black holes evolve. For ordinary life, this means that the mysteries of the universe continue to unfold, and our knowledge of the cosmos deepens, inspiring curiosity and a deeper appreciation for the vastness and complexity of the universe we inhabit.
 
 <details><summary>References</summary>
 <ul>
 <li><a href="https://en.wikipedia.org/wiki/Galaxy_formation_and_evolution">Galaxy formation and evolution - Wikipedia</a></li>
-<li><a href="https://imagine.gsfc.nasa.gov/educators/galaxies/imagine/formation.html">The Hidden Lives of Galaxies - Formation of Galaxies</a></li>
-<li><a href="https://www.space.com/how-galaxies-form">How galaxies form: Theories, variants and growth | Space</a></li>
-<li><a href="https://www.britannica.com/science/gravitational-lens">Gravitational lens | Black Holes, Quasars &amp; Galaxies | Britannica</a></li>
-<li>Rule-breaking supermassive black hole discovered in the early universe - Phys.org</li>
-<li>Black hole - Wikipedia</li>
+<li><a href="https://brainly.com/question/37961463">[FREE] What happened sometime after the first five minutes of the Big ...</a></li>
+<li><a href="https://brainly.ph/question/30702933">What caused the aggregation of matter and the formation ... - Brainly.ph</a></li>
+<li>Gravitational Lensing - Edge.org</li>
+<li><a href="https://www.nature.com/articles/s41586-024-07052-5">A small and vigorous black hole in the early Universe | Nature</a></li>
 
 </ul>
 </details>
@@ -264,24 +273,24 @@ rss · Smithsonian 历史与文化 · Dec 17, 19:51
 ## Financial News
 
 <a id="item-finance-news-1"></a>
-### [FEDS Paper: The Main Monetary Policy Shock](https://www.federalreserve.gov/econres/feds/the-main-monetary-policy-shock.htm) ⭐️ 8.0/10
+### [New Research Identifies Key Monetary Policy Shocks](https://www.federalreserve.gov/econres/feds/the-main-monetary-policy-shock.htm) ⭐️ 8.0/10
 
-A research paper by the Federal Reserve proposes a new method to identify main monetary policy shocks and their impact on the economy over the last 30 years, offering insights relevant for students of accounting and finance.
+A groundbreaking research paper by the Federal Reserve proposes a new method to pinpoint the main monetary policy shock and its effects on the economy over the last three decades. This study could significantly impact how students of accounting and finance understand macroeconomic fluctuations.
 
 rss · 美联储 FEDS 经济金融工作论文 · Dec 17, 16:58
 
-**「Understanding Monetary Policy Shocks」** The Federal Reserve, the central banking system of the United States, has a long history of innovation in understanding and using monetary policy. This policy is crucial for promoting maximum employment and stable prices in the U.S. economy. The Federal Reserve&\#x27;s approach to monetary policy has evolved significantly, especially since the financial crisis of 2008. One key aspect of this policy is the identification of monetary policy shocks, which are sudden changes in monetary policy that can have a significant impact on the economy. This research paper by the Federal Reserve proposes a new method to identify these shocks and analyze their impact over the last 30 years, offering valuable insights for students of accounting and finance.
+**「Understanding Monetary Policy Shocks」** Monetary policy refers to the actions taken by a central bank, like the Federal Reserve in the United States, to control the money supply and influence interest rates. These actions are aimed at achieving economic goals such as controlling inflation, stabilizing prices, and promoting economic growth. The research paper by Boehm, Kim, and Kroner introduces a new method to identify the main monetary policy shock, which is a significant change in monetary policy that can have a substantial impact on the economy. This method uses high-frequency yield-curve surprises and other economic indicators to analyze the effects of monetary policy changes over the last 30 years. Understanding these shocks is crucial for students of accounting and finance as it helps in analyzing macroeconomic fluctuations and their implications for financial markets and businesses.
 
-**「Understanding the Impact of Monetary Policy Shocks」** This research paper by the Federal Reserve offers a new method to identify and understand the main monetary policy shocks and their effects on the economy over the last 30 years. For accounting and finance students, this insight is crucial as it provides a deeper understanding of how monetary policy can influence economic fluctuations, interest rates, stock markets, exchange rates, and asset prices. This knowledge can be particularly useful in analyzing financial statements and predicting market trends.
+**「Impact on Economic Understanding」** This research paper provides a new method for identifying the main monetary policy shock, offering insights into how monetary policy affects the economy. For accounting and finance students, this could mean a deeper understanding of how macroeconomic fluctuations are influenced by monetary policy decisions. It could lead to more informed analysis of financial statements and economic trends, potentially enhancing their ability to predict and respond to economic changes.
 
 <details><summary>References</summary>
 <ul>
-<li>Federal Reserve Monetary Policy Timeline - FRASER | FRASER | St. Louis Fed</li>
-<li>Monetary Policy - Federal Reserve History</li>
-<li>Open Market Operations - Federal Reserve Board</li>
-<li><a href="https://www.academia.edu/figures/50931147/table-2-the-impact-of-monetary-policy-on-economic-growth-and">Table 2 - from The Impact of Monetary Policy on Economic</a></li>
-<li><a href="https://wseas.com/journals/articles.php?id=10633">The Impact of Monetary Policy Shocks on the Macroeconomic...</a></li>
-<li><a href="https://ideas.repec.org/a/bla/obuest/v83y2021i5p1029-1065.html">Disentangling the Effects of Uncertainty, Monetary Policy and...</a></li>
+<li>U.S. Monetary Policy: An Introduction - San Francisco Fed</li>
+<li>A Historical Analysis of Monetary Policy Rules | NBER</li>
+<li>[PDF] Monetary Policy History - Ramapo College</li>
+<li><a href="https://www.sciencedirect.com/science/article/pii/S0165176524001174">The impact of monetary policy shocks — Do not rule out ...</a></li>
+<li><a href="https://www.frbsf.org/wp-content/uploads/wp2020-01.pdf">The Long-Run Effects of Monetary Policy</a></li>
+<li><a href="https://onlinelibrary.wiley.com/doi/full/10.1111/1475-4932.12801">Revisiting the Macroeconomic Effects of Monetary Policy Shocks</a></li>
 
 </ul>
 </details>
@@ -291,24 +300,51 @@ rss · 美联储 FEDS 经济金融工作论文 · Dec 17, 16:58
 ---
 
 <a id="item-finance-news-2"></a>
-### [European Central Bank Raises Interest Rates to Combat Inflation](https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html) ⭐️ 8.0/10
+### [China&\#x27;s Fashion Brands Gain Global Traction](https://www.mckinsey.com/cn/our-insights/our-insights/chinese-fashion-brands-rise-from-domestic-champions-to-global-challengers) ⭐️ 7.0/10
 
-The European Central Bank \(ECB\) has raised key interest rates by 25 basis points to combat inflation, projecting higher inflation rates in the near term followed by a gradual decrease.
+Chinese fashion brands are stepping up as significant competitors on the global fashion scene, transforming from being just a consumer market to a new challenge for international fashion companies.
+
+rss · 麦肯锡洞察 · Dec 18, 00:00
+
+**「The Evolution of China&\#x27;s Fashion Industry」** China&\#x27;s fashion industry has a rich history, dating back 4,000 years with evidence of silk weaving as early as 2850 BCE. Traditionally, it has been known for its craftsmanship and traditional garments. However, in recent years, there has been a significant shift. China has transformed from a major consumer market for international fashion brands to a significant competitor on the global stage. This evolution is marked by changes in the fast fashion industry, with brands like Uniqlo leading the way, and a transformation in the standard Chinese fashion, reflecting the country&\#x27;s cultural and historical evolution.
+
+**「Impact on Ordinary Life」** The rise of Chinese fashion brands as global competitors could lead to a more diverse and innovative fashion market. Consumers might benefit from a wider range of styles and potentially lower prices as these brands bring new competition to the international stage.
+
+<details><summary>References</summary>
+<ul>
+<li>China&#x27;s Rise as a Global Textile Powerhouse - Medium</li>
+<li>A lot in China&#x27;s fast fashion industry has changed since 2015, Uniqlo ...</li>
+<li>How has the standard Chinese fashion changed throughout history?</li>
+<li>China Ultra-Fast Fashion: Growth, Challenges, and Global Impact</li>
+<li>Chinese Brands Are Challenging Western Rivals – And Investor Assumptions | IBKR Campus US</li>
+<li>From domestic success to global expansion: Key insights on China’s fashion market</li>
+
+</ul>
+</details>
+
+**Tags**: `#Fashion Industry`, `#Chinese Brands`, `#Global Competition`, `#Consumer Shifts`, `#Emerging Markets`
+
+---
+
+<a id="item-finance-news-3"></a>
+### [European Central Bank Raises Interest Rates to Combat Inflation](https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html) ⭐️ 7.0/10
+
+The European Central Bank \(ECB\) has raised key interest rates by 25 basis points to combat inflation, projecting higher inflation rates in the near term. The ECB aims to stabilize inflation at the 2% target in the medium term, affecting the European economy and global financial markets.
 
 rss · 欧洲央行 — 新闻发布 · Dec 17, 13:15
 
-**「About the European Central Bank」** The European Central Bank \(ECB\) is the central bank for the 19 European Union member states that have adopted the euro as their currency. It is responsible for setting monetary policy for the euro area, which includes managing inflation and ensuring financial stability. The ECB is an independent institution, separate from the European Union&\#x27;s institutions, and operates under the Treaty on the Functioning of the European Union. It was established in 1998 and has its headquarters in Frankfurt, Germany. The ECB&\#x27;s main tasks include managing the euro&\#x27;s issuance, setting interest rates, and overseeing the stability of the European banking system. It also conducts research and publishes reports on economic and financial developments in the euro area. The ECB plays a crucial role in the economic and monetary policy of the European Union, influencing interest rates, currency exchange rates, and overall economic conditions across the euro area.
+**「About the European Central Bank」** The European Central Bank \(ECB\) is the central bank for the 19 European Union member states that have adopted the euro as their common currency. Established by the Treaty of Amsterdam in 1999, the ECB&\#x27;s primary objective is to maintain price stability within the euro area. This is achieved by setting and implementing monetary policy, managing the euro area&\#x27;s foreign reserves, and issuing euro banknotes. The ECB also operates the T2 payments system, which is a real-time gross settlement system for euro payments. Its decisions on interest rates and monetary policy have a significant impact on the European economy and, by extension, global financial markets.
 
-**「Impact on Ordinary Life」** The European Central Bank&\#x27;s decision to raise interest rates aims to combat inflation, which can have a direct impact on ordinary life. Higher interest rates can lead to increased borrowing costs for consumers and businesses, potentially slowing down economic activity. This could affect everything from mortgage rates to the cost of credit cards, influencing spending and saving habits. For students of accounting and finance, understanding these changes is crucial as they shape the broader economic environment and financial markets.
+**「Impact on Financial Markets」** The European Central Bank&\#x27;s decision to raise interest rates to combat inflation has significant implications for financial markets. Higher interest rates can lead to increased borrowing costs for businesses and consumers, potentially slowing down economic growth. For a Chinese university student studying accounting and finance, understanding this decision is crucial as it affects the valuation of financial instruments, interest expense recognition, and the overall economic environment in which businesses operate. This, in turn, influences financial reporting and the assessment of financial risks.
 
 <details><summary>References</summary>
 <ul>
 <li><a href="https://en.wikipedia.org/wiki/European_Central_Bank">European Central Bank - Wikipedia</a></li>
 <li><a href="https://www.ecb.europa.eu/ecb/history-arts-culture/history/html/index.en.html">History - European Central Bank</a></li>
 <li><a href="https://www.ecb.europa.eu/ecb/history-arts-culture/archives/html/index.en.html">The historical archives of the ECB - European Central Bank</a></li>
-<li><a href="https://en.wikipedia.org/wiki/European_Central_Bank">European Central Bank - Wikipedia</a></li>
-<li><a href="https://www.theguardian.com/business/2026/sep/10/ecb-raises-interest-rates-to-25-amid-warning-iran-war-is-fuelling-inflation">ECB raises interest rates to 2.5% and warns Iran war... | The Guardian</a></li>
-<li><a href="https://www.cnbc.com/2026/10/29/european-central-bank-interest-rates.html">European Central Bank keeps key interest rate on hold at 2.5%</a></li>
+<li><a href="https://www.ecb.europa.eu/press/economic-bulletin/focus/2023/html/ecb.ebbox202303_06~b2bdff5cda.en.html">A model-based assessment of the macroeconomic impact of the ...</a></li>
+<li><a href="https://www.sciencedirect.com/science/article/pii/S0014292126001546">ECB communication and its impact on financial markets</a></li>
+<li><a href="https://www.suerf.org/publications/suerf-policy-notes-and-briefs/the-transmission-of-monetary-policy-financial-conditions-and-credit-dynamics/">The transmission of monetary policy: financial conditions and ...</a></li>
 
 </ul>
 </details>
@@ -320,246 +356,217 @@ rss · 欧洲央行 — 新闻发布 · Dec 17, 13:15
 ## Technology News
 
 <a id="item-tech-news-1"></a>
-### [Mistral AI Launches Ultra-Efficient AI Models for Cyber Defense](https://mistral.ai/news/mistral-5/) ⭐️ 8.0/10
+### [Thinking Machines&\#x27; Real-Time AI Model Inkling Interaction Now in Limited Preview](https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/) ⭐️ 8.0/10
 
-Mistral AI has introduced the NemoChonks, Mistral 5 Nano and Flash, ultra-efficient open models for AI workloads. These models, developed with NVIDIA, offer high performance at a lower cost, particularly excelling in cyber defense.
+Thinking Machines Lab has launched a limited preview of its real-time AI model, Inkling Interaction, which can listen, talk, and assist with tasks in real-time, marking a significant technological advancement in AI.
 
-hackernews · terramex · Dec 17, 18:33 · [Discussion](https://news.ycombinator.com/item?id=50940325)
+rss · TechCrunch · Dec 18, 01:32
 
-**「Mistral AI&\#x27;s NemoChonks: Ultra-Efficient AI Models」** Mistral AI, a company specializing in AI technology, has recently introduced the NemoChonks, specifically the Mistral 5 Nano and Flash models. These are ultra-efficient open models designed for AI workloads, developed in collaboration with NVIDIA. The Nano model is particularly notable for its frontier-class intelligence at a fraction of the size and cost of typical models, while the Flash model offers a balance of intelligence, speed, cost, and trust for a wide range of AI tasks. These models are part of the Nemotron Coalition, a group focused on building open frontier foundation models, and were developed using the NVIDIA DSX AI Factory Platform. The introduction of these models signifies a significant advancement in AI efficiency and performance, particularly in the field of cyber defense.
+**「About Thinking Machines Lab」** Thinking Machines Lab \(TML\) is an American AI startup founded by Mira Murati, the former chief technology officer of OpenAI. TML is known for its flagship model, Inkling, an open weights large language model. The company focuses on building AI solutions that cater to various needs and goals, aiming to make AI accessible to a wide range of users. TML&\#x27;s recent development includes the release of a limited preview of its real-time AI model, Inkling Interaction, which demonstrates the company&\#x27;s commitment to advancing AI technology.
 
-**「Impact on Everyday Life」** The introduction of Mistral 5 Nano and Flash models by Mistral AI marks a significant step in making advanced AI capabilities more accessible. These models, developed in collaboration with NVIDIA, offer high performance at a lower cost, making them particularly useful for tasks like cybersecurity. For young readers interested in technology and security, this means that cutting-edge cyber defense tools are now more affordable and potentially more widely available, which could lead to improved online safety and more robust digital defenses against malicious actors.
+**「Real-Time AI&\#x27;s Potential Impact on Education」** The introduction of Thinking Machines&\#x27; Inkling Interaction, a real-time AI model capable of voice, video, and screen-sharing, could revolutionize educational tools. Its ability to assist with tasks and provide real-time feedback could enhance learning experiences, particularly for students who require personalized attention. This development raises the question of how AI can better support educators in creating interactive and engaging learning environments.
 
 <details><summary>References</summary>
 <ul>
-<li><a href="https://www.nvidia.com/en-us/data-center/products/dsx/">AI Factory Design, Simulation, and Operations | NVIDIA DSX ...</a></li>
-<li><a href="https://docs.nvidia.com/dsx">NVIDIA DSX™ | NVIDIA DSX Documentation</a></li>
-<li><a href="https://www.nvidia.com/en-us/data-center/products/dsx/pod/">NVIDIA DSX POD Reference Design for AI Factory Infrastructure</a></li>
-<li><a href="https://en.wikipedia.org/wiki/Nemotron">Nemotron - Wikipedia</a></li>
-<li><a href="https://mistral.ai/news/mistral-ai-and-nvidia-partner-to-accelerate-open-frontier-models/">Mistral AI partners with NVIDIA to accelerate open frontier... | Mistral AI</a></li>
-<li><a href="https://headsupai.io/updates/nvidia-launches-nemotron-coalition-build-open-frontier-models-with-eight">NVIDIA Launches Nemotron Coalition to Build Open Frontier Models...</a></li>
-<li><a href="https://mistral.ai/news/mistral-5/">Mistral 5. Nano and Flash</a></li>
-<li><a href="https://artificialanalysis.ai/articles/mistral-5-flash-and-nano">Mistral 5 Flash scores 40 on the Intelligence Index, the ...</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Thinking_Machines_Lab">Thinking Machines Lab - Wikipedia</a></li>
+<li><a href="https://thinkingmachines.ai/">Thinking Machines Lab</a></li>
+<li><a href="https://www.frontiersin.org/journals/education/articles/10.3389/feduc.2024.1379796/full">Frontiers | Exploring the impact of ChatGPT: conversational AI in...</a></li>
 
 </ul>
 </details>
 
-**Tags**: `#AI Innovation`, `#Cybersecurity`, `#NVIDIA Collaboration`, `#Mistral AI`, `#AI Workloads`
+**Tags**: `#AI Technology`, `#Real-Time AI`, `#Innovation`, `#Technology News`, `#Educational AI`
 
 ---
 
 <a id="item-tech-news-2"></a>
-### [Rune&\#x27;s v2.6.0 Update: A Faster, More Efficient Alternative to Electron](https://opencode.ai/changelog/v2.6.0) ⭐️ 8.0/10
+### [Mistral AI Launches Ultra-Efficient AI Models for Cyber Defense](https://mistral.ai/news/mistral-5/) ⭐️ 8.0/10
 
-Rune&\#x27;s latest update, v2.6.0, introduces a significant performance boost over Electron, with faster startup times and reduced memory usage. This update is particularly beneficial for developers and tech enthusiasts in mainland China looking for a more efficient tool for building desktop and web applications.
+Mistral AI has launched the NemoChonks, Mistral 5 Nano and Flash, ultra-efficient open models designed for cyber defense. These models, developed in partnership with NVIDIA, offer frontier-class performance at a fraction of the size and cost, making them highly relevant for young readers interested in technology and cybersecurity.
 
-hackernews · wondersky · Dec 17, 15:01 · [Discussion](https://news.ycombinator.com/item?id=50936753)
+hackernews · terramex · Dec 17, 18:33 · [Discussion](https://news.ycombinator.com/item?id=50940325)
 
-**「Understanding Rune&\#x27;s Transition from Electron」** Rune, an open-source project, has recently updated to version 2.6.0, making a significant shift by replacing Electron with Rust. This move is aimed at enhancing performance and efficiency, particularly focusing on reducing memory usage. Electron, a popular framework for building cross-platform desktop applications, has been known for its resource-intensive nature. By adopting Rust, Rune aims to offer a leaner and faster application experience. The update includes features like Psychoscript GUI plugins and the Automations Workbench, showcasing a commitment to innovation and ease of use for developers.
+**「Mistral AI&\#x27;s NemoChonks: A Breakthrough in AI Efficiency」** Mistral AI, a European AI startup, has introduced the NemoChonks, specifically the Mistral 5 Nano and Flash models. These are ultra-efficient open models developed in partnership with NVIDIA, known for their frontier-class performance in cyber defense. The Mistral 5 Nano and Flash are designed to be more intelligent per dollar than any open model available today, and they are optimized for use on NVIDIA Hopper GPUs. These models are particularly notable for their efficiency and performance in cybersecurity tasks, which is a crucial area for young readers interested in technology and cybersecurity. The collaboration with NVIDIA and the Nemotron Coalition adds to the credibility of this innovation.
 
-**「Impact on Ordinary Life」** The shift from Electron to Rust in Rune&\#x27;s v2.6.0 update could lead to more efficient and faster applications. This is particularly beneficial for developers and tech enthusiasts, as it reduces memory usage and speeds up application performance. The introduction of Psychoscript GUI plugins and the Automations Workbench could make development more accessible and efficient, potentially leading to more innovative and resource-friendly software being developed.
+**「Impact on Everyday Life」** The introduction of Mistral 5 Nano and Flash models by Mistral AI could lead to more efficient and cost-effective cybersecurity solutions. These models, developed in partnership with NVIDIA, are designed to perform at a high level in cyber defense, which is crucial for protecting sensitive data and systems. For ordinary users, this means potentially better protection against cyber threats without the need for more complex or expensive security measures.
 
 <details><summary>References</summary>
 <ul>
-<li><a href="https://opencode.ai/changelog/v2.6.0">Goodbye Electron: Native Desktop and Web on Rune | OpenCode</a></li>
-<li><a href="https://github.com/rune/rune/releases">Releases · rune/rune · GitHub</a></li>
-<li><a href="https://docs.rune.build/">Rune: The development environment for pros</a></li>
-<li><a href="https://github.com/unstablebuild/rune">GitHub - unstablebuild/rune: a fast, GPU-accelerated, full ...</a></li>
+<li>Microsoft Commits Billions for &#x27;Shared&#x27; GPUs With Europe&#x27;s Mistral</li>
+<li>NVIDIA &amp; Mistral AI Partner Up, Collab Will Accelerate New Family of ...</li>
+<li>NVIDIA Partners With Mistral AI to Accelerate New Family of ... - Reddit</li>
+<li>Mistral AI publicly releases Large 4, targets cybersecurity users</li>
+<li>Watch out AI fans - cybercriminals are using jailbroken Mistral and Grok ...</li>
+<li>AI In Cybersecurity – Risks and Rewards - Cyber Defense Magazine</li>
 
 </ul>
 </details>
 
-**Tags**: `#Technology`, `#Software Development`, `#Performance Improvement`, `#Rust`, `#Electron`, `#Open Source`
+**Tags**: `#AI`, `#Cybersecurity`, `#Innovation`, `#NVIDIA`, `#Mistral AI`
 
 ---
 
 <a id="item-tech-news-3"></a>
-### [The Global Concern Over China&\#x27;s Control of Rare Earths](https://www.technologyreview.com/2026/12/17/1153529/rare-earth-metals-china/) ⭐️ 8.0/10
+### [Rune&\#x27;s v2.6.0 Update: A Faster, Leaner Alternative to Electron](https://opencode.ai/changelog/v2.6.0) ⭐️ 8.0/10
 
-The world is increasingly worried about China&\#x27;s control over rare earth metals, crucial for modern technology like computers and wind turbines. China&\#x27;s dominance in refining these metals has led to concerns over potential export restrictions, impacting global supply chains and technological development.
+Rune&\#x27;s latest update, v2.6.0, introduces a significant performance boost and reduced resource usage, replacing Electron with Rust. This update is particularly appealing to young developers in China, offering a 100x speedup and smaller installers compared to Electron.
 
-rss · MIT 科技评论 · Dec 17, 11:00
+hackernews · wondersky · Dec 17, 15:01 · [Discussion](https://news.ycombinator.com/item?id=50936753)
 
-**「Understanding Rare Earth Metals and China&\#x27;s Role」** Rare earth metals are a group of elements essential for modern technology, including electronics, motors, and renewable energy sources like wind turbines. These metals are not commonly known, but they are crucial components in various devices we use daily. China has established a significant presence in the processing and refining of these metals, controlling a large portion of the global market. This dominance has raised concerns among global leaders, as China&\#x27;s control over these resources can impact international relations and technological development. For instance, China has recently imposed restrictions on the export of rare earth metals, which has led to uncertainty in the global supply chain. This situation highlights the importance of supply chains in the technology world and the potential risks associated with a single country&\#x27;s control over critical resources.
+**「Understanding Rune&\#x27;s Transition to Rust」** Rune is an open-source, cross-platform IDE that has recently updated to version 2.6.0, making a significant shift by replacing Electron with Rust. This move is aimed at improving performance and reducing resource usage. Electron, known for its versatility in creating desktop applications, has been a popular choice for many developers. However, it has also been criticized for its higher memory consumption and slower performance compared to native applications. By adopting Rust, Rune aims to offer a more efficient and faster experience, which is particularly appealing to young developers in China who are looking for lightweight and high-performance development tools.
 
-**「Impact on Ordinary Life」** The control of rare earth metals by China has significant implications for ordinary life. As these metals are crucial in technologies like computers, cars, and wind turbines, any disruption in their supply could lead to higher costs and shortages of these products. This situation highlights the importance of diverse and resilient global supply chains, affecting everything from the price of a new smartphone to the efficiency of renewable energy sources.
+**「Impact on Ordinary Life」** The switch from Electron to Rust in OpenCode&\#x27;s Rune update could lead to more efficient and faster applications. This shift is particularly beneficial for young developers in China, who are increasingly concerned with performance and resource usage. As a result, users might experience smoother and more responsive software, potentially reducing the need for more powerful hardware and lowering energy consumption.
 
 <details><summary>References</summary>
 <ul>
-<li><a href="https://www.technologyreview.com/2026/12/17/1153529/rare-earth-metals-china/">Why is the world so worried about China ’ s control of rare earths ?</a></li>
-<li><a href="https://www.linkedin.com/posts/anmolgupta2296_rareearths-geopolitics-ev-activity-7335846277080879106-wXpR">China &#x27; s grip on rare earths alarms automakers and tech... | LinkedIn</a></li>
-<li><a href="https://www.youtube.com/watch?v=wYfe7ARFab8">The China rare earths problem isn&#x27;t as bad as we think. - YouTube</a></li>
-<li><a href="https://www.csis.org/analysis/rare-earth-export-restrictions-one-year-later">Rare Earth Export Restrictions One Year Later - CSIS</a></li>
-<li><a href="https://www.china-briefing.com/news/chinas-rare-earth-export-controls-impacts-on-businesses">China&#x27;s Rare Earth Export Controls - Impact on Businesses and ...</a></li>
-<li><a href="https://www.csis.org/analysis/consequences-chinas-new-rare-earths-export-restrictions">The Consequences of China’s New Rare Earths Export Restrictions</a></li>
+<li><a href="https://steamcommunity.com/app/3343500/">Rune - Steam Community</a></li>
+<li><a href="https://steamdb.info/app/3343500/patchnotes/">Rune Patches and Updates · SteamDB Windows 11 26H2 quietly shipped with a major performance ... How to Install Updated Renderers for Rune Release Notes | Rune Launcher</a></li>
+<li><a href="https://www.windowslatest.com/2026/10/05/windows-11-26h2-quietly-shipped-with-a-major-performance-boost-and-heres-why/">Windows 11 26H2 quietly shipped with a major performance ...</a></li>
+<li><a href="https://windowsforum.com/news/opencode-2-6-drops-electron-for-rust-plugin-breakage-and-windows-wsl-fixes.457410/">OpenCode 2.6 Drops Electron for Rust: Plugin Breakage and ...</a></li>
+<li><a href="https://www.besthub.dev/articles/opencode-replaces-electron-with-rust-10-100x-speedup-native-gpu-browser-via-webgpu-345d87ff0c0f">OpenCode Replaces Electron with Rust: 10-100x Speedup, Native ...</a></li>
+<li><a href="https://explorineer.com/en/trends/opencode-rune-claimed-to-be-10-100x-lighter-moves-away-from--350788">&quot;OpenCode Rune,&quot; claimed to be 10–100x lighter, moves away ...</a></li>
 
 </ul>
 </details>
 
-**Tags**: `#Global Politics`, `#Technology`, `#Rare Earth Metals`, `#China`, `#International Relations`
+**Tags**: `#Technology`, `#Development`, `#Performance`, `#Rust`, `#Electron`, `#Software Update`
 
 ---
 
 <a id="item-tech-news-4"></a>
-### [Efficient AI Training on Small Devices: The Role of Concise Training Notes](https://news.mit.edu/2026/to-adapt-ai-model-to-small-device-keep-training-notes-concise-1217) ⭐️ 7.0/10
+### [Why is the world so worried about China’s control of rare earths?](https://www.technologyreview.com/2026/12/17/1153529/rare-earth-metals-china/) ⭐️ 8.0/10
 
-MIT and Harvard research highlights the importance of concise training notes for efficient AI model training on small devices like smartphones. This approach, known as LARS, reduces memory usage and energy consumption, making AI more feasible for on-device applications.
+The global concern is focused on China&\#x27;s control over rare earths, crucial for technology, and their impact on international politics. China&\#x27;s dominance in refining these minerals has led to restrictions on exports, causing uncertainty in global supply chains.
 
-rss · MIT News — AI · Dec 17, 21:00
+rss · MIT 科技评论 · Dec 17, 11:00
 
-**「Understanding Parameter-Efficient Fine-Tuning \(PEFT\) and MIT&\#x27;s LARS Method」** Parameter-Efficient Fine-Tuning \(PEFT\) is a technique used in AI to adjust only a fraction of a model&\#x27;s parameters, aiming to reduce memory usage. However, new research from MIT&\#x27;s Computer Science and Artificial Intelligence Laboratory \(CSAIL\) and Harvard University reveals that traditional PEFT methods may not be as efficient as initially thought. They discovered that AI models, particularly large language models \(LLMs\), tend to store extensive training notes, leading to high memory usage. To address this, CSAIL engineers developed the Low-memory Activation Rank Subspace \(LARS\) method, which pools these details into a more concise format, thereby reducing memory footprint significantly. This research is significant as it offers a practical solution for training AI models on devices with limited computing power, such as smartphones or health wearables.
+**「Understanding the Importance of Rare Earth Elements」** Rare earth elements are a group of metals that are crucial for modern technology, including computers, cars, and wind turbines. These elements are part of a category known as lanthanides, which also includes scandium and yttrium. China has established a dominant position in the processing and refining of these elements, controlling a significant portion of the global market. This dominance has raised concerns among global leaders, as China&\#x27;s control over these elements can impact international politics and the availability of key technologies. The International Energy Agency has reported that China leads the refining for 19 of 20 strategic minerals, holding 70% of the total market share. China&\#x27;s government has leveraged this position by imposing export controls on materials like rare earth metals, as seen in recent actions following the US announcement of tariffs in 2025. This control over essential materials has led to global leaders discussing the issue at international summits, highlighting the geopolitical implications of China&\#x27;s actions in this area.
 
-**「Impact on Everyday Life」** This research could lead to more efficient AI applications on small devices, like smartphones or fitness trackers. By reducing the memory footprint of AI models, it allows for more complex tasks to be performed on these devices without running out of memory. For example, a fitness watch could analyze heart rate over a longer period without needing to rely on cloud processing. This could mean more accurate health monitoring and real-time data analysis directly on the device, enhancing user experience and potentially reducing energy consumption.
+**「Impact on Ordinary Life」** The control of rare earths by China has a direct impact on everyday life, as these elements are crucial in devices like computers, cars, and wind turbines. The restrictions on exports could lead to higher costs and supply shortages, affecting the availability and affordability of these technologies. This situation highlights the importance of diverse and resilient supply chains in the global technology landscape.
 
 <details><summary>References</summary>
 <ul>
-<li><a href="https://www.geeksforgeeks.org/artificial-intelligence/what-is-parameter-efficient-fine-tuning-peft/">What is Parameter-Efficient Fine-Tuning (PEFT)? - GeeksforGeeks</a></li>
-<li><a href="https://www.ibm.com/think/topics/parameter-efficient-fine-tuning">What is parameter-efficient fine-tuning (PEFT)? - IBM</a></li>
-<li><a href="https://en.wikipedia.org/wiki/MIT_Computer_Science_and_Artificial_Intelligence_Laboratory">MIT Computer Science and Artificial Intelligence Laboratory - Wikipedia</a></li>
-<li><a href="https://arxiv.org/html/2604.22783">Parameter Efficiency Is Not Memory Efficiency: Rethinking Fine-Tuning...</a></li>
-<li><a href="https://techxplore.com/news/2026-11-shorter-ai-memory-demands-small.html">Shorter AI training notes reduce memory demands on small devices</a></li>
-<li><a href="https://en.wikipedia.org/wiki/Least-angle_regression">Least-angle regression - Wikipedia</a></li>
-<li><a href="https://arxiv.org/html/2411.00007v1">LARS: Light Augmented Reality System for Swarm - arXiv.org</a></li>
-<li><a href="https://www.researchgate.net/publication/387601706_Analysis_of_Climate_Change_Scenarios_Using_the_LARS-WG_8_Model_Based_on_Precipitation_and_Temperature_Trends">Analysis of Climate Change Scenarios Using the LARS-WG 8 ...</a></li>
+<li>How China came to rule the world of rare earth elements</li>
+<li>Understanding China&#x27;s Global Rare Earth Power Leverage—CKGSB Knowledge</li>
+<li>China’s Rare Earth Elements: What Businesses Need to Know</li>
+<li><a href="https://anderseninstitute.org/chinas-export-control-architecture-and-its-use-of-critical-minerals-as-strategic-pressure-points/">China ’ s Export Controls : Critical Minerals and Strategic Pressure...</a></li>
+<li><a href="https://www.thegeostrata.com/post/china-s-monopoly-over-rare-earth-elements">China &#x27; s Monopoly over Rare Earth Elements</a></li>
+<li><a href="https://www.academia.edu/44305923/RARE_EARTHs_CHINAs_POSITION">(PDF) RARE EARTHs : CHINA &#x27; s POSITION</a></li>
 
 </ul>
 </details>
 
-**Tags**: `#AI Development`, `#Technology`, `#MIT Research`, `#AI Efficiency`, `#Parameter-Efficient Fine-Tuning`
+**Tags**: `#Geopolitics`, `#Technology`, `#Rare Earths`, `#Global Economy`, `#Environmental Impact`
 
 ---
 
 <a id="item-tech-news-5"></a>
-### [High School Developer Brings Robot Choir to Life with AI Simulations](https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents/) ⭐️ 7.0/10
+### [Efficient AI Training on Small Devices: MIT&\#x27;s Concise Notes Technique](https://news.mit.edu/2026/to-adapt-ai-model-to-small-device-keep-training-notes-concise-1217) ⭐️ 7.0/10
 
-A high school developer has created a robot choir using NVIDIA&\#x27;s Omniverse and AI models like GPT-6 Astra, showcasing the power of AI in simulations.
+MIT researchers have developed a method to train AI models on small devices like smartphones by keeping training notes concise, reducing memory usage and enabling real-time responses.
 
-rss · NVIDIA 官方博客 · Dec 17, 17:00
+rss · MIT News — AI · Dec 17, 21:00
 
-**「Understanding NVIDIA Omniverse and AI Simulations」** NVIDIA Omniverse is a platform that allows developers to create complex simulations by combining various digital assets and AI models. It provides tools for physics simulation, rendering, and sensor simulation, all accelerated by GPUs. Developers use this platform to explore scenarios, investigate failures, and improve designs. One such example is the use of frontier AI models like GPT-6 Astra, which can be directed through natural-language instructions to guide changes and review results in simulations. This technology is particularly interesting for young readers interested in technology and AI, as it showcases the potential of AI in creating realistic simulations. For instance, a high school developer used Omniverse to create a robot choir, demonstrating the coordination of sound and motion with AI assistance. Projects like these highlight the power of AI in enhancing simulation capabilities and the creative possibilities it offers to developers.
+**「Understanding Parameter-Efficient Fine-Tuning \(PEFT\)」** Parameter-Efficient Fine-Tuning \(PEFT\) is a technique used in AI to train models with minimal memory usage. It involves adjusting only a fraction of a model&\#x27;s parameters, which are the values that capture patterns learned from data. This approach is particularly useful for training AI models on small devices, like smartphones, where memory is limited. PEFT assumes that fewer updates mean less memory usage, but this is not always the case. Researchers at MIT&\#x27;s Computer Science and Artificial Intelligence Laboratory \(CSAIL\) and Harvard University have developed a new method called &\#x27;Low-memory Activation Rank Subspace&\#x27; \(LARS\) to address this issue. LARS pools detailed calculations into a more concise format, reducing memory usage and potentially enabling AI on tiny devices. This method is compatible with other PEFT approaches and can be combined with tools that optimize attention mechanisms or freeze certain layers to further reduce memory and energy consumption.
 
-**「Impact on Everyday Life」** The use of NVIDIA&\#x27;s Omniverse and frontier AI models like GPT-6 Astra in simulations opens up new possibilities for testing and prototyping in various fields. For instance, developers can simulate complex scenarios like robot movements or physical interactions without the need for physical prototypes. This not only saves time and resources but also allows for more accurate testing and design optimization. For ordinary individuals, this means that in the future, we might see more innovative products and services that have been thoroughly tested in virtual environments before they reach us.
+**「Impact on Everyday Life」** The development of the LARS method by MIT researchers could lead to more efficient AI models on small devices. This means that smartphones and other portable devices could run AI applications more smoothly without running out of memory. For example, a fitness watch could analyze heart rates over a longer period without needing to rely on cloud processing. This could potentially lead to more advanced and practical AI applications in everyday life, such as real-time monitoring and analysis on the go.
 
 <details><summary>References</summary>
 <ul>
-<li><a href="https://analyticsindiamag.com/global-tech/everything-you-need-to-know-about-nvidia-omniverse">Everything You Need To Know About NVIDIA Omniverse</a></li>
-<li><a href="https://docs.omniverse.nvidia.com/extensions/latest/ext_command-history.html">Command History — Omniverse Extensions</a></li>
-<li><a href="https://www.nvidia.cn/en-us/geforce/machinima/">Your Game. Your Story . Omniverse Machinima | NVIDIA</a></li>
-<li><a href="https://www.frontiersin.org/journals/computer-science/articles/10.3389/fcomp.2024.1423129/full">Frontiers | A systemic survey of the Omniverse platform and ...</a></li>
-<li><a href="https://developer.nvidia.com/blog/rapidly-create-real-time-physics-digital-twins-with-nvidia-omniverse-blueprints/">Rapidly Create Real-Time Physics Digital Twins with NVIDIA ... Integrate Physical AI Capabilities into Existing Apps with ... Simulation — Omniverse Workflows - Nvidia Develop Physical AI Applications | NVIDIA Omniverse Simulation — Omniverse Extensions - Nvidia Into the Omniverse: Manufacturing’s Simulation-First Era Has ...</a></li>
-<li><a href="https://docs.omniverse.nvidia.com/workflows/latest/simulation.html">Simulation — Omniverse Workflows - Nvidia</a></li>
+<li>GitHub - huggingface/peft: 🤗 PEFT: State-of-the-art Parameter-Efficient Fine-Tuning. · GitHub</li>
+<li>Parameter-Efficient Fine-Tuning using 🤗 PEFT</li>
+<li>What is parameter-efficient fine-tuning (PEFT)? | IBM</li>
+<li><a href="https://arxiv.org/html/2604.22783v2">Activation-Efficient Fine-Tuning via Sequence-Compressed Low ...</a></li>
+<li><a href="https://arxiv.org/abs/2604.22783v2">[2604.22783v2] Activation-Efficient Fine-Tuning via Sequence ...</a></li>
+<li><a href="https://techxplore.com/news/2026-11-shorter-ai-memory-demands-small.html">Shorter AI training notes reduce memory demands on small devices</a></li>
 
 </ul>
 </details>
 
-**Tags**: `#AI in Simulation`, `#NVIDIA Omniverse`, `#Frontier AI Models`, `#Robotics`, `#Educational Project`
+**Tags**: `#AI`, `#Technology`, `#Machine Learning`, `#Efficiency`, `#Small Devices`
 
 ---
 
 <a id="item-tech-news-6"></a>
-### [OpenAI&\#x27;s Global Post-Election Report: The Role of ChatGPT in 2026 Elections](https://openai.com/index/global-post-election-report) ⭐️ 7.0/10
+### [Transforming Ideas into Simulations with AI Agents](https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents/) ⭐️ 7.0/10
 
-OpenAI&\#x27;s global post-election report reveals the significant impact of ChatGPT on the 2026 election cycle, with a billion weekly active users and efforts to ensure election integrity through technology.
+High school developers are using NVIDIA&\#x27;s Omniverse platform and AI agents to create simulations, like a robot choir and a virtual coffee contraption, showcasing the potential of AI in simulation development.
 
-rss · OpenAI 官方博客 · Dec 17, 17:00
+rss · NVIDIA 官方博客 · Dec 17, 17:00
 
-**「Background on OpenAI&\#x27;s Global Post-Election Report」** OpenAI, a leading artificial intelligence research lab, has published a comprehensive report on the 2026 global election cycle. The report focuses on the significant role of technology, particularly their AI model ChatGPT, in the electoral process. Since the polls opened two years prior, ChatGPT has gained approximately a billion weekly active users. This surge in usage is attributed to the rapid advancement of frontier models, which have integrated new tools, workflows, and enhancements in reasoning and coding. OpenAI&\#x27;s report underscores their commitment to election preparedness, highlighting their efforts in supporting voters, combating misuse, and equipping defenders. This includes the development of safeguards, policy enforcement, and engagement with civil society and governments to anticipate and counter election-related risks and opportunities.
+**「NVIDIA Omniverse and AI Agents in Simulation Development」** NVIDIA Omniverse is a platform designed for building and running complex simulations across various industries. It provides a suite of tools and libraries that enable developers to create detailed and interactive simulations. AI agents, such as those powered by NVIDIA&\#x27;s frontier AI models like GPT-6 Astra, are integrated into this platform to assist in the development process. These agents can be directed through natural-language instructions, allowing developers to focus on the creative aspects of simulation design. The platform&\#x27;s capabilities are enhanced by GPU-accelerated physics, rendering, and sensor simulation, making it a powerful tool for developers looking to create realistic simulations. Examples include a high school developer&\#x27;s project to simulate a robot choir and a field of falling dominoes to test simulation performance.
 
-**「Impact on Ordinary Life」** The rise of ChatGPT and its integration into platforms like OpenAI has significantly impacted how voters access information during elections. This shift means that ordinary citizens can now receive accurate, real-time, and politically neutral information about voting processes and election results, potentially leading to more informed and engaged voters. The use of AI in election transparency, such as the &\#x27;cartoonification&\#x27; of sensitive election-related images, also highlights the evolving role of technology in ensuring the integrity of democratic processes.
+**「Impact on Everyday Life」** The use of NVIDIA&\#x27;s Omniverse platform and AI agents in simulation development opens up new possibilities for testing and prototyping in various fields. For instance, developers can simulate complex scenarios like robot choirs, domino effects, and even virtual amusement rides, allowing for detailed testing and design without physical prototyping. This can lead to more efficient development processes and potentially reduce costs associated with physical testing. For ordinary individuals, this technology could inspire new creative projects and educational experiences, as it becomes more accessible to simulate and visualize ideas in a digital environment.
 
 <details><summary>References</summary>
 <ul>
-<li><a href="https://en.wikipedia.org/wiki/2026_United_States_elections">2026 United States elections - Wikipedia</a></li>
-<li><a href="https://apnews.com/projects/elections-2026/">2026 Midterm Election Results: Senate, House and... | AP News</a></li>
-<li><a href="https://www.cnn.com/election/2026">Election 2026 : Results, news and analysis | CNN Politics</a></li>
-<li><a href="https://openai.com/index/election-safeguards-2026/">Election information and safeguards in 2026 - OpenAI</a></li>
-<li><a href="https://openai.com/index/global-post-election-report/">Global post-election report - OpenAI</a></li>
-<li><a href="https://www.politico.com/news/2026/10/28/openai-election-war-room-interference-01137690">OpenAI launching election war room to track interference efforts</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Nvidia">Nvidia - Wikipedia</a></li>
+<li><a href="https://www.nvidia.com/en-us/omniverse/">Develop Physical AI Applications | NVIDIA Omniverse</a></li>
+<li><a href="https://www.leadtek.com/eng/omniverse/">Omniverse Platform - Leadtek</a></li>
+<li><a href="https://www.nvidia.com/en-us/omniverse/">Develop Physical AI Applications | NVIDIA Omniverse</a></li>
+<li><a href="https://www.frontiersin.org/journals/computer-science/articles/10.3389/fcomp.2024.1423129/pdf">A systemic survey of the Omniverse platform and its applications in...</a></li>
+<li><a href="https://300mind.studio/blog/how-nvidia-omniverse-is-transforming-multi-site-enterprise-workflows/">How NVIDIA Omniverse Transforms Multi-Site Enterprise... | 300Mind</a></li>
 
 </ul>
 </details>
 
-**Tags**: `#technology in elections`, `#ChatGPT`, `#OpenAI`, `#election preparedness`, `#democracy`
-
----
-
-<a id="item-tech-news-7"></a>
-### [Magnolia: Europe&\#x27;s Free Post-Quantum CA for Global Security](https://blog.magnolia-ca.eu/hello/) ⭐️ 7.0/10
-
-Magnolia, a European-based free post-quantum certification authority, is set to offer Merkle Tree Certificates globally through the ACME protocol. This service aims to enhance internet security by transitioning to post-quantum cryptography without requiring separate sign-ups.
-
-hackernews · toomuchtodo · Dec 17, 20:30 · [Discussion](https://news.ycombinator.com/item?id=50942178)
-
-**「What is Magnolia and its Significance?」** Magnolia is a free post-quantum certification authority being developed in Europe. It aims to provide Merkle Tree Certificates \(MTCs\) globally through the ACME protocol without requiring a separate sign-up. This project is significant as it focuses on post-quantum cryptography, which is crucial for securing digital communications against potential threats from quantum computers. Magnolia is being developed by Geomys, a company with experience in cryptography, transparency, compliance, and internet infrastructure operations. The team behind Magnolia includes experts in the field, such as Filippo Valsorda, Daniel McCarney, Ryan Sleevi, and Ben Cartwright-Cox, who have extensive experience in web public key infrastructure and internet infrastructure. The project is also advised by a technical advisory board with decades of experience in PKI, HSM, and transparency log technologies. Magnolia&\#x27;s focus on European infrastructure for a global public good highlights the importance of having strong, independent operators within the Web PKI, especially considering the increasing need for cybersecurity in the digital age.
-
-**「Impact on Everyday Life」** The development of Magnolia, a free post-quantum certification authority, could have significant implications for everyday internet users. As post-quantum cryptography becomes more prevalent, it may eventually lead to more secure online interactions. This could mean that sensitive data, such as passwords and financial information, is better protected against future quantum computing threats. For the average user, this could translate to a more secure online experience without needing to understand the complex technical details behind it.
-
-<details><summary>References</summary>
-<ul>
-<li>Post-Quantum Cryptography: A Digital Armor - National Security Agency</li>
-<li>Quantum frontiers may be closer than they appear - Google Blog</li>
-<li>The Post-Quantum Cryptography Timeline Just Broke - Communications of the ACM -</li>
-<li>Data Centers in Upper Mag Megasite: Potential Impact and Concerns - Facebook</li>
-<li>[PDF] 16800 Magnolia St. - The City of Fountain Valley</li>
-<li>An Open Letter to the Coastal Commission on Magnolia Tank Farm - Surfrider Foundation</li>
-
-</ul>
-</details>
-
-**Tags**: `#Cybersecurity`, `#Post-Quantum Cryptography`, `#Merkle Tree Certificates`, `#ACME Protocol`, `#Internet Infrastructure`
+**Tags**: `#AI in Simulation`, `#NVIDIA Omniverse`, `#Developer Projects`, `#Technology Education`
 
 ---
 
 ## Research &amp; Ideas
 
 <a id="item-research-news-1"></a>
-### [NASA Leaders Discuss Future of Moon Base Mission Control](https://www.nasa.gov/news-release/nasa-leaders-gene-kranz-to-discuss-moon-base-mission-control/) ⭐️ 8.0/10
+### [Reasoning Language Models: A Blueprint](https://arxiv.org/abs/2501.11223) ⭐️ 8.0/10
 
-NASA leaders, including Administrator Jared Isaacman and Apollo flight director Gene Kranz, are set to discuss the Moon Base mission control and the future of lunar exploration during a live event on December 21st.
+A new blueprint for reasoning language models \(RLMs\) simplifies their implementation and makes advanced reasoning capabilities more accessible.
 
-rss · NASA 最新消息 · Dec 17, 23:11
+rss · arXiv AI 预印本 · Dec 18, 05:00
 
-**「Understanding NASA&\#x27;s Moon Base Mission Control」** NASA&\#x27;s Moon Base mission control is a crucial aspect of the agency&\#x27;s Artemis Programs, which aim to establish humanity&\#x27;s first permanent lunar outpost. The Artemis program is a significant step in space exploration, with the goal of returning humans to the Moon and preparing for future missions to Mars. NASA&\#x27;s vision for the Moon Base includes long-term lunar exploration and infrastructure initiatives to support an enduring human presence on the lunar surface. This mission control will play a vital role in supporting astronauts living and working on the Moon, ensuring mission operations are successful.
+**「Understanding Reasoning Language Models \(RLMs\)」** Reasoning Language Models \(RLMs\), also known as Large Reasoning Models \(LRMs\), are advanced AI systems that enhance the capabilities of large language models \(LLMs\) by incorporating reasoning mechanisms. These models, like OpenAI&\#x27;s o1 and o3, DeepSeek-R1, and Alibaba&\#x27;s QwQ, have the ability to solve complex problems by combining reinforcement learning, search heuristics, and LLMs. However, they are often costly, proprietary, and have complex architectures, making them less accessible and scalable. The proposed blueprint aims to address these challenges by organizing RLM components into a modular framework, which simplifies implementation and makes advanced reasoning capabilities more accessible.
 
-**「Impact on Ordinary Life」** The upcoming discussion by NASA leaders about the Moon Base mission control could inspire young readers to consider careers in technology and space exploration. As NASA plans to establish a permanent lunar presence, the conversation might spark curiosity about the future of space travel and the potential for scientific discoveries that could benefit life on Earth. This event could also highlight the importance of international collaboration in space exploration, showing how teamwork can lead to groundbreaking advancements.
+**「Impact on Everyday Life」** The blueprint for reasoning language models \(RLMs\) proposed in this research could lead to more accessible and scalable AI tools. This means that advanced reasoning capabilities, previously limited to large companies and research institutions, might become more widespread. Imagine a future where anyone, not just experts, can use these tools to solve complex problems, from analyzing large datasets to creating innovative solutions. This democratization of AI could lead to breakthroughs in various fields, from healthcare to education, making advanced reasoning more accessible to the average person.
 
 <details><summary>References</summary>
 <ul>
-<li><a href="https://www.nasa.gov/humans-in-space/artemis/">Moon to Mars | NASA &#x27;s Artemis Program - NASA</a></li>
-<li><a href="https://www.space.com/artemis-program.html">NASA &#x27;s Artemis program : Everything you need to know | Space</a></li>
-<li><a href="https://share.america.gov/what-lies-ahead-for-artemis-and-moon/">What lies ahead for Artemis and the moon ? - ShareAmerica</a></li>
-<li><a href="https://www.nasa.gov/humans-in-space/artemis/">Moon to Mars | NASA &#x27;s Artemis Program - NASA</a></li>
-<li><a href="https://www.space.com/astronomy/moon/artemis-moon-base-will-cover-hundreds-of-square-miles-with-hopping-drones-and-new-lunar-rovers-nasa-says">Artemis moon base will cover &#x27;hundreds of square miles&#x27; with... | Spac...</a></li>
-<li><a href="https://www.scienceabc.com/nature/universe/why-should-we-build-a-lunar-base-station">Moon Base : Why Should We Build A Base Station On The Moon ?</a></li>
+<li>Efficient Reasoning in Large Language Models: A Deep Dive ...</li>
+<li>What Are Large Reasoning Models (LRMs)? - Medium</li>
+<li>An Empirical Analysis of Deliberative and Adaptive Reasoning over ...</li>
+<li>rtemis.llm</li>
+<li>RAG Made LLMs Smarter. RLM Might Make Them Actually Intelligent.</li>
+<li>Reinforcement Learning based Personalization of LLMs</li>
 
 </ul>
 </details>
 
-**Tags**: `#NASA`, `#Moon Base`, `#Artemis Programs`, `#Space Exploration`, `#Mission Control`, `#Technology`
+**Tags**: `#Artificial Intelligence`, `#Machine Learning`, `#Reasoning Language Models`, `#RLMs`, `#Modular Framework`, `#Accessibility`, `#Scalability`
 
 ---
 
 <a id="item-research-news-2"></a>
-### [The Agreement Trap in Human-AI Decision-Making](https://arxiv.org/abs/2612.17588) ⭐️ 8.0/10
+### [Innovative Moisture-Resistant Semiconductor for Gas Sensing](https://www.nature.com/articles/s41467-026-80656-9) ⭐️ 8.0/10
 
-A study finds that too much agreement between human experts and AI screeners in hiring processes can actually reduce the quality of selected candidates, even if both are skilled at predicting quality.
+A new type of moisture-resistant semiconductor, inspired by polytetrafluoroethylene, shows promise for gas sensing applications, offering a significant advancement in the field.
 
-rss · arXiv 社会与计算预印本 · Dec 17, 05:00
+rss · Nature Communications · Dec 18, 00:00
 
-**「Understanding High-Volume Hiring and its Role in AI Decision-Making」** High-volume hiring refers to the recruitment process used by companies to fill a large number of positions simultaneously. This approach often involves the use of technology, such as AI algorithms, to streamline the hiring process. In high-volume hiring, the decision team typically includes individuals like the VP or Head of Talent Acquisition, who are focused on optimizing hiring processes for efficiency and effectiveness. The use of AI in this context is to assist in the initial screening of candidates, aiming to match them with job requirements more efficiently. This study highlights the importance of balancing human expertise with AI algorithms to ensure the quality of candidates selected.
+**「What is Polytetrafluoroethylene?」** Polytetrafluoroethylene \(PTFE\), commonly known as Teflon™, is a synthetic fluoropolymer of tetrafluoroethylene. It is highly valued for its exceptional heat resistance, chemical inertness, and non-stick properties. These characteristics make it suitable for a wide range of applications, including cookware and various industrial uses. PTFE&\#x27;s unique combination of properties, such as excellent chemical resistance and a very wide service temperature range from -260°C to over 200°C, contributes to its versatility in different environments.
 
-**「Impact on Ordinary Life」** This study highlights a crucial aspect of human-AI collaboration in hiring processes. The finding that excessive agreement between human experts and algorithmic screeners can actually lower the quality of selected candidates suggests a need for a balanced approach. In practical terms, this means that relying too heavily on AI to mimic human decisions might not always yield the best outcomes. It raises a question for individuals and organizations: How can we ensure that AI tools are used effectively without compromising the quality of hiring decisions?
+**「Impact on Everyday Life」** This innovative moisture-resistant semiconductor could lead to more reliable gas sensors, potentially improving safety in environments where gas leaks are a concern. Imagine a future where your home&\#x27;s smoke alarm is not just sensitive to smoke but also to humidity levels, ensuring it works perfectly regardless of the weather conditions.
 
 <details><summary>References</summary>
 <ul>
-<li><a href="https://www.fountain.com/posts/how-is-high-volume-hiring-different">How is high volume hiring different? - Fountain</a></li>
-<li><a href="https://arxiv.org/html/2603.22152">More Isn’t Always Better: Balancing Decision Accuracy and Conformity...</a></li>
-<li><a href="https://research.mental-momentum.ai/r/how-algorithmic-bias-affects-hiring-5b8q1q">How Algorithmic Bias Affects Hiring , Loans, and Policing</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Polytetrafluoroethylene">Polytetrafluoroethylene - Wikipedia</a></li>
+<li><a href="https://www.roechling.com/sg/industrial/ptfe">PTFE - Polytetrafluoroethylene | Röchling SG</a></li>
+<li><a href="https://www.china-yfm.com/blog/guide-to-polytetrafluoroethylene-teflon/">Understanding Polytetrafluoroethylene Teflon: Uses and Safety...</a></li>
+<li>Comprehensive review on gas sensors: Unveiling recent developments and addressing challenges - ScienceDirect</li>
+<li>State-of-the-Art advances and challenges in wearable gas sensors for emerging applications: Innovations and future prospects - ScienceDirect</li>
+<li>Designing State-of-the-Art Gas Sensors: From Fundamentals to Applications - PubMed</li>
 
 </ul>
 </details>
 
-**Tags**: `#Artificial Intelligence`, `#Human-AI Interaction`, `#Decision-Making`, `#Hiring Processes`, `#Technology Impact`
+**Tags**: `#semiconductor`, `#gas sensing`, `#technology`, `#innovation`, `#research`
 
 ---
 
@@ -568,26 +575,28 @@ rss · arXiv 社会与计算预印本 · Dec 17, 05:00
 <a id="item-world-news-1"></a>
 ### [EU Fines TikTok $2 Billion Over &\#x27;Addictive&\#x27; Design](https://www.npr.org/2026/12/17/g-s1-160040/eu-fines-tiktok) ⭐️ 8.0/10
 
-The European Union imposed a $2 billion fine on TikTok for its addictive design, which is harmful to young users, and demands changes to protect them.
+The European Union has imposed a record $2 billion fine on TikTok for its &\#x27;addictive&\#x27; design, which is said to harm young users&\#x27; well-being. The fine demands changes to protect young users, including removing features like infinite scroll and autoplay.
 
 rss · NPR 文化与新闻 · Dec 17, 22:09
 
-**「Background on the EU&\#x27;s Fine Against TikTok」** TikTok, a popular social media platform known for its short-form videos, has been fined 1.9 billion euros \($2 billion\) by the European Union \(EU\) for its &\#x27;addictive&\#x27; design. This fine is a result of the platform&\#x27;s features like infinite scroll and autoplay, which the EU regulators believe are harmful, particularly to young users. The EU&\#x27;s investigation found that TikTok failed to assess the serious risks these features posed to its users, especially teenagers and vulnerable adults. The EU is demanding changes to mitigate these risks, including the removal of addictive features and the implementation of effective screen time breaks. This case is part of a broader movement worldwide to regulate social media platforms and protect users, especially children, from the potential harms of excessive social media use.
+**「Understanding the EU&\#x27;s TikTok Fine」** The Digital Services Act \(DSA\) is a comprehensive legal framework introduced by the European Union in 2022. It focuses on holding digital services accountable, moderating content, and ensuring platform transparency. This act has been pivotal in shaping the EU&\#x27;s approach to digital regulation, aiming to protect users, especially young ones, from the potential harms of social media platforms like TikTok. The EU&\#x27;s investigation into TikTok&\#x27;s design revealed concerns about its addictive nature, particularly for teens and vulnerable adults, leading to the record fine and demands for changes to protect young users.
 
-**「Impact on Daily Life」** This fine on TikTok raises a crucial question: How can social media platforms balance user engagement with the well-being of young users? It prompts parents and educators to consider the role of such platforms in their children&\#x27;s lives and the importance of setting digital boundaries.
+**「Impact on Daily Life」** This fine on TikTok raises a question about the role of social media in our daily lives. How can we balance the convenience and entertainment of these platforms with the need for a healthy digital lifestyle, especially for young users? It might lead to more discussions about setting digital boundaries and promoting mindful use of social media.
 
 <details><summary>References</summary>
 <ul>
-<li><a href="https://apnews.com/article/tiktok-fine-minors-children-social-media-8a224c67496fa130378b600b42e48e3f">TikTok hit with $2 billion fine for breaching EU digital ...</a></li>
-<li><a href="https://techcrunch.com/2026/12/17/tiktok-fined-2b-by-eu-over-harmful-impact-of-its-addictive-design/">TikTok fined $2B by EU over harmful impact of its ‘addictive ...</a></li>
-<li><a href="https://people.com/tiktok-fined-2b-by-european-union-for-addictive-app-design-12389240">TikTok Fined $2B by European Union for ‘Addictive Design’</a></li>
-<li><a href="https://www.theguardian.com/technology/2026/dec/17/tiktok-record-eu-fine-impact-app-social-media-european-commission">TikTok hit with record €1.9bn EU fine over impact of... | The Guardian</a></li>
-<li><a href="https://www.dw.com/en/eu-hits-tiktok-with-record-fine-over-addictive-design/a-80254730">EU hits TikTok with record fine over addictive design</a></li>
-<li><a href="https://www.france24.com/en/europe/20261217-eu-fines-tiktok-record-1-9-billion-euros-over-harmful-addictive-design">EU fines TikTok record €1.9 billion over &#x27;harmful&#x27; addictive... - Fran...</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Digital_Services_Act">Digital Services Act - Wikipedia</a></li>
+<li><a href="https://link.springer.com/chapter/10.1007/978-981-95-9226-5_2">A Brief History of EU Digital Law and Policy ... - Springer</a></li>
+<li>TikTok fined $2 billion as EU targets features that keep users scrolling</li>
+<li>TikTok is hit with $368 million fine under Europe&#x27;s strict data privacy ...</li>
+<li>TikTok Faces New Fines in Europe Over DSA Compliance</li>
+<li><a href="https://www.zerohedge.com/technology/eu-slaps-tiktok-record-2b-fine-over-addictive-features-targeting-youth">EU Slaps TikTok With Record $2B Fine Over &quot;Addictive...&quot; | ZeroHedge</a></li>
+<li><a href="https://www.euronews.com/2026/12/17/eu-fines-tiktok-191-billion-and-orders-overhaul-of-addictive-features">EU fines TikTok €1.91 billion and orders overhaul of... | Euronews</a></li>
+<li><a href="https://www.nytimes.com/2026/12/17/business/tiktok-europe-fine-addictive-design.html">TikTok Fined a Record $2 Billion in Europe Over ‘Addictive Design’</a></li>
 
 </ul>
 </details>
 
-**Tags**: `#EU fine`, `#TikTok`, `#social media regulation`, `#digital ethics`, `#child safety`, `#platform design`
+**Tags**: `#EU fine`, `#TikTok`, `#social media regulation`, `#digital well-being`, `#youth privacy`
 
 ---
